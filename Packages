@@ -4587,6 +4587,29 @@ Icon: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/Choic
 Header: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/ChoicyPrefs/Resources/banner.png
 SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/depiction.json
 
+Package: com.eolnmsuk.choysee
+Architecture: iphoneos-arm
+Version: 2.0.7
+Section: Tweaks
+Maintainer: EolnMsuk
+Installed-Size: 8740
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
+Conflicts: com.opa334.choicy
+Replaces: com.opa334.choicy
+Filename: ./debians/iphoneos-arm/com.eolnmsuk.choysee_2.0.7_iphoneos-arm.deb
+Size: 6234984
+MD5sum: 0a9352a692ea93236cded665ae7d05f6
+SHA1: fc4eb212efef40ef4ccfef4a41ea6a8a8830ce9d
+SHA256: ca5843a9a689797ca9413c1aa67098bde18456cfdbfb4507f2d0057558b31a2f
+SHA512: 54034120ad2d326fd7167b7980900ef59f2f2b21c78b6054be745870b0e2ca8eac948d529db0543c6a51171ffe71aa0c30eeec85e7b9effd462f756015e44ae4
+Homepage: https://github.com/EolnMsuk/ChoySee/
+Description: Advanced tweak configuration. EolnMsuk's fork of opa334's Choicy.
+Name: ChoySee
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/ChoicyPrefs/Resources/ChoicyIcon@3x.png
+Header: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/ChoicyPrefs/Resources/banner.png
+SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/depiction.json
+
 Package: com.eolnmsuk.haptix.legacy
 Architecture: iphoneos-arm
 Version: 1.0.5
@@ -4835,6 +4858,29 @@ MD5sum: c6d7096c57c26e3c346304b61341b446
 SHA1: e41320b2e3723974b90eb9bfe2a2b0630fe27dc2
 SHA256: 0c1481e6ef05adb4a52eeb685623aab80925d0258c3adc4dca8ebcad6d72d1a6
 SHA512: aeb511efa2b1c4394bb4e0deb2d3eac02c4100e5684c9a14492044dba487c5b02dd66857b2d6104e93c91f482ff24be7c19f472d7b0a84c809b189b405486e91
+Homepage: https://github.com/EolnMsuk/NetShield2/
+Description: Control internet access with permission notifications, saved rules and connection monitoring.
+Name: NetShield2
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/Icon.png
+Depiction: https://github.com/EolnMsuk/NetShield2/#readme
+SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
+
+Package: com.eolnmsuk.netshield
+Architecture: iphoneos-arm
+Version: 3.0.7
+Section: Networking
+Maintainer: EolnMsuk
+Installed-Size: 13048
+Depends: firmware (>= 15.0), firmware (<< 19.0), uikittools
+Conflicts: com.netshield.tweak
+Replaces: com.netshield.tweak
+Filename: ./debians/iphoneos-arm/com.eolnmsuk.netshield_3.0.7_iphoneos-arm.deb
+Size: 11375436
+MD5sum: ea3254a6b3d93842a6378fb9f9f8a79e
+SHA1: 4d4e31b787eb59c7eced957583ee09fd109204b6
+SHA256: e3c8cd4132ee48bdcfb17667f6640a15c0edee61f94784900ecd2c4010859257
+SHA512: 4c7bd162ecc34e172520bcd16bfb0cb9da7056c12ae24a7237f724857a734c45f55438d6fe0ea6a73169d90635286ef1ad72684ea3ccb3569465a2350fd601b2
 Homepage: https://github.com/EolnMsuk/NetShield2/
 Description: Control internet access with permission notifications, saved rules and connection monitoring.
 Name: NetShield2
@@ -11441,6 +11487,24 @@ SHA512: ddc541664d0a8c9c87463d81a76ff1b7746f8442d6f69d9b17e6deef142c9210913b5f58
 Description: An awesome application!
 Name: SnowBoard
 Author: Spark
+
+Package: com.sparkle.sparkle
+Architecture: iphoneos-arm
+Version: 1.7.0
+Section: Tweaks
+Maintainer: efibalogh
+Installed-Size: 36984
+Depends: mobilesubstrate
+Filename: ./debians/iphoneos-arm/com.sparkle.sparkle_1.7.0_iphoneos-arm.deb
+Size: 9259952
+MD5sum: a2cce366cd7ad6f016911551bb59a5f8
+SHA1: aa8da9285bc8e76a3236c00e336fcd3a52845587
+SHA256: 8c7d13488f171a05dff07af76984d991060b4936be16a285a2e08734906a482a
+SHA512: 8eef9f5a84c44896bc03b762abebaff54b876a6d20eae3fcd5ab177b3df884b3d068a90b0777c1267af68014637ef76c3549d8c21e04819e80e16ade86c5e0a8
+Homepage: https://github.com/efibalogh/sparkle-ig
+Description: Bring the spark back to Instagram!
+Name: Sparkle for Instagram
+Author: efibalogh
 
 Package: com.squidforce.disablepastealert16
 Architecture: iphoneos-arm
@@ -20295,6 +20359,29 @@ Icon: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/Choic
 Header: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/ChoicyPrefs/Resources/banner.png
 SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/depiction.json
 
+Package: com.eolnmsuk.choysee
+Architecture: iphoneos-arm64
+Version: 2.0.7
+Section: Tweaks
+Maintainer: EolnMsuk
+Installed-Size: 8740
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
+Conflicts: com.opa334.choicy
+Replaces: com.opa334.choicy
+Filename: ./debians/iphoneos-arm64/com.eolnmsuk.choysee_2.0.7_iphoneos-arm64.deb
+Size: 6232646
+MD5sum: c7a745ab6775bcfcd689cbeeeaa87c39
+SHA1: 395307dcdd0acf1fe220c38c5c177d6395f8dac6
+SHA256: 965c13b1001071f8efb0d17cd03762a4e8fd3b03f58f4e8ca0bdfb399226282c
+SHA512: 20afb7f11610f4991987e50a22a84ae8a7a524a20f6147aa549e118a937fa7e3cbc32d844ff1067b8f2b03de34694c8cf5778678ac912d9af77303e692ab5798
+Homepage: https://github.com/EolnMsuk/ChoySee/
+Description: Advanced tweak configuration. EolnMsuk's fork of opa334's Choicy.
+Name: ChoySee
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/ChoicyPrefs/Resources/ChoicyIcon@3x.png
+Header: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/ChoicyPrefs/Resources/banner.png
+SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/depiction.json
+
 Package: com.eolnmsuk.haptix
 Architecture: iphoneos-arm64
 Version: 1.0.5
@@ -20593,6 +20680,29 @@ MD5sum: 5c33ea79607221bf558e73ea2695eafe
 SHA1: 2dcd3613fec20cd0932f78b8309dfd2ce967ab9a
 SHA256: f693edf9958e1f0e73632ab2c3bb2f5d641af2c37cd6df995ecd3dd5e39c0e00
 SHA512: 152a1b96585baa9c76e9a99a4d51d67f14af90efc246c3d40ae9c8efd2dea0b46b0c2de75e27132aed2f70b2d9fb048f520d776915931950085ebef619eecd6d
+Homepage: https://github.com/EolnMsuk/NetShield2/
+Description: Control internet access with permission notifications, saved rules and connection monitoring.
+Name: NetShield2
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/Icon.png
+Depiction: https://github.com/EolnMsuk/NetShield2/#readme
+SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
+
+Package: com.eolnmsuk.netshield
+Architecture: iphoneos-arm64
+Version: 3.0.7
+Section: Networking
+Maintainer: EolnMsuk
+Installed-Size: 13048
+Depends: firmware (>= 15.0), firmware (<< 19.0), uikittools
+Conflicts: com.netshield.tweak
+Replaces: com.netshield.tweak
+Filename: ./debians/iphoneos-arm64/com.eolnmsuk.netshield_3.0.7_iphoneos-arm64.deb
+Size: 11376212
+MD5sum: 65a992fe778ae10113748484f8a888c0
+SHA1: 82f0963ec5e632865b7b9ec200945f8af41c5c9c
+SHA256: 44792124e27a3a216029a5569f0de1597d960a9174448272b1ae56e139eaebfc
+SHA512: 65aa3b8d1da2ed3cf94058236a823485ac0bb82105d0a5e7cfeb472e1cc92d7c1cdc257a5b8a208c219613cc3a25d505cd190d879ee78f9a5dce740763cd2b6c
 Homepage: https://github.com/EolnMsuk/NetShield2/
 Description: Control internet access with permission notifications, saved rules and connection monitoring.
 Name: NetShield2
@@ -28041,6 +28151,24 @@ SHA1: 0fc78dd3dbf90e5b0fec96bc136e5cedd0d2416d
 SHA256: 8f6b251fe4cb6fe5d75b04dab0fd0029052efdac41608bc1b64f93cc76fd3889
 SHA512: 944392b89159d8886f778072409d965b0658a3c102a6e7312bb3c24d7c0793053bcc108b8b8c80bbd23a17f88c8163f68acc52538f15443d87a1ec7fbc61b4fe
 Homepage: https://github.com/efibalogh/Sparkle
+Description: Bring the spark back to Instagram!
+Name: Sparkle for Instagram
+Author: efibalogh
+
+Package: com.sparkle.sparkle
+Architecture: iphoneos-arm64
+Version: 1.7.0
+Section: Tweaks
+Maintainer: efibalogh
+Installed-Size: 36984
+Depends: mobilesubstrate
+Filename: ./debians/iphoneos-arm64/com.sparkle.sparkle_1.7.0_iphoneos-arm64.deb
+Size: 9257744
+MD5sum: e868ce891af8f109e2de7a16ddc2b1bf
+SHA1: cf8ea721079ca40b225a8129f997c12a81adc095
+SHA256: a8b22a2a4c8758bd53ad7da9f931f815aa2ea7f711845b318d21f08fe30e0cb2
+SHA512: f412503da984a3b08bc693d0be2eb5ac70d88464ddc9c337661710eb9f08f5fbc4400b43d8e90b9dc02ecc7dc6feeb0f8eb88832d211d79d25de4a7f18dffda6
+Homepage: https://github.com/efibalogh/sparkle-ig
 Description: Bring the spark back to Instagram!
 Name: Sparkle for Instagram
 Author: efibalogh
@@ -37525,6 +37653,29 @@ Icon: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/Choic
 Header: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/ChoicyPrefs/Resources/banner.png
 SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/depiction.json
 
+Package: com.eolnmsuk.choysee
+Architecture: iphoneos-arm64e
+Version: 2.0.7
+Section: Tweaks
+Maintainer: EolnMsuk
+Installed-Size: 8724
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
+Conflicts: com.opa334.choicy
+Replaces: com.opa334.choicy
+Filename: ./debians/iphoneos-arm64e/com.eolnmsuk.choysee_2.0.7_iphoneos-arm64e.deb
+Size: 6229376
+MD5sum: af7c32afca0cacd1c20606b76f85d74a
+SHA1: 5c44baf55e491c515f9150fe452046e4f621c01b
+SHA256: bf0e295d7b4f900f314e59ea7b1fad0f4d8c1368ee9a947260178f6c6dac0037
+SHA512: c99409990adb19415220bdf89d9ede9b336889e45ba281553a30b0bb499c6cd34de1d013a5c6131c20d706bae3e0560a5a601e771b187fd2a8fb2b2346253e74
+Homepage: https://github.com/EolnMsuk/ChoySee/
+Description: Advanced tweak configuration. EolnMsuk's fork of opa334's Choicy.
+Name: ChoySee
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/ChoicyPrefs/Resources/ChoicyIcon@3x.png
+Header: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/ChoicyPrefs/Resources/banner.png
+SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/ChoySee/refs/heads/master/depiction.json
+
 Package: com.eolnmsuk.haptix
 Architecture: iphoneos-arm64e
 Version: 1.0.5
@@ -37826,6 +37977,29 @@ MD5sum: d66826545cb08824d21cd842ea20aaa0
 SHA1: 48bacf855a6af41ba566c0652417cb47fdb8901a
 SHA256: 49e09bb734ecc1e11917cdc63b681baab1c75630f0661ee7b073622aeb24ed1f
 SHA512: d546a9dca6215cd8d7b85bd927e5bc7bbaa7d804d7373e5b46433eee6f68256d3cdc8e351121047c727485849666abb1ae91a0d0ce4386dc8d7467ebae545005
+Homepage: https://github.com/EolnMsuk/NetShield2/
+Description: Control internet access with permission notifications, saved rules and connection monitoring.
+Name: NetShield2
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/Icon.png
+Depiction: https://github.com/EolnMsuk/NetShield2/#readme
+SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
+
+Package: com.eolnmsuk.netshield
+Architecture: iphoneos-arm64e
+Version: 3.0.7
+Section: Networking
+Maintainer: EolnMsuk
+Installed-Size: 13048
+Depends: firmware (>= 15.0), firmware (<< 19.0), uikittools
+Conflicts: com.netshield.tweak
+Replaces: com.netshield.tweak
+Filename: ./debians/iphoneos-arm64e/com.eolnmsuk.netshield_3.0.7_iphoneos-arm64e.deb
+Size: 11375860
+MD5sum: d1d96f5c470168965d3a6221fbcdd109
+SHA1: 722bcd7b2b605f8aca5cdd7c1d383113f8f6b821
+SHA256: 6495b50bdeb118d388b14c3bf1262f633ba0bfc59322947dea9b43845aebc5a0
+SHA512: 9bb8a72ef89a0a2dd07baa0ed572176eb26e1c1c289ed8b82b9b8f51e861fea5e50c8b9157e4c17b4057615c931feb91be4e102b367f59caa3bd52efedc0aa62
 Homepage: https://github.com/EolnMsuk/NetShield2/
 Description: Control internet access with permission notifications, saved rules and connection monitoring.
 Name: NetShield2
@@ -46075,6 +46249,25 @@ SHA1: 640725ed8f41807e26dfc76e5b2484c5ce031064
 SHA256: 44a58bf79f21810aec1439f3aa0dfcaae5ab47ddd4131dec796d817e557e76ec
 SHA512: ad4b6eeade64d6792e328c6ba9a2f9b6ff6304bb90abc979fdb1502001597cfd7ecf1f70e64f3c96b2a4944022ef45aa98921191971727f3c7dfb84f13f8e2ed
 Homepage: https://github.com/efibalogh/Sparkle
+Description: Bring the spark back to Instagram!
+Name: Sparkle for Instagram
+Author: efibalogh
+
+Package: com.sparkle.sparkle
+Architecture: iphoneos-arm64e
+Version: 1.7.0
+Section: Tweaks
+Maintainer: efibalogh
+Installed-Size: 36984
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: ./debians/iphoneos-arm64e/com.sparkle.sparkle_1.7.0_iphoneos-arm64e.deb
+Size: 36724410
+MD5sum: fd4073cfaea53990af16b1a2dfafe3f3
+SHA1: 0fb8f6e6d64ca22148fa1a16e644cfc5bce80a1b
+SHA256: a18d8454878b7ec36acf2dd3df6ce2b0a743daf25f3417e8c4a7ffec5564608f
+SHA512: 44368dc1c49cd105db44e61fffa30c71c87ea875db9fec86bbb4e84332d4fac9c220d007fd3b5a39f4b18c3a9132891938b7588fa0d6ec99c0efacd69b75f6f4
+Homepage: https://github.com/efibalogh/sparkle-ig
 Description: Bring the spark back to Instagram!
 Name: Sparkle for Instagram
 Author: efibalogh
