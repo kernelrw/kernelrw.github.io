@@ -7711,6 +7711,22 @@ Description: Fix WhatsApp Notifications for iOS 14.x to 15.0.2
 Name: WASendFix
 Author: Mhster_Nice
 
+Package: com.mhsternice.wasendfix
+Architecture: iphoneos-arm
+Version: 0.0.6
+Section: Tweaks
+Maintainer: Mhster_Nice
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)
+Filename: ./debians/iphoneos-arm/com.mhsternice.wasendfix_0.0.6_iphoneos-arm.deb
+Size: 12464
+MD5sum: db6ae6e0593241a2c943782d1e878d27
+SHA1: d19fd04f7004dbf2018b258a4fc0181470731cd0
+SHA256: 37fc509c4c017eae92f1bf3d3e9d943bbf8224eb2871dce26152d0213db93111
+SHA512: 39e8870c43fa5d04c0eec457def6dec758f35e91e1be531098a097c31ed7c52dd57ccae62bfcd7711d24e0d2845c4dcc2a3fccf6ced37d2999b6c8ba349a0e6c
+Description: Fix WhatsApp Notifications for iOS14+.
+Name: WASendFix
+Author: Mhster_Nice
+
 Package: com.mikey820.pleasedontstopthemusic
 Architecture: iphoneos-arm
 Version: 2.1.0
@@ -23479,6 +23495,22 @@ SHA1: 49d06669ccb88110bd5c7e19b316a7c79039856e
 SHA256: b13ca285fdc2aa9adc9029b32027c1d34d675ca2f97b4fc35d9c886125468544
 SHA512: 85e1834d54f361fac42493d10c344a3de0c9a7ca443792c60e7c89ab27b7a6fcc4cf67d5cf88698c119e86b286ac7e2438cc6e8c7b45800b5061496a772ecd91
 Description: Fix WhatsApp Notifications for iOS 14.x to 15.0.2
+Name: WASendFix
+Author: Mhster_Nice
+
+Package: com.mhsternice.wasendfix
+Architecture: iphoneos-arm64
+Version: 0.0.6
+Section: Tweaks
+Maintainer: Mhster_Nice
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)
+Filename: ./debians/iphoneos-arm64/com.mhsternice.wasendfix_0.0.6_iphoneos-arm64.deb
+Size: 9388
+MD5sum: a248043f8948ba3bef313cfe98f8e726
+SHA1: b68686a125c822a3d74057447df76b02bdf1552e
+SHA256: 7338dd8c2e28b1ff432de0ff1e0bd921bd53f82a87364b69e9fe4ddaa04befcf
+SHA512: 68e975da2ed4c00bff0da92cf92f9f231c3d0b1e637abc9b8b51114efd3aec300f66fb3cae206e029f3b19f7a55fd72edb3b7005874239f259eb6a726b8caa48
+Description: Fix WhatsApp Notifications for iOS14+.
 Name: WASendFix
 Author: Mhster_Nice
 
@@ -40982,6 +41014,23 @@ SHA1: cdb25a722e828659bd9fa724bd416a0585c9ce4b
 SHA256: cd5d1288b7e3c2bb1eb1113c7ff1113ae79138613d9241e546dd51030bb2a98a
 SHA512: 8726d12a36e37db9d998002337d1e0b7ea48bb9d8f6e9cc6b5cf4ac3b9c3eaedca1539403b814eb779840bd0c27a42d2dc93dc1fd1c12d41d443bd2b9138943b
 Description: Fix WhatsApp Notifications for iOS 14.x to 15.0.2
+Name: WASendFix
+Author: Mhster_Nice
+
+Package: com.mhsternice.wasendfix
+Architecture: iphoneos-arm64e
+Version: 0.0.6
+Section: Tweaks
+Maintainer: Mhster_Nice
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)
+Filename: ./debians/iphoneos-arm64e/com.mhsternice.wasendfix_0.0.6_iphoneos-arm64e.deb
+Size: 11922
+MD5sum: 49733c05ca5cd0785f0f8a68deeb95f9
+SHA1: 24389809111e12c470949b9b140ae9e3a9027592
+SHA256: 3a548f5778dabcdbc5d12f784311836f644f7f20f0ff87a6b15580f0f0c8c7e3
+SHA512: c3df4e3c178f66d6b6e1ff1cd453b25a98e30d9b97d65708316f4be8afa1bcbd56594775a1ca9355340d195be313a0e79a6d48d39eaac240de868003221b8155
+Description: Fix WhatsApp Notifications for iOS14+.
 Name: WASendFix
 Author: Mhster_Nice
 
