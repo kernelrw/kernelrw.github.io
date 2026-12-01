@@ -9201,6 +9201,24 @@ Description: A tweak which brings back the old Twitter experience, with the feat
 Name: NeoFreeBird
 Author: NeoFreeBird
 
+Package: com.nfb.tweak
+Architecture: iphoneos-arm
+Version: 7.4.0-1+debug
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 14472
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debians/iphoneos-arm/com.nfb.tweak_7.4.0-1+debug_iphoneos-arm.deb
+Size: 4921720
+MD5sum: 079802f8e1fcdaac50b6cd948224c5d1
+SHA1: 1044403f3287dcba5fac07140541e8a96c3555a7
+SHA256: dd76a0c67cb3dedf1b180db8e8cdecd0466525c4f7c7a8a2d346f7e8445e5967
+SHA512: 44a5b61c3ee9aa9ae5b0335ac81632850673667617d3b2c321b3d036a37ccf0adc76da2b24fc611355167743ee5a653a34b56643432cd9ad2446a89419a49e3e
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
 Package: com.nguyenasang.snmessenger
 Architecture: iphoneos-arm
 Version: 1.0.0
@@ -11932,6 +11950,44 @@ Description: Customize the display language of individual jailbreak tweak prefer
 Name: TweakLang
 Icon: https://raw.githubusercontent.com/tunecc/TweakLang/main/tweaklang.png
 Author: Tune
+
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm
+Version: 1.2.0
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 168
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debians/iphoneos-arm/com.turkbro.waimmortal.lite_1.2.0_iphoneos-arm.deb
+Size: 10492
+MD5sum: f568fb4e6e5db6480b890b5a87911698
+SHA1: d36d23c8e133ceed088f08e55c7208e1e98353ff
+SHA256: 319a8388596f545a2eec7a15af3432f01b5db78e01db65be5c76c2bb87bed06f
+SHA512: 05ff1109b8020f0b872bd516da07b916fa1799a161b318f19691adcabfc9a59b93ebb3aa2804933fa5d21802a7462f632d8a11b4f7bd42af5475f854bbea965a
+Description: Lightweight bypass for WhatsApp iOS version deprecation, expiry & OS update warnings on rootless Dopamine (iOS 15-16)
+Name: WAImmortal Lite
+Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm
+Version: 1.2.0
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 304
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debians/iphoneos-arm/com.turkbro.waimmortal_1.2.0_iphoneos-arm.deb
+Size: 47052
+MD5sum: 5e386a6e3eff9ee3d632ab0320e8d127
+SHA1: e66838dfaadc0795d47196899ddb344a1b93aa0d
+SHA256: a70499a6550e00952529cf53a7d7948fbbd1fe669bc1c4c9124564f92ca43b8c
+SHA512: a8bb27caacb9725dd85cfa3f66209589d7cef52b37dcd233f4e41562b9e534d6967dddea215072b72e2ae2e96e3bba291ccc9565cc860e25d3b6d4a0f75bf93a
+Description: All-in-one bypass for WhatsApp iOS version deprecation, expiry & full enhancement suite for rootless Dopamine (iOS 15-16)
+Name: WAImmortal
+Author: turkbro
 
 Package: com.uckermark.betaalert
 Architecture: iphoneos-arm
@@ -25339,6 +25395,24 @@ Description: A tweak which brings back the old Twitter experience, with the feat
 Name: NeoFreeBird
 Author: NeoFreeBird
 
+Package: com.nfb.tweak
+Architecture: iphoneos-arm64
+Version: 7.4.0-1+debug
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 14472
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debians/iphoneos-arm64/com.nfb.tweak_7.4.0-1+debug_iphoneos-arm64.deb
+Size: 4921826
+MD5sum: c77da819b0e1a26b65fd5dd7da9189f4
+SHA1: e6cb70ed214c4268f68c1043f13c3b6eee47adc0
+SHA256: 27acb03b636c188061ae9689dca7c533cb14cac25eec199bcaaa89a39b9c8800
+SHA512: 5b9b5f0b9552350e56cedcbd998c034a5d7b12aac34eb64255ae5194db62bf1b3b0ea21b0c5cd0317e1b0f89b111d05b9abc47c13170029a00682a115e142325
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
 Package: com.nguyenasang.snmessenger
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -28743,6 +28817,44 @@ SHA512: 79305a571ce5e40aaede49d7aa28fad98805c730e33ce1ef1265a97d83ed5c5e8a49f579
 Description: Remove the Watusi top banner ad in WhatsApp chat screens.
 Name: Watusi AD Remove
 Author: tune
+
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 168
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debians/iphoneos-arm64/com.turkbro.waimmortal.lite_1.2.0_iphoneos-arm64.deb
+Size: 10270
+MD5sum: 3502d3c2463c478b42a871524215ce41
+SHA1: cabf22529d1b25ec4c4b3dba09de31843dc6288b
+SHA256: c390a5c38be8bb70513ea569ad1ed007f4768470634166912950b5c01ff727ba
+SHA512: 848a1ccb233a13fd531b21e43d060bcd578f46dd9d55cb4ec2a8d8940a6ea942781267ddca7b50c72e2fd4a3f7f6c3e83fd62eb85a1ac0e100868e62ad33adc4
+Description: Lightweight bypass for WhatsApp iOS version deprecation, expiry & OS update warnings on rootless Dopamine (iOS 15-16)
+Name: WAImmortal Lite
+Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 304
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debians/iphoneos-arm64/com.turkbro.waimmortal_1.2.0_iphoneos-arm64.deb
+Size: 46538
+MD5sum: 6caa3189ae0baa2ccbed1267a1b5f678
+SHA1: 603a607f6e1bd9eaa9b52fe96d2ecede939a89a7
+SHA256: d5b75bfb13f26222adf28a984cd270dfd063fc258784b893c99d5911aa0d1b69
+SHA512: 5e6d5e94d5e59d93c6c331dec8bc7e335faeb1dbb8fc059244c8086b9f3e8066a374fefb0c630e2509d14c9b5b3c96c2f57720d6f04f4a6fa3620f8f270588b0
+Description: All-in-one bypass for WhatsApp iOS version deprecation, expiry & full enhancement suite for rootless Dopamine (iOS 15-16)
+Name: WAImmortal
+Author: turkbro
 
 Package: com.uckermark.betaalert
 Architecture: iphoneos-arm64
@@ -42731,6 +42843,25 @@ Description: A tweak which brings back the old Twitter experience, with the feat
 Name: NeoFreeBird
 Author: NeoFreeBird
 
+Package: com.nfb.tweak
+Architecture: iphoneos-arm64e
+Version: 7.4.0-1+debug
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 14472
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debians/iphoneos-arm64e/com.nfb.tweak_7.4.0-1+debug_iphoneos-arm64e.deb
+Size: 11822562
+MD5sum: 82735eaa769fbb795038632fefb183b9
+SHA1: 9f83fe6a36a825e4bc45ab1ad9a16884c09ed203
+SHA256: 7db3eb08d609c6966fe84b82437a3f25271aa1b4865cf3dd028dd9d3d3f4bf44
+SHA512: 8c5d1b737657a31a064346a2addf49f583c24c097fcd2b180ecb77fab499cae6126435c1996f110e4584d9ff65336a86f5c1ca829db1337f7d81fdc1a9b8f7aa
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
 Package: com.nguyenasang.snmessenger
 Architecture: iphoneos-arm64e
 Version: 1.0.1
@@ -46758,6 +46889,46 @@ SHA512: 51fb5e72cce4b3bcfa12fde221456db5fd7302539969bcb4485d0962d9df4af87e8d0003
 Description: Remove the Watusi top banner ad in WhatsApp chat screens.
 Name: Watusi AD Remove
 Author: tune
+
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debians/iphoneos-arm64e/com.turkbro.waimmortal.lite_1.2.0_iphoneos-arm64e.deb
+Size: 13542
+MD5sum: 14aa35ff16c9714660f7b3b8480ae49f
+SHA1: b3d6c84cdd6706e89ac2aaae67b4584be9e7b92d
+SHA256: 4c971d4a0777b990cf15d67cc5ff67432da6be437584e42d22a26056dd0a8a47
+SHA512: df0c97ca3bf3ef92783ce0fe70d4f51004b2d985627a2a0e190af39ae30061e05a19c95391dd170dacc9db894ee2a084315fd00f7ec1025ce8a3226800a3c3a2
+Description: Lightweight bypass for WhatsApp iOS version deprecation, expiry & OS update warnings on rootless Dopamine (iOS 15-16)
+Name: WAImmortal Lite
+Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 304
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debians/iphoneos-arm64e/com.turkbro.waimmortal_1.2.0_iphoneos-arm64e.deb
+Size: 63406
+MD5sum: 3de7d66af4b194d3186d7256f85368b4
+SHA1: c53adf1be05fb62d4c05fc00cee071181129ce9b
+SHA256: 88446c1628d3898edf5144cb6d5c06cae063f29dc11a5912233a220f98bcae4d
+SHA512: 0887e6f61598d2ed0fde9127458bd29e839b00b25459136dd5e8084181e8ba3bf89646899d4d5396d988542848717f91addcdc01bd218d1489f7ebae5e8c3c54
+Description: All-in-one bypass for WhatsApp iOS version deprecation, expiry & full enhancement suite for rootless Dopamine (iOS 15-16)
+Name: WAImmortal
+Author: turkbro
 
 Package: com.udevs.debhoarder
 Architecture: iphoneos-arm64e
