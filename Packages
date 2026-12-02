@@ -567,6 +567,22 @@ Description: Replace the snoozing title for your alarms with your actual alarm l
 Name: SnoozeLabels
 Author: 0xkuj
 
+Package: com.0xkuj.wabotox
+Architecture: iphoneos-arm
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 0xkuj
+Installed-Size: 172
+Filename: ./debians/iphoneos-arm/com.0xkuj.wabotox_1.0.0_iphoneos-arm.deb
+Size: 10542
+MD5sum: eb8c28ae37bda3960032da74eefbe538
+SHA1: 624cc778088e771b023187cccb40a74364fd000b
+SHA256: 37f43b841624b71503d4061aabbabd197c6523f0cc6da07cd5e8001e494a96af
+SHA512: 47984e9aa56ee7f08272271974ea6a43dfddfcb5a3adcda219595fb454cf6ff88126adac2f1880a7c4bcb3db59cf401d08aa916b05a4fea2116fc9a442227438
+Description: Makes WhatsApp and WhatsApp Business see and report a newer iOS version, and disables the expired-build lockout.
+Name: WABotox
+Author: 0xkuj
+
 Package: com.34306.faced
 Architecture: iphoneos-arm
 Version: 2.0
@@ -15975,6 +15991,22 @@ SHA256: a1b42112b8878b8623d2a56a57bddf53d04d76b60fbceaa1d086654d9bfc5830
 SHA512: 66b51f8189c3b00fcec47c7195d789d9286e5105f2b2ce6915f12930a1a74c089d7867365f1cfdc4bbd457f18bb9828d69c92bb6e5be4d2d7cfcb949c99b906f
 Description: Replace the snoozing title for your alarms with your actual alarm label
 Name: SnoozeLabels
+Author: 0xkuj
+
+Package: com.0xkuj.wabotox
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 0xkuj
+Installed-Size: 172
+Filename: ./debians/iphoneos-arm64/com.0xkuj.wabotox_1.0.0_iphoneos-arm64.deb
+Size: 10608
+MD5sum: 3c0d02b81aaa399ccdf3f6d4e99d89fe
+SHA1: 534f189b4fd471f22136c7bdba9c36d37d6654bf
+SHA256: 7c62211ebc9920214c3a57060954d369c75c73cadc94c29b32061fbeec25f5b3
+SHA512: 1964366db0c8427a1643adee8a2f647cc3697e12894521cf6d7ac03baa07413167106c890707391b512fcea37ddf075a801f441ed72fc6db2083b65a70041f75
+Description: Makes WhatsApp and WhatsApp Business see and report a newer iOS version, and disables the expired-build lockout.
+Name: WABotox
 Author: 0xkuj
 
 Package: com.34306.faced
@@ -33967,6 +33999,22 @@ SHA256: 91447c690889b984738be56ce7e6ded36bb4d2d4cde98ef8329ca064d9bc85c2
 SHA512: b07931e64779c8c250d21892214bde42334415a8add4b71a10bbd1e177e6f751018de517a062b986c3f83155c04ee3fc6b5a504161547f07147dbec245af7ffa
 Description: Replace the snoozing title for your alarms with your actual alarm label
 Name: SnoozeLabels
+Author: 0xkuj
+
+Package: com.0xkuj.wabotox
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 0xkuj
+Installed-Size: 172
+Filename: ./debians/iphoneos-arm64e/com.0xkuj.wabotox_1.0.0_iphoneos-arm64e.deb
+Size: 10560
+MD5sum: 921709baf765af78e61c4a502484cc64
+SHA1: adb599197fa4c810693338f932a55fb6bcd9700c
+SHA256: 5284f53e178afae68122c5b5e415f39395041d6bdea0b371cc2a4abcc4502c59
+SHA512: e7ef28c0ccefe36d8ddcc42eef02176f0e31421b11328f87043c253cd497e60935360d7d3d98e563cf12ca20afc6cc12f02fad58684b55bd56abd631bfccfa10
+Description: Makes WhatsApp and WhatsApp Business see and report a newer iOS version, and disables the expired-build lockout.
+Name: WABotox
 Author: 0xkuj
 
 Package: com.34306.faced
