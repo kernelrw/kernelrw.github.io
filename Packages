@@ -15367,6 +15367,22 @@ Description: Ignore unwanted calls!
 Name: WAIgnoreCalls
 Author: nowesr1
 
+Package: uk.local.waosversion
+Architecture: iphoneos-arm
+Version: 0.3.74
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 668
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm/uk.local.waosversion_0.3.74_iphoneos-arm.deb
+Size: 76726
+MD5sum: 5543ee8853e6553a62d7d8548e6d3569
+SHA1: f4c91adc801e7898ccc012b7c0d9cd6b3d64a6da
+SHA256: 6019ca7dd9d5392cd9e2bd8d43ec37482353c98ef0235173bccdfc1f5b02ae65
+SHA512: c0742c2d83d3ea567c54199cd91c93bcd8387cf1c94e0d71eac27fcb4df03e5a719a038a5bd43daa7cef6d9d31dfb320b637ffb8dc62ac573322ab8bc02d97ab
+Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
+Name: WAOSVersion
+
 Package: wiki.qaq.trapp.jb
 Architecture: iphoneos-arm
 Version: 4.2-3550
@@ -33096,6 +33112,22 @@ SHA512: da1d02cdb2c7c5114454664bb5bda46e7759a23e0e469a9e92d4238d1d3d93a997bbfd36
 Description: Ignore unwanted calls!
 Name: WAIgnoreCalls
 Author: nowesr1
+
+Package: uk.local.waosversion
+Architecture: iphoneos-arm64
+Version: 0.3.74
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 700
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64/uk.local.waosversion_0.3.74_iphoneos-arm64.deb
+Size: 78540
+MD5sum: e2510efc2a466f47455ca4107621a47d
+SHA1: cb09d1f3f256c988b4f79772b52eb679344030fb
+SHA256: 7ddba123e76e05412437b71d2b3fa93f3bc61f6975f75ab6a2cb0faa37d8d06e
+SHA512: 8d5cda9b776d7f915a708dcf3d961798187c7c5e0fee618834f1ee9649eebd95a4bf335e724cb60c789394971bbcc260f439f056975709398fd50a4a308b0cd6
+Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
+Name: WAOSVersion
 
 Package: weeb.lillie.youtubedislikesreturn
 Architecture: iphoneos-arm64
@@ -50849,6 +50881,22 @@ SileoDepiction: https://raw.githubusercontent.com/nowesr1/WhatsApp-Location-Spoo
 Sponsor: thebigboss.org <http://thebigboss.org>
 dev: nowesr1
 Icon: https://raw.githubusercontent.com/nowesr1/WhatsApp-Location-Spoofer/refs/heads/main/Sileo/icon.png
+
+Package: uk.local.waosversion
+Architecture: iphoneos-arm64e
+Version: 0.3.74
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 668
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64e/uk.local.waosversion_0.3.74_iphoneos-arm64e.deb
+Size: 77440
+MD5sum: 2927417baf24688a51ce07bbf5b923c5
+SHA1: 03a2e0fa37dd9431055f81e079e573a31332d44e
+SHA256: e8041f3441b36fb8933d4b525761779ac2270cf7cdb43fec38cb72deaaf4100f
+SHA512: 8525692e155f62caab7733af2bb22a2b23558507fdb833807e8a99ff00098a1c785c7262d32a318f7ee62612bef70785a42f7ea888037d40b5f3143bf3b2c814
+Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
+Name: WAOSVersion
 
 Package: wiki.qaq.chromatic.roothide
 Architecture: iphoneos-arm64e
