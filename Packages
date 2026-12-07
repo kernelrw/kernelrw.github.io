@@ -1761,6 +1761,27 @@ ModernDepiction: https://repo.anthopak.dev/depiction/native/com.anthopak.quickpr
 Icon: https://repo.anthopak.dev/assets/com.anthopak.quickprefs-rootless/icon.png
 Author: AnthoPak <anthopakdev@gmail.com>
 
+Package: com.antonym.easyswipe
+Architecture: iphoneos-arm
+Version: 1.0.2
+Section: Tweaks
+Maintainer: Antony .M <ezrahftw@gmail.com>
+Installed-Size: 395
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: libactivator (<< 1.8.3)
+Filename: ./debians/iphoneos-arm/com.antonym.easyswipe_1.0.2_iphoneos-arm.deb
+Size: 18858
+MD5sum: 0c6a712ccd58a79bcf3e4f8db6e5ef0f
+SHA1: 555e5b7f35384e25993f8991ac768922970695fa
+SHA256: 11065f8e9ed6329e33ea31582a64a5d9003a736f5a94f2703a853134f83d7972
+SHA512: 0e41610d48072ee8a4ea3acba38f821dc0e94ed0c3c071b6ee0369998c40bf18a8734cc7283b0d0b310bb2e5e330b0287c901a1fa14773eb4e1e395fe95fbd5b
+Description: Split the home screen swipe down into zones and pick an action for each side.
+Tag: compatible_min::ios15.0
+Author: Antony .M <ezrahftw@gmail.com>
+Name: EasySwipe
+Icon: https://img.chariz.cloud/icon/easyswipe/icon@3x.png
+Depiction: https://chariz.com/get/easyswipe
+
 Package: com.apextweaks.veza
 Architecture: iphoneos-arm
 Version: 1.2.0
@@ -15367,22 +15388,6 @@ Description: Ignore unwanted calls!
 Name: WAIgnoreCalls
 Author: nowesr1
 
-Package: uk.local.waosversion
-Architecture: iphoneos-arm
-Version: 0.3.74
-Section: Tweaks
-Maintainer: 551UK
-Installed-Size: 668
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: ./debians/iphoneos-arm/uk.local.waosversion_0.3.74_iphoneos-arm.deb
-Size: 76726
-MD5sum: 5543ee8853e6553a62d7d8548e6d3569
-SHA1: f4c91adc801e7898ccc012b7c0d9cd6b3d64a6da
-SHA256: 6019ca7dd9d5392cd9e2bd8d43ec37482353c98ef0235173bccdfc1f5b02ae65
-SHA512: c0742c2d83d3ea567c54199cd91c93bcd8387cf1c94e0d71eac27fcb4df03e5a719a038a5bd43daa7cef6d9d31dfb320b637ffb8dc62ac573322ab8bc02d97ab
-Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
-Name: WAOSVersion
-
 Package: wiki.qaq.trapp.jb
 Architecture: iphoneos-arm
 Version: 4.2-3550
@@ -15493,6 +15498,22 @@ Description: System information in Settings app > General > About, and other sec
 Name: System Info
 Depiction: https://arx8x.github.io/depictions/systeminfo.html
 Author: ARX8x
+
+Package: uk.local.waosversion
+Architecture: iphoneos-arm64
+Version: 0.3.74
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 460
+Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64/551uk.waosversion_0.3.74_iphoneos-arm64.deb
+Size: 62828
+MD5sum: fd7ef2f457024f9fb4a36530300e4bfb
+SHA1: 2d66e50d891514941d110490c0abb41894cec6fd
+SHA256: e2a950df2e7598b3b377f9ae2d339388100e5b0f52de49bff99553324607b337
+SHA512: cb319e54e39591438686387f27b6b11d3a525c9e8e3212345e25d55acbdb3f5721d8e993b123ab96ad6470d19ca3adda6dabc403e69562fbebc466c70a623b33
+Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
+Name: WAOSVersion
 
 Package: ai.akemi.appinst
 Architecture: iphoneos-arm64
@@ -17294,6 +17315,27 @@ SileoDepiction: https://repo.anthopak.dev/depiction/native/com.anthopak.quickpre
 ModernDepiction: https://repo.anthopak.dev/depiction/native/com.anthopak.quickprefs-rootless.json
 Icon: https://repo.anthopak.dev/assets/com.anthopak.quickprefs-rootless/icon.png
 Author: AnthoPak <anthopakdev@gmail.com>
+
+Package: com.antonym.easyswipe
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: Antony .M <ezrahftw@gmail.com>
+Installed-Size: 404
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: libactivator (<< 1.8.3)
+Filename: ./debians/iphoneos-arm64/com.antonym.easyswipe_1.0.2_iphoneos-arm64.deb
+Size: 18900
+MD5sum: d1e0a95aff932a70f8c32621e9c99468
+SHA1: 9e55e261336bd582a45027d94fe9a85aeefc7fa3
+SHA256: 30d1cd346f2165d590e5ef678eed3a3747efc230e0f830ec2d8222d0e7671047
+SHA512: 32d2bd2dda2e44fd0eb5c73bfea79555b1a4778120d01e961be99b22eefa24959ff3d6903f5209c5d8990f2978195219606f72fb1a76fac5070b538c8248c47f
+Description: Split the home screen swipe down into zones and pick an action for each side.
+Tag: compatible_min::ios15.0
+Author: Antony .M <ezrahftw@gmail.com>
+Name: EasySwipe
+Icon: https://img.chariz.cloud/icon/easyswipe/icon@3x.png
+Depiction: https://chariz.com/get/easyswipe
 
 Package: com.apextweaks.veza
 Architecture: iphoneos-arm64
@@ -33118,14 +33160,14 @@ Architecture: iphoneos-arm64
 Version: 0.3.74
 Section: Tweaks
 Maintainer: 551UK
-Installed-Size: 700
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Installed-Size: 460
+Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
 Filename: ./debians/iphoneos-arm64/uk.local.waosversion_0.3.74_iphoneos-arm64.deb
-Size: 78540
-MD5sum: e2510efc2a466f47455ca4107621a47d
-SHA1: cb09d1f3f256c988b4f79772b52eb679344030fb
-SHA256: 7ddba123e76e05412437b71d2b3fa93f3bc61f6975f75ab6a2cb0faa37d8d06e
-SHA512: 8d5cda9b776d7f915a708dcf3d961798187c7c5e0fee618834f1ee9649eebd95a4bf335e724cb60c789394971bbcc260f439f056975709398fd50a4a308b0cd6
+Size: 62828
+MD5sum: fd7ef2f457024f9fb4a36530300e4bfb
+SHA1: 2d66e50d891514941d110490c0abb41894cec6fd
+SHA256: e2a950df2e7598b3b377f9ae2d339388100e5b0f52de49bff99553324607b337
+SHA512: cb319e54e39591438686387f27b6b11d3a525c9e8e3212345e25d55acbdb3f5721d8e993b123ab96ad6470d19ca3adda6dabc403e69562fbebc466c70a623b33
 Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
 Name: WAOSVersion
 
@@ -35288,6 +35330,28 @@ SileoDepiction: https://repo.anthopak.dev/depiction/native/com.anthopak.quickpre
 ModernDepiction: https://repo.anthopak.dev/depiction/native/com.anthopak.quickprefs-rootless.json
 Icon: https://repo.anthopak.dev/assets/com.anthopak.quickprefs-rootless/icon.png
 Author: AnthoPak <anthopakdev@gmail.com>
+
+Package: com.antonym.easyswipe
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Tweaks
+Maintainer: Antony .M <ezrahftw@gmail.com>
+Installed-Size: 404
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: libactivator (<< 1.8.3)
+Filename: ./debians/iphoneos-arm64e/com.antonym.easyswipe_1.0.2_iphoneos-arm64e.deb
+Size: 25636
+MD5sum: aaa18c73e8b62349857c9b3436044fe8
+SHA1: 32440cf9df6be79615949f0f6ce8c12b47e06e8d
+SHA256: 3e81fc3464757ac4887e5d6a4823457a09883d8b8020dd4ce40c368d0ae193eb
+SHA512: fee0331254985d492d42378438b5ebbc95af7d9a29bb2d4294aac0498da37a5cd3386a7362baeb93169ad68ebf196e073fe232c05baf0a5d30e8c53b9fa4362f
+Description: Split the home screen swipe down into zones and pick an action for each side.
+Tag: compatible_min::ios15.0
+Author: Antony .M <ezrahftw@gmail.com>
+Name: EasySwipe
+Icon: https://img.chariz.cloud/icon/easyswipe/icon@3x.png
+Depiction: https://chariz.com/get/easyswipe
 
 Package: com.anubistweaks.keyswipe11
 Architecture: iphoneos-arm64e
@@ -50887,14 +50951,13 @@ Architecture: iphoneos-arm64e
 Version: 0.3.74
 Section: Tweaks
 Maintainer: 551UK
-Installed-Size: 668
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: ./debians/iphoneos-arm64e/uk.local.waosversion_0.3.74_iphoneos-arm64e.deb
-Size: 77440
-MD5sum: 2927417baf24688a51ce07bbf5b923c5
-SHA1: 03a2e0fa37dd9431055f81e079e573a31332d44e
-SHA256: e8041f3441b36fb8933d4b525761779ac2270cf7cdb43fec38cb72deaaf4100f
-SHA512: 8525692e155f62caab7733af2bb22a2b23558507fdb833807e8a99ff00098a1c785c7262d32a318f7ee62612bef70785a42f7ea888037d40b5f3143bf3b2c814
+Size: 77320
+MD5sum: 77a3a0c7ecb937ed6049b20552cb6b3b
+SHA1: fe894a634a415a4a45980a2100c3741a80a627ff
+SHA256: b729aa77ba84b3b8e7b9b5aff97656fdcabd92222325fd3bece118574541b44d
+SHA512: 9b9b65c0949eb60775e3c4b7d50c60e76df0ebf6c15f033fa607621cbf396fdeab3ff4f099ea745651bdcafd95108ae1b8b9931d37c5c0bcd7ef6818f777efe6
 Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
 Name: WAOSVersion
 
