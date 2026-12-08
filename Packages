@@ -12340,6 +12340,22 @@ Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/co
 
 Package: com.w3ltyyy.lead
 Architecture: iphoneos-arm
+Version: 2.0.4
+Section: Tweaks
+Maintainer: w3ltyyy
+Installed-Size: 6864
+Filename: ./debians/iphoneos-arm/com.w3ltyyy.lead_2.0.4_iphoneos-arm.deb
+Size: 1432890
+MD5sum: 0883eac34a2b5b2b5fdfa6bbb7d0e56d
+SHA1: 75f443aeb7cd2eb8b3462dcf1a9d5ab44174d6e0
+SHA256: e2a0e19e5623cc464ec708d7b2d1e81744ecafd2657dcf17548e7b178a7b6fa9
+SHA512: d6e8dfdbd566aab7ba03aa61f84f1fa5a68cdd310d4dd3c214f5305d2c2137ac9870d574d428cd430bfb84c80466b731cf79493b664246ae569f8ac1511334fb
+Description: The best Tweak For Telegram iOS
+Name: Lead
+Author: w3ltyyy
+
+Package: com.w3ltyyy.lead
+Architecture: iphoneos-arm
 Version: 2.0
 Section: Tweaks
 Maintainer: w3ltyyy
@@ -29362,6 +29378,22 @@ Description: The best Tweak For Telegram iOS
 Name: Lead
 Author: w3ltyyy
 Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png?raw=true
+
+Package: com.w3ltyyy.lead
+Architecture: iphoneos-arm64
+Version: 2.0.4
+Section: Tweaks
+Maintainer: w3ltyyy
+Installed-Size: 6864
+Filename: ./debians/iphoneos-arm64/com.w3ltyyy.lead_2.0.4_iphoneos-arm64.deb
+Size: 1433496
+MD5sum: 68783d3783d6288c4d64bd21e36a944a
+SHA1: 79ae502c878e9e2473b0ba2968c01b35711dd7f1
+SHA256: c43972565da40085027acd7863ffebb460efd2e0ffb733c1f065ddcba1f3035b
+SHA512: 4f2cdd9a22d6ad6715d5548bcafe7e4789be73abb63cdc271b06f5e2b0b32efe43c08a9909d3e3ac52c4ece9dfecfdb4190455b7e1cdbc9668638827e47e1533
+Description: The best Tweak For Telegram iOS
+Name: Lead
+Author: w3ltyyy
 
 Package: com.w3ltyyy.lead
 Architecture: iphoneos-arm64
@@ -47575,6 +47607,22 @@ Description: The best Tweak For Telegram iOS
 Name: Lead
 Author: w3ltyyy
 Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png?raw=true
+
+Package: com.w3ltyyy.lead
+Architecture: iphoneos-arm64e
+Version: 2.0.4
+Section: Tweaks
+Maintainer: w3ltyyy
+Installed-Size: 6864
+Filename: ./debians/iphoneos-arm64e/com.w3ltyyy.lead_2.0.4_iphoneos-arm64e.deb
+Size: 1436652
+MD5sum: 596467c85ae4a8ee4e363f8bfa1052f6
+SHA1: 5a07d1275da086e10b6dfbffabd567a4e577a846
+SHA256: db217c15a2496edbafacbd21e085fea230a166a4ebd589e3d372302f171133aa
+SHA512: e821fc323bad4ec4e86b6f18ee434ab92f1a8f69c7d3ebfe8b410fc045b2060c8dbc052ab2e2db1ae9bf1e18b4ca59e9fb4730bb2c33ed4001a50054a288e5aa
+Description: The best Tweak For Telegram iOS
+Name: Lead
+Author: w3ltyyy
 
 Package: com.w3ltyyy.lead
 Architecture: iphoneos-arm64e
