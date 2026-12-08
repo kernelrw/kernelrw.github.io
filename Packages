@@ -15388,6 +15388,22 @@ Description: Ignore unwanted calls!
 Name: WAIgnoreCalls
 Author: nowesr1
 
+Package: uk.local.waosversion
+Architecture: iphoneos-arm
+Version: 0.3.75
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 668
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm/uk.local.waosversion_0.3.75_iphoneos-arm.deb
+Size: 77480
+MD5sum: 035653c3c17d8c83d5f896353ed0e69d
+SHA1: 41c9e480fb6c0fec234ca7ac2a8ad35dd04c0132
+SHA256: 5663e5b95357802d80b7a9d1114628158da12d889a0015d8bcea40aabee6158e
+SHA512: 3cd2679ccb9ed24258f7e8203f26c39207d91411fa4111819b4ede2e30db75a5d0735e41a26ce36d8a3f2fc007d0b02668ddff9b8ebe1b4de9c1605b5d724794
+Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
+Name: WAOSVersion
+
 Package: wiki.qaq.trapp.jb
 Architecture: iphoneos-arm
 Version: 4.2-3550
@@ -33171,6 +33187,22 @@ SHA512: cb319e54e39591438686387f27b6b11d3a525c9e8e3212345e25d55acbdb3f5721d8e993
 Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
 Name: WAOSVersion
 
+Package: uk.local.waosversion
+Architecture: iphoneos-arm64
+Version: 0.3.75
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 700
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64/uk.local.waosversion_0.3.75_iphoneos-arm64.deb
+Size: 79064
+MD5sum: 12c7e5b34f1033bf07c4b2bca6384230
+SHA1: 9c36496a93d82a58ab3d3b526aa9b1e088d293e8
+SHA256: bc14cadcf7f5f07a7bf44167cdf458f6aa806206cb62fc931eff3491f1d92386
+SHA512: dfacf9ae425cb03a43a8b5c69c7e79c454c9432b80c5e5d9967880d00bdeb08dd06c3ea7fabc83bae08eb6c20e99919e2a1a2903f7a70128e5debe1b1ce0781e
+Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
+Name: WAOSVersion
+
 Package: weeb.lillie.youtubedislikesreturn
 Architecture: iphoneos-arm64
 Version: 1.12.0
@@ -50578,6 +50610,25 @@ Icon: file:///var/jb/Library/PreferenceBundles/ClassicFoldersSettings.bundle/ico
 Name: ClassicFolders 3
 Author: CoolStar
 
+Package: org.coolstar.libhooker-configurator
+Architecture: iphoneos-arm64e
+Version: 1.5.2
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Filename: ./debians/iphoneos-arm64e/org.coolstar.libhooker-configurator_1.5.2_iphoneos-arm64e.deb
+Size: 299568
+MD5sum: d7b433dad6d04fa15676530da6afe650
+SHA1: ab6ef1b57f0d2fbf648946e0c7f02909d5a8075f
+SHA256: ae6a04f236c15514dea2a49edab2a043156b267c241912b219310985da48d05f
+SHA512: 587bc089393719d2918d5069d4ffcee037fc7099de066542709a7df886a71cff534c3d3717fecc7c31c5ad6b1a1991a428637606477b62c88a41ba7ceecc95c9
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Name: libhooker Configurator
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+
 Package: org.coolstar.libhooker
 Architecture: iphoneos-arm64e
 Version: 1.6.9-11+roothide
@@ -50599,6 +50650,28 @@ Description: libhooker engine, tweak loader and safe mode for iOS 16+ roothide
 Name: libhooker (roothide port)
 Author: CoolStar and contributors
 icon: https://huayuarc.github.io/icon/libhooker.jpg
+
+Package: org.coolstar.libhooker
+Architecture: iphoneos-arm64e
+Version: 1.6.9-25+roothide
+Priority: optional
+Section: Tweak Injection
+Maintainer: libhooker roothide port contributors
+Installed-Size: 580
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Depends: firmware (>= 16.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Filename: ./debians/iphoneos-arm64e/org.coolstar.libhooker_1.6.9-25+roothide_iphoneos-arm64e.deb
+Size: 50548
+MD5sum: 78af7b392d303033c9e12d350deb3303
+SHA1: da1f8430d226ef8b81f2707191869dfb9f53ca5b
+SHA256: 252b981d062c3b1958a67b4ac3db7e7699f11e9d42006fe5118e49a3b5825d6d
+SHA512: 90b932d0af3287b578e7f0ccd371594571445b9e6c2b3897d5253338755902bb594ec6b84957185c40a9ed069e732e42e7e4857b8b16b649ef0194d55783e213
+Description: libhooker engine, tweak loader and safe mode for iOS 16+ roothide
+Name: libhooker
+Author: CoolStar and contributors
+Icon: https://apt.002599.xyz/web/icon/org.coolstar.libhooker.png
 
 Package: org.coolstar.sileo
 Architecture: iphoneos-arm64e
@@ -50958,6 +51031,22 @@ MD5sum: 77a3a0c7ecb937ed6049b20552cb6b3b
 SHA1: fe894a634a415a4a45980a2100c3741a80a627ff
 SHA256: b729aa77ba84b3b8e7b9b5aff97656fdcabd92222325fd3bece118574541b44d
 SHA512: 9b9b65c0949eb60775e3c4b7d50c60e76df0ebf6c15f033fa607621cbf396fdeab3ff4f099ea745651bdcafd95108ae1b8b9931d37c5c0bcd7ef6818f777efe6
+Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
+Name: WAOSVersion
+
+Package: uk.local.waosversion
+Architecture: iphoneos-arm64e
+Version: 0.3.75
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 668
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64e/uk.local.waosversion_0.3.75_iphoneos-arm64e.deb
+Size: 78384
+MD5sum: 3bdced98fe55944c939db00b679e6ce6
+SHA1: 7252618553820291f39b68614d756833f0f8db40
+SHA256: 3612791763647443b07b3368d2cfa05da11c6ed72eede53cb6886bd67addcbea
+SHA512: b2bb6953172971fa8c6732199d0e57ca5469b7ac08e2419830405b9c286b6de633d8953daf7abc4ecf4a34f7903ab0f76e4130f556be1ba0dac1ab507b43b85a
 Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
 Name: WAOSVersion
 
