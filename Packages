@@ -9256,6 +9256,24 @@ Description: A tweak which brings back the old Twitter experience, with the feat
 Name: NeoFreeBird
 Author: NeoFreeBird
 
+Package: com.nfb.tweak
+Architecture: iphoneos-arm
+Version: 7.4.1-1+debug
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 14548
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debians/iphoneos-arm/com.nfb.tweak_7.4.1-1+debug_iphoneos-arm.deb
+Size: 4939632
+MD5sum: 4eb48828036f071a995c93151570bb1f
+SHA1: 0b35dcd3e9225f927d0ce7e2f1721e9a4a508633
+SHA256: ad6e95792c53a293929305291597402b094e4e8669fed9f3531c2a09d2d421e9
+SHA512: 41078dd18bc0cf7186804ce7a373ea91d88f29bab58d92b69041916efe3279c3cb5d319459c00a3d230cc70bf52f384f4734fb865d33fe6558335c61c3bc563b
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
 Package: com.nguyenasang.snmessenger
 Architecture: iphoneos-arm
 Version: 1.0.0
@@ -12026,6 +12044,25 @@ Description: Lightweight bypass for WhatsApp iOS version deprecation, security b
 Name: WAImmortal Lite
 Author: turkbro
 
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm
+Version: 2027-HOHO
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 240
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debians/iphoneos-arm/com.turkbro.waimmortal.lite_2027-HOHO_iphoneos-arm.deb
+Size: 29568
+MD5sum: 09995ef9ff547fa99922a0a842ea98a8
+SHA1: 9cedf6b27754b62f28c3a0af161d7ebdcf457a47
+SHA256: e464946bc1ba7c277de72586e7d5fdb2b57891f4f1f24177aadb31e707512a71
+SHA512: 88995ffa63857cc8ffc151a71fc61eb75b77341b08e707c3544aaed207f9c1fe0654192b3da037b0562190764670d879e552344e6363d7435c249655812a414d
+Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootless jailbreaks (iOS 15-18)
+Name: WAImmortal Lite
+Author: turkbro
+
 Package: com.turkbro.waimmortal
 Architecture: iphoneos-arm
 Version: 1.2.0
@@ -12060,6 +12097,25 @@ MD5sum: 550f13ce6439ba157f9e109008dd6fd8
 SHA1: 1183d01c3d8ea95d8bbdf313834bcc71509cd115
 SHA256: 9709a04e378410a00e81904ad82059621da20f9616d9d899111098617eff7d91
 SHA512: 8bc396571c585c01a0cff7c439ea68adcca51df17a5aa2ad1db22ef20abb2e2d2e8d477f05c166a06f640579afd2384a9947eee7216532058d3101868a156730
+Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
+Name: WAImmortal
+Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm
+Version: 2027-HOHO
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 536
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debians/iphoneos-arm/com.turkbro.waimmortal_2027-HOHO_iphoneos-arm.deb
+Size: 113050
+MD5sum: ad85ae8f01236e629c9fff14f3e4d43f
+SHA1: 94e6028646cdf06c69ff9d970b302e049804856d
+SHA256: 411c574f3af89be6a748738b5e4464bb3d95af1e7a17a5cf8938321763a80c99
+SHA512: a46e0ab727e832132485f1ff452216c1298fd8a715a4e065e1f070c9cd8e629eb34c19420df93bc593262436936fa27635711f93f7ed05ec03f034bd8b2b2ccf
 Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
 Name: WAImmortal
 Author: turkbro
@@ -25573,6 +25629,24 @@ Description: A tweak which brings back the old Twitter experience, with the feat
 Name: NeoFreeBird
 Author: NeoFreeBird
 
+Package: com.nfb.tweak
+Architecture: iphoneos-arm64
+Version: 7.4.1-1+debug
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 14548
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debians/iphoneos-arm64/com.nfb.tweak_7.4.1-1+debug_iphoneos-arm64.deb
+Size: 4939756
+MD5sum: c79d548528f28940a22c90b030532798
+SHA1: 0e0488820c30f9a2816c86ebb2dddefd1a953873
+SHA256: 9d7441b6f1d5d9b04d87815eb5b3837446888d8f0a64867f9a3dee5db4456b1f
+SHA512: 56153a8fa318e7d2cd6d8505ef28f7ee7ad39a9eac95c632a1c3987a5e4e090213860955238b38bf961e2524e604c3118a75eab205dae181224d9083320f65b7
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
 Package: com.nguyenasang.snmessenger
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -29016,6 +29090,25 @@ Description: Lightweight bypass for WhatsApp iOS version deprecation, security b
 Name: WAImmortal Lite
 Author: turkbro
 
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm64
+Version: 2027-HOHO
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 240
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debians/iphoneos-arm64/com.turkbro.waimmortal.lite_2027-HOHO_iphoneos-arm64.deb
+Size: 29738
+MD5sum: d893e6c24685b76bc1010442c17b769a
+SHA1: 661afc8e64e00ef51ecd10a84b42294c15b79ab3
+SHA256: 7b66d66ac11fba8d137b9c418b849e38768f7b6405e64c3d0b65b786494c628b
+SHA512: 7652b41178e81938c82aeaa04c6af5d1f8d5dfebef248b59c2971b7385f73f99355d32b6fc1d9dbc7c706372924220f68f968c9a6eba4fa8e0ef71d1f1f65fbb
+Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootless jailbreaks (iOS 15-18)
+Name: WAImmortal Lite
+Author: turkbro
+
 Package: com.turkbro.waimmortal
 Architecture: iphoneos-arm64
 Version: 1.2.0
@@ -29050,6 +29143,25 @@ MD5sum: 3c6ac165932bafe7eb40dfe9a5025195
 SHA1: f2bc291c82b2bd52235bcdf62ee2db5f5929a848
 SHA256: 797caf839ec54d9ead1178d70b661a95cdf67ae2704a93fff9e032c9d1b8c524
 SHA512: 77c126e89b81cc96daa07c90570b599b7a1ee7bd5bf075c077f46a113667bb824ccbbb4ae7238f51c850681a346f0791230f9a95141508af19a806cd9e7f915c
+Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
+Name: WAImmortal
+Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm64
+Version: 2027-HOHO
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 536
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debians/iphoneos-arm64/com.turkbro.waimmortal_2027-HOHO_iphoneos-arm64.deb
+Size: 114048
+MD5sum: fdc52b90d49c654b75a815e82771a4ec
+SHA1: 8dfb7b4c6bc2e3e122f35cf8c7f3e1f9fceccbb7
+SHA256: bde116ab8f535e4e18ca105a115fc215660ae010c0b477f3d439c9fb2dbe72e6
+SHA512: 3bf71c278ef10fc6525a99e8ed4180457f308a58d3e12a93cb047ea74e9bd03fe78297f3646c504a2890e4087c2c22c02039f86e21f3ddd1948e5a9798150be9
 Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
 Name: WAImmortal
 Author: turkbro
@@ -43146,6 +43258,25 @@ Description: A tweak which brings back the old Twitter experience, with the feat
 Name: NeoFreeBird
 Author: NeoFreeBird
 
+Package: com.nfb.tweak
+Architecture: iphoneos-arm64e
+Version: 7.4.1-1+debug
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 14548
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debians/iphoneos-arm64e/com.nfb.tweak_7.4.1-1+debug_iphoneos-arm64e.deb
+Size: 11871804
+MD5sum: eb38a899c5065cec0a27268693aef87b
+SHA1: de31ff0f9ce9da16259eea469acceccded062a08
+SHA256: 0ab706f7136bd7170a78bdf01bce458e53a14b273b161ac34b274cd0e7cdfe3d
+SHA512: 677430b3cd14148e06d72d94a5faa4f52ce2881cb68f6723c4857b7ccfe99b93832c4ca4e6a6d41050e43ac523f5e08e1ec76048287539e3c23b0aa449261bc1
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
 Package: com.nguyenasang.snmessenger
 Architecture: iphoneos-arm64e
 Version: 1.0.1
@@ -47213,6 +47344,25 @@ Description: Lightweight bypass for WhatsApp iOS version deprecation, security b
 Name: WAImmortal Lite
 Author: turkbro
 
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm64e
+Version: 2027-HOHO
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 240
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debians/iphoneos-arm64e/com.turkbro.waimmortal.lite_2027-HOHO_iphoneos-arm64e.deb
+Size: 29680
+MD5sum: e4cbb89c3b9af859094d788192cfc263
+SHA1: 07e0ce7fe1309f00e163db00e1bffad512472fa8
+SHA256: a76da37cccb03bd54bdc57a3f31a821d16d4d324bba2df0bf5ab2f9f254b3cb4
+SHA512: 6df65c52dc138bc21921f7f81802727414c503a738ac3035409e3f35fba621de1ab910a90a9b329eac392ac3ccba390673e0bc25c61e25cdbbfa06e275a83b50
+Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootless jailbreaks (iOS 15-18)
+Name: WAImmortal Lite
+Author: turkbro
+
 Package: com.turkbro.waimmortal
 Architecture: iphoneos-arm64e
 Version: 1.2.0
@@ -47248,6 +47398,25 @@ MD5sum: bec7dd6303489c8a32957f684e3f11f1
 SHA1: 6704106789d59a8b05edaf3f1f5272f0ac4bec58
 SHA256: 0f8bfc55b6ffa31d062df66b0c8f2a60b94054c35d349d6bb537fc9d915d9fb0
 SHA512: 4f0ca58d1da2b86fcc156afefadcb21b4c8e93e7072a394427eb6432316e828b9cecbcf43246bd90dd71c771fb3f8079f1231880c1eb1d7d9b8ccb0ecb672469
+Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
+Name: WAImmortal
+Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm64e
+Version: 2027-HOHO
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 536
+Depends: ellekit
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debians/iphoneos-arm64e/com.turkbro.waimmortal_2027-HOHO_iphoneos-arm64e.deb
+Size: 113342
+MD5sum: 38e863573578c9030ff0c76dbb4379e7
+SHA1: b7eacfb3dc8044659febd8e2615e0c8fda5f451d
+SHA256: e9dd85aa56621eb5df74e818bd975b43a6f82aaea267e11c2c5efe80a581e733
+SHA512: 4050f7a7a11d6c35a37ee299efcdec3103cea7736958dd84631110f8f34623d97e4acf17c08d09ccbcfa29c1f65c0ab58c589bf20b13e97bee9fc200a81c9009
 Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
 Name: WAImmortal
 Author: turkbro
