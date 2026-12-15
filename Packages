@@ -15514,6 +15514,22 @@ SHA512: 3cd2679ccb9ed24258f7e8203f26c39207d91411fa4111819b4ede2e30db75a5d0735e41
 Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
 Name: WAOSVersion
 
+Package: uk.local.waosversion
+Architecture: iphoneos-arm
+Version: 0.3.88
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 588
+Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm/uk.local.waosversion_0.3.88_iphoneos-arm.deb
+Size: 74136
+MD5sum: 1c68a59e6ae4dde97e325e5a70711d31
+SHA1: fd2e0843b3cc83231d0622bff4486033141d4933
+SHA256: 269eb7bb45cb95c5dc21b97ac93cab0828a602eeeb20cfee7b1553e093f15a97
+SHA512: c1c8cff2bfff397164fd3dbd4869fcebd55829f2b79b93ae56276eac9dda8c46b80051d284d7ca983ae654c8f187102d162eecb1946c6133c5f32bd1ff7421d7
+Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
+Name: WAOSVersion
+
 Package: wiki.qaq.trapp.jb
 Architecture: iphoneos-arm
 Version: 4.2-3550
@@ -33420,6 +33436,22 @@ MD5sum: 12c7e5b34f1033bf07c4b2bca6384230
 SHA1: 9c36496a93d82a58ab3d3b526aa9b1e088d293e8
 SHA256: bc14cadcf7f5f07a7bf44167cdf458f6aa806206cb62fc931eff3491f1d92386
 SHA512: dfacf9ae425cb03a43a8b5c69c7e79c454c9432b80c5e5d9967880d00bdeb08dd06c3ea7fabc83bae08eb6c20e99919e2a1a2903f7a70128e5debe1b1ce0781e
+Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
+Name: WAOSVersion
+
+Package: uk.local.waosversion
+Architecture: iphoneos-arm64
+Version: 0.3.88
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 476
+Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64/uk.local.waosversion_0.3.88_iphoneos-arm64.deb
+Size: 67780
+MD5sum: 6a60c2b314849baeb407e8fa3a1502fe
+SHA1: e9c2fa2bbda0cb6738bd4d1edf65abbff0bf6d2a
+SHA256: 1edc76b2212c0580a7577f8fc17150f3f216f512b40d07d8fc32b956ba548fbe
+SHA512: be179c3f6c72101048c15806479cdb9acc52ceda3ab443c64968efd6abd819e8d33b3bcaa1b42c0d05429c49a49bcd5006e147fc87fd7517cfc7e28e203cc31c
 Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
 Name: WAOSVersion
 
@@ -51378,6 +51410,22 @@ MD5sum: 3bdced98fe55944c939db00b679e6ce6
 SHA1: 7252618553820291f39b68614d756833f0f8db40
 SHA256: 3612791763647443b07b3368d2cfa05da11c6ed72eede53cb6886bd67addcbea
 SHA512: b2bb6953172971fa8c6732199d0e57ca5469b7ac08e2419830405b9c286b6de633d8953daf7abc4ecf4a34f7903ab0f76e4130f556be1ba0dac1ab507b43b85a
+Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
+Name: WAOSVersion
+
+Package: uk.local.waosversion
+Architecture: iphoneos-arm64e
+Version: 0.3.88
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 476
+Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64e/uk.local.waosversion_0.3.88_iphoneos-arm64e.deb
+Size: 67008
+MD5sum: 67c23b49e006c83df34bf0aba0fe66b6
+SHA1: d701e30641c1176d26b9a771249d0fe256676045
+SHA256: aefe3c54e6fbff62c3c74d72491a026917d7093f97e6584fb56ae42245a21ed3
+SHA512: 30157136d2a8c70e823c9a6f7ef8e90b2a70846220ef1694eb8d8cca40e5fef1a1bdbb452700a965746fcb8afd1abe64caa5a549952d4036a87611cafc65a2fb
 Description: Experimental jailbreak tweak that spoofs iOS version identifiers within WhatsApp to help maintain compatibility on older iOS versions.
 Name: WAOSVersion
 
