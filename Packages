@@ -8257,6 +8257,23 @@ Description: Tweak that changes the background color of Now Playing widget of th
 Name: MediaColor
 Author: Nathan Senter
 
+Package: com.nathan.notetheringdetection
+Architecture: iphoneos-arm
+Version: 1.0
+Section: Tweaks
+Maintainer: Nathan Senter
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debians/iphoneos-arm/com.nathan.notetheringdetection_1.0_iphoneos-arm.deb
+Size: 3312
+MD5sum: f95d2cfd6e0f311dc2aefbb5e7a239a1
+SHA1: be6df678861ed0af61c189eb258c70e18b503a4a
+SHA256: 2e4a89fee4d2a701ea66199b1e4f4b1add4f2ddf2a45cb427dbee81bac70d092
+SHA512: e865b4b209c9e920dc5112406019f92d3e40636bdede3aad5cf41737cd023d6be9889238772933101b6b339d17a7e74cd57e1df8261294026aacf1153800715b
+Description: A Tweak that bypasses your carriers Tethering detection!
+Name: NoTetheringDetection
+Author: Nathan Senter
+
 Package: com.nathan.pinghooker
 Architecture: iphoneos-arm
 Version: 1.2
@@ -9270,6 +9287,24 @@ MD5sum: 4eb48828036f071a995c93151570bb1f
 SHA1: 0b35dcd3e9225f927d0ce7e2f1721e9a4a508633
 SHA256: ad6e95792c53a293929305291597402b094e4e8669fed9f3531c2a09d2d421e9
 SHA512: 41078dd18bc0cf7186804ce7a373ea91d88f29bab58d92b69041916efe3279c3cb5d319459c00a3d230cc70bf52f384f4734fb865d33fe6558335c61c3bc563b
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
+Package: com.nfb.tweak
+Architecture: iphoneos-arm
+Version: 7.5.0-1+debug
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 14632
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debians/iphoneos-arm/com.nfb.tweak_7.5.0-1+debug_iphoneos-arm.deb
+Size: 4957678
+MD5sum: b73b7f098dd5a130111e4cdc59011b6d
+SHA1: 12a79db5d837ffdfea183c5485f37ad1087ef322
+SHA256: 4300b6878f812f86baee9d2f99850fc2ef79640a1bb22219dff4529852fd931a
+SHA512: be4a3c4b51fca76596dd11c017dba44cd1af44ae47867cdd5b146f66b9b3f95a236e19d7b8da6d612585205e488b5cfd9956cac2868972eddd2a276d9726c258
 Description: A tweak which brings back the old Twitter experience, with the features of X.
 Name: NeoFreeBird
 Author: NeoFreeBird
@@ -24727,6 +24762,23 @@ Description: A Tweak that makes the island look mini when playing music!
 Name: MiniIsland
 Author: Nathan Senter
 
+Package: com.nathan.notetheringdetection
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: Tweaks
+Maintainer: Nathan Senter
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debians/iphoneos-arm64/com.nathan.notetheringdetection_1.0_iphoneos-arm64.deb
+Size: 3110
+MD5sum: bcb8631e6280ea2dae96434601c4323e
+SHA1: cb2dcbcb6222bc5bee776a0ea08455c96e28c24c
+SHA256: 78cbf91d8252be0d8dd77b0c9c64700964d44d6b779360ab3541a1823aeb9a2c
+SHA512: 55e701cc2aa79956f5657953718df36fd3bc7f324b30c73ab080f43d957fd6b074f904377427394e147d77e62da5041f71ea7e032ce11abc32bdc3b4fd5597bd
+Description: A Tweak that bypasses your carriers Tethering detection!
+Name: NoTetheringDetection
+Author: Nathan Senter
+
 Package: com.nathan.oldmessagesui
 Architecture: iphoneos-arm64
 Version: 1.0
@@ -25811,6 +25863,24 @@ MD5sum: c79d548528f28940a22c90b030532798
 SHA1: 0e0488820c30f9a2816c86ebb2dddefd1a953873
 SHA256: 9d7441b6f1d5d9b04d87815eb5b3837446888d8f0a64867f9a3dee5db4456b1f
 SHA512: 56153a8fa318e7d2cd6d8505ef28f7ee7ad39a9eac95c632a1c3987a5e4e090213860955238b38bf961e2524e604c3118a75eab205dae181224d9083320f65b7
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
+Package: com.nfb.tweak
+Architecture: iphoneos-arm64
+Version: 7.5.0-1+debug
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 14632
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debians/iphoneos-arm64/com.nfb.tweak_7.5.0-1+debug_iphoneos-arm64.deb
+Size: 4957556
+MD5sum: 24d8df7731cb2319e5026901197ac39b
+SHA1: 393ab3d96d2418b1aa9f9f2a0d96af978f95adbe
+SHA256: 25ac60fd046c72b5e38abc411bd302ef294a45c9083afd5bc3c98b447de22b40
+SHA512: f77344077c505e65d8d4cd785ac89f5711d92e0ed66d1c2cf0c28d7e944a2d4f75869517772116bb0ac751772cf0aa5c6d2d708322788dc9adcfd891e9c4b795
 Description: A tweak which brings back the old Twitter experience, with the features of X.
 Name: NeoFreeBird
 Author: NeoFreeBird
@@ -43150,6 +43220,24 @@ Description: A Tweak that makes the island look mini when playing music!
 Name: MiniIsland
 Author: Nathan Senter
 
+Package: com.nathan.notetheringdetection
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: Nathan Senter
+Installed-Size: 136
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debians/iphoneos-arm64e/com.nathan.notetheringdetection_1.0_iphoneos-arm64e.deb
+Size: 4514
+MD5sum: a647349a3d6963fd38dfcb8a03b25eaf
+SHA1: 0ead841306f8c53ebeebf26d1530f122958090a5
+SHA256: 08d7ace4957b5b37948c6e6c8e956366dc7cc3eb0f2e79f5868f97df61dd3b57
+SHA512: 58e690e3981c0ea7ad2010c0cc5e51ec1bbbbec65ba9128c4fa20e43df8bd4c5d7b61d60093dbeb3ea82da9668232be18a768a4e385eb880b7832ebdb26e3763
+Description: A Tweak that bypasses your carriers Tethering detection!
+Name: NoTetheringDetection
+Author: Nathan Senter
+
 Package: com.nathan.oldmessagesui
 Architecture: iphoneos-arm64e
 Version: 1.0
@@ -44191,6 +44279,25 @@ MD5sum: eb38a899c5065cec0a27268693aef87b
 SHA1: de31ff0f9ce9da16259eea469acceccded062a08
 SHA256: 0ab706f7136bd7170a78bdf01bce458e53a14b273b161ac34b274cd0e7cdfe3d
 SHA512: 677430b3cd14148e06d72d94a5faa4f52ce2881cb68f6723c4857b7ccfe99b93832c4ca4e6a6d41050e43ac523f5e08e1ec76048287539e3c23b0aa449261bc1
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+
+Package: com.nfb.tweak
+Architecture: iphoneos-arm64e
+Version: 7.5.0-1+debug
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 14632
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debians/iphoneos-arm64e/com.nfb.tweak_7.5.0-1+debug_iphoneos-arm64e.deb
+Size: 11908696
+MD5sum: e05e67a5edc12808cb2b5c950f194321
+SHA1: ed5a54a1897f471c07e345b2702db18d2ca56389
+SHA256: 88795e0783ddc9a94ff692657589ba1a7a51b2684bb9e066ce91277ccb00e3a9
+SHA512: 98ee1e40d608b36cef17a0086411a8212752a27bd3db8103fed8781e8c7e292aca6d5cd22610efe5499242656f20867b8684eb4899916f8bfb1d4e898d84f633
 Description: A tweak which brings back the old Twitter experience, with the features of X.
 Name: NeoFreeBird
 Author: NeoFreeBird
