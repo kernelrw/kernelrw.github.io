@@ -47488,6 +47488,24 @@ Description: Prevent your device from Auto-Locking when in low power mode
 Name: NoLowPowerAutoLock
 Author: Spark
 
+Package: com.spark.snowboard.blur
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 504
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.blur_2.0.6_iphoneos-arm64e.deb
+Size: 57924
+MD5sum: 1679fcbbc305ce369a3468f11db84fc1
+SHA1: 119ff6081909c8d1927016e770c92ea69765bce4
+SHA256: 6fc503e66605bd9f359ce8bef0a1267726dcee5930c0daf163ff6f2fe2ea0530
+SHA512: c3412dc4e9ff2b5e8a80c56f18b93251b395dbcc8fc79484049b033f0a5094ce8bba529218484fc449e053639ad5d7af0f1e3e6067b0c9c21140078369d861e9
+Description: Icon Blur and Liquid Glass for SnowBoard
+Name: SnowBoard Icon Blur Extension
+Author: Spark
+
 Package: com.spark.snowboard.dock
 Architecture: iphoneos-arm64e
 Version: 1.1.3~Beta4-rootless
@@ -47506,6 +47524,24 @@ Description: Dock for SnowBoard
 Name: SnowBoard Dock Extension
 Author: Spark
 
+Package: com.spark.snowboard.dock
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 504
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.dock_2.0.6_iphoneos-arm64e.deb
+Size: 50624
+MD5sum: bdbbaaeac4219127223b9a584784472d
+SHA1: 85f2db341f55ebf1df107525f1241a1eda5a1285
+SHA256: 3586bdc205fe214500c8bc81fc9d51466e29da63825a8acd001a02758ba93765
+SHA512: 74eb28a4044beab0be682975adcb3cc9b377d5add759796dad9cdda7fca36be5e87d5877fd7fcf023f45c9a831693f08f930974ea82f35a0658fd835b96d4757
+Description: Dock for SnowBoard
+Name: SnowBoard Dock Extension
+Author: Spark
+
 Package: com.spark.snowboard.effects
 Architecture: iphoneos-arm64e
 Version: 1.2.2-Beta2-rootless
@@ -47520,6 +47556,24 @@ MD5sum: 7e36014eed9e725eddcf55a74d5982af
 SHA1: bed8b468b632cd8a3072cc26ff883677f2cffc1b
 SHA256: bd418eb8ceb6735cd53acff6d7a9884af0e0dd14c392013436af8469e310757b
 SHA512: 1ed5c85a6e1931985d6d54cdb34272ff5e019a32323ddf3dcbff75333a1154f651f1333b90216220f54e2fe0cbed8a2f1c6b470ed48215fc07b500379b915583
+Description: Icon Effects for SnowBoard
+Name: SnowBoard Icon Effects Extension
+Author: Spark
+
+Package: com.spark.snowboard.effects
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 468
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.effects_2.0.6_iphoneos-arm64e.deb
+Size: 56644
+MD5sum: 7cdc552b76ec04b4c0716348de14e1c4
+SHA1: 7c863ed52e0c5e8125eb97e30309fb2b41bfcae5
+SHA256: 699faa1f7be29fde6982022cacc56d30872d5c17f82e6ee3dbdce1c17ea3f17a
+SHA512: ffba078c3da799c42955f5f4d46734281bbe9bbcc5e06f5cb97322bf21e95b88adf91953858bb2109f954106dad779b2e68ed2cab30e9b7585b146e3044e783f
 Description: Icon Effects for SnowBoard
 Name: SnowBoard Icon Effects Extension
 Author: Spark
@@ -47545,6 +47599,27 @@ Description: Fonts for SnowBoard
 Name: SnowBoard Fonts Extension
 Author: Spark
 
+Package: com.spark.snowboard.fonts
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 396
+Provides: com.ipr.bytafont, com.bytafont.bytafont3
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Conflicts: com.ipr.bytafont, com.bytafont.bytafont3
+Replaces: com.ipr.bytafont, com.bytafont.bytafont3
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.fonts_2.0.6_iphoneos-arm64e.deb
+Size: 31480
+MD5sum: a345a6e8a261cfbfa681d744b2a55f29
+SHA1: 40b20259b85ef3cb003be069166134f5cb56fb48
+SHA256: ee7ce083e5fafd6871061bea30e6e333000063cf853ff9311413a54d6a29e661
+SHA512: 226763cce247e2ffc4cbdb3d285dd2f3819dd3ef548e7d608c2e382762117ad1602756bed73c50975512b2d28c8206cbfde1911d27cf541d4b0dce4fc13a9c5e
+Description: Fonts for SnowBoard
+Name: SnowBoard Fonts Extension
+Author: Spark
+
 Package: com.spark.snowboard.labels
 Architecture: iphoneos-arm64e
 Version: 1.1.1~Beta4-rootless
@@ -47559,6 +47634,24 @@ MD5sum: 92285eccd54764b372171902b78434d6
 SHA1: 19f1f925c212912def57e02eb568f5606437560e
 SHA256: c32274e55114ce8c5202dd389efb95dd7943948636182ec62d150df110a729e2
 SHA512: 4997f8b76784f7275ce9c78147cb7e895e481877203e8c9d5ff81680b7eeb771e86275bbb5054564edfd9f974e2cd2683f573cd50943a4ea8ef51714c45a17f1
+Description: Labels for SnowBoard
+Name: SnowBoard Labels Extension
+Author: Spark
+
+Package: com.spark.snowboard.labels
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 372
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.labels_2.0.6_iphoneos-arm64e.deb
+Size: 22588
+MD5sum: 9a343c50b0d7a116e5979d03ce387e6d
+SHA1: a4a5fcbda0e8b837225d52cade3c2c054f5b11fa
+SHA256: 25908f770fb2ba4b8104fa7c523ceb7467fbfe746bc23580b4a71115cad40f4b
+SHA512: 8355c852269e1567a900b908309e201813cc8427acaaea2c1836ddd4fbc2f61c7376f1a4cfd2d7c43f85658b495671e43ca91330679c375bf3658c401fabe2fe
 Description: Labels for SnowBoard
 Name: SnowBoard Labels Extension
 Author: Spark
@@ -47581,6 +47674,42 @@ Description: Icon masks for SnowBoard
 Name: SnowBoard Icon Masks Extension
 Author: Spark
 
+Package: com.spark.snowboard.masks
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 396
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.masks_2.0.6_iphoneos-arm64e.deb
+Size: 39108
+MD5sum: 46f79c3e8b07cc68bb5264aca82ba7dd
+SHA1: 0a0c5d536eff4c721a9a9bd3323c64cf8be40c1a
+SHA256: df146940bc577253f7d26f6a3dcf752f9c6a7ae1f7df7ca55efb213c7d454c3b
+SHA512: 821dc4748c834a84bfd9b51b2093fd0caac07e6f6100c25b806c019735c673316741e26e6d43a52858d86bb895bcf87def567596cc060ec03c6ad7579a9b7251
+Description: Icon masks for SnowBoard
+Name: SnowBoard Icon Masks Extension
+Author: Spark
+
+Package: com.spark.snowboard.pagedots
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 380
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.pagedots_2.0.6_iphoneos-arm64e.deb
+Size: 30556
+MD5sum: b6c5b68c6d0d08b047d5e11185b8776b
+SHA1: ed00e2a9a28d67f71ae1eeb308d4cc19b93141c6
+SHA256: d03c3fe214a4909bd48b902b9419d110ce210f9a98d0e6cf0a3c57d05787703c
+SHA512: fd2de27e67de6cb04f30863a76d2dc41523a6c96858f26f88fac7e129245da048efe79723d97afe6bb0235f1a12d90ee796fda5e3c51d7cf4d787aee82c4355f
+Description: Page Dots for SnowBoard
+Name: SnowBoard Page Dots Extension
+Author: Spark
+
 Package: com.spark.snowboard.presetextension
 Architecture: iphoneos-arm64e
 Version: 1.1.0~Beta4-rootless
@@ -47595,6 +47724,24 @@ MD5sum: f007381d1c848dc82122ce9c534352d7
 SHA1: 26fa9866d66f797b33e6a9fabde97947bbbd46a6
 SHA256: 1153adc63d7b077598694fdcb1dbb16ff37a11a3a9afbbf7ba5137c9ce36d94f
 SHA512: 2ac56a8a0daa4a6a335d3c6f2257f6a5a63ca8327741157a05d4fd887e8f57a0993e24c8c039e6446c9cf4cc3d2b8fed3ae06d75edc3f27b458ac7289b1afce6
+Description: SnowBoard Presets Extension
+Name: SnowBoard Preset Extension
+Author: Spark
+
+Package: com.spark.snowboard.presetextension
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 508
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.presetextension_2.0.6_iphoneos-arm64e.deb
+Size: 55636
+MD5sum: c5ccfa8d7adbd228ac3ffc2d4c3233cc
+SHA1: 304f3e2e875ebaef98628bfaa92d1a345cb013fb
+SHA256: f619b74207a18aea023c2a294d1be93271d66566866a752c4fb9b6ab5d064996
+SHA512: 3252b0e4925ab889efcb032f2ab1dbdae3faef987803a9663977065e3397173a83fb4812fc6f4b5a8eb09c5e4203d814b8aecc8ed6f901bbb85e254ef8745fd1
 Description: SnowBoard Presets Extension
 Name: SnowBoard Preset Extension
 Author: Spark
@@ -47616,6 +47763,24 @@ Description: The missing piece of SnowBoard on Roothide (Relaxin), updated for i
 Name: SnowBoard Respring Extension
 Author: Spark & Kernelrw
 
+Package: com.spark.snowboard.respringextension
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 408
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.respringextension_2.0.6_iphoneos-arm64e.deb
+Size: 34984
+MD5sum: 7034ecbcf9cd82ef6708c42441436629
+SHA1: bfc9e2ae376b3e8c005c996d6741eb93fb197f90
+SHA256: 7ff48efa28f2ab17d2ac9dedead22312c6bf0bc719510e6b583469a8699d7bd1
+SHA512: 70dd56e609353f4236519ad2437fd443aab3f3a2d0db6851b01abba7a915598204c0d76b376e55a89a04fe29ce16c186e11ad60dd863b3fd75c7029bf33c4f84
+Description: Respring icon extension for SnowBoard
+Name: SnowBoard Respring Extension
+Author: Spark
+
 Package: com.spark.snowboard.settingsicons
 Architecture: iphoneos-arm64e
 Version: 1.0.26~Beta3-rootless
@@ -47632,6 +47797,63 @@ SHA256: d204eaa54b1cb3f8595764d9e82f0f9d236fe3cc56d7a1c398cf34d65cada63d
 SHA512: 5b63670f9e896ad8384258dbe6a6014e9a8ff4ae3cb7635eed832cf2a41403a7c2e944894df198803e8ae8332161d71beb6ea49818aebef2db92dd5f1c3321a0
 Description: Settings Icons for SnowBoard
 Name: SnowBoard Settings Icons Extension
+Author: Spark
+
+Package: com.spark.snowboard.settingsicons
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 540
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.settingsicons_2.0.6_iphoneos-arm64e.deb
+Size: 65952
+MD5sum: c6ca5fcb2c19d2ab3faf4b122db82b92
+SHA1: 6d1e0f3a13dc60b10e8179be9b0a80ae14ebb1da
+SHA256: a67c624cc2e640460f380aff494369a7e1fd318cc7ebe45bc1f8400701565a57
+SHA512: 52d4cda2a4c682045ee663f5cd94e4f4b514aa347e3419494fa60cf2fbeb26728aa437aa3c9c4f355708dc20b9582d830e4ad9a17dae891e65ca4d7c4d23814d
+Description: Settings Icons for SnowBoard
+Name: SnowBoard Settings Icons Extension
+Author: Spark
+
+Package: com.spark.snowboard.sharesheets
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 372
+Provides: com.ipr.bytasharesheet, com.bytasharesheet.bytasharesheet3
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Conflicts: com.ipr.bytasharesheet, com.bytasharesheet.bytasharesheet3
+Replaces: com.ipr.bytasharesheet, com.bytasharesheet.bytasharesheet3
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.sharesheets_2.0.6_iphoneos-arm64e.deb
+Size: 24372
+MD5sum: 24036f50b6051c44e5328d73b2980ffc
+SHA1: 7f9c0af0c9c1d30787c5a30ba5325518e8690ba3
+SHA256: eb92ff856e35535433d589fefb2af922aaa1e56008318a62d91edec4c992e4b2
+SHA512: 8af6e8d5962496c22aa307f70171b29e236120baaa14d61079736c8bea43e7e0f05f6bfd5ffc61945882d27ee27bc5523a1fd500c188b7f487101a5da4d6bdd0
+Description: Share Sheet for SnowBoard
+Name: SnowBoard Share Sheet Extension
+Author: Spark
+
+Package: com.spark.snowboard.sounds
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 340
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.sounds_2.0.6_iphoneos-arm64e.deb
+Size: 18532
+MD5sum: f1f4c166226002f616009272f030ef25
+SHA1: c87bd766851aa4edcf4b395a3ee4176b4db51930
+SHA256: 9a80c3ffb19aac6c7db601d172d1d9120a87514520afb5b993599e7834bf72a6
+SHA512: d90f83e2292aa30691262e9de7a505d3511e2cb4d6c6d17da83570db4dd8ec57a25267d2c146d891fbcda507efc350dfd0c2055581c50dd462a760fa117aa474
+Description: Sounds for SnowBoard
+Name: SnowBoard Sounds Extension
 Author: Spark
 
 Package: com.spark.snowboard.statusbar
@@ -47669,6 +47891,24 @@ Description: StatusBar for SnowBoard
 Name: SnowBoard StatusBar Extension
 Author: Spark
 
+Package: com.spark.snowboard.statusbar
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 412
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.statusbar_2.0.6_iphoneos-arm64e.deb
+Size: 38712
+MD5sum: 583470e5c666d22872dfab547c7fd182
+SHA1: 00efaecfcc184562fb5ffc1a43af9cdddf3d4565
+SHA256: cb70cc85c569592ba9945de73de23fc17cb9ddc7ef6d9f60883fd67ed41d2d74
+SHA512: 9f87fdc3e7e31a3f74dc7b860319f00be94b95e6c86345f83416c421206f1701030c05d14f35f6666ce45c0f32271ef2c1bd49fa25c196921a84f0d40211566f
+Description: StatusBar for SnowBoard
+Name: SnowBoard StatusBar Extension
+Author: Spark
+
 Package: com.spark.snowboard.ui
 Architecture: iphoneos-arm64e
 Version: 1.3.0~Beta2-rootless
@@ -47683,6 +47923,24 @@ MD5sum: d6a4c29ad21fb85913fb5569af277889
 SHA1: 8c1eddbddd017f6e259ec6143620b91c887cc399
 SHA256: af6b49263c24cae82dce4902f6a43d74dac130ec7f3c0e5325f29a309e332959
 SHA512: 0b9fedc743e22bbe2168772db8d53999f3c9fffcf03ffd26534552be553b964f4b91523f7a182dc5d2e2694989e06b315b1213dc553d1243e4d17d2a510aa5b6
+Description: UI Extension for SnowBoard
+Name: SnowBoard UI Extension
+Author: Spark
+
+Package: com.spark.snowboard.ui
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: SnowBoard Extensions
+Maintainer: Spark
+Installed-Size: 760
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard.ui_2.0.6_iphoneos-arm64e.deb
+Size: 87192
+MD5sum: 0c953cb07d018005cdac81f433561f44
+SHA1: bfb810eb3328f9cf6fe25202c0fefae7869e47df
+SHA256: 736d3a9b970ae7bfac042db58223db55cabcd45879080a9344f40d709ab73701
+SHA512: 3ed4bc94d50a03b276527164acb63384510deea5ce4f0a0dd55ffcfeab1d549e7914022567a23da20f9c0449f65c01125efd389e91b9319c57d84b5fcaeb1f2e
 Description: UI Extension for SnowBoard
 Name: SnowBoard UI Extension
 Author: Spark
@@ -47729,6 +47987,31 @@ Description: Snowboard theming engine
 Name: SnowBoard
 Author: Spark & Dennis D. Bednarz
 
+Package: com.spark.snowboard
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: Tweaks
+Maintainer: Spark & Dennis D. Bednarz <info@sparkdev.me>
+Installed-Size: 4103
+Provides: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Breaks: com.spark.snowboard.effects (<< 2.0.0)
+Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboard_2.0.6_iphoneos-arm64e.deb
+Size: 1427200
+MD5sum: 44ceac74a3541d07b8fe8f05e9eb44e7
+SHA1: efeacf7b2d8c5bd997d550432f2e2340bc77eb14
+SHA256: a0cd4f64aa94c403889ee3acbd61268b79aaa320d9fc00882739ff0a78d100ea
+SHA512: 4d9f2d7488f994ab7d7ea82d879b83aa5f1eec6d32be17ce8aed621ba8c727508f8f0061895be11c31a6afbd2056cc25fa7569e2f6f7c8afc58c8b3462740a3a
+Description: Snowboard theming engine
+Tag: compatible_min::ios13.0
+Author: Spark & Dennis D. Bednarz <info@sparkdev.me>
+Name: SnowBoard
+Icon: https://img.chariz.cloud/icon/snowboard/icon@3x.png
+Depiction: https://chariz.com/get/snowboard
+
 Package: com.spark.snowboardapplication
 Architecture: iphoneos-arm64e
 Version: 1.1.0~Beta4-rootless
@@ -47744,6 +48027,24 @@ SHA1: f4c5c188ddc2a0b2d7e665ebc0147f00e9079796
 SHA256: 780ba067ea6237067f80d1cacdb065097b609793573320b7d1e3f8bb6c407207
 SHA512: 594b3be585ee78bff0cb70de7c34af993899b4f5e2f5df30f10531951c4cf581e0a9e79b6b2e5003b5765a9c00d00c7903e39697a96472cadd16aa6601ec9fa0
 Description: An awesome application!
+Name: SnowBoard
+Author: Spark
+
+Package: com.spark.snowboardapplication
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Section: Utilities
+Maintainer: Spark
+Installed-Size: 260
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: com.spark.snowboard (>= 2.0.4), firmware (>= 15.0)
+Filename: ./debians/iphoneos-arm64e/com.spark.snowboardapplication_2.0.6_iphoneos-arm64e.deb
+Size: 121260
+MD5sum: e495935d283370ed142259a151a26e8f
+SHA1: 8e3f402cfe32c28c08fa15f0d710856ca6286f2e
+SHA256: d85c26d1c78fa27d331f704a065ab60912ccbfc9b56fe0c986c9a02f5ef9930f
+SHA512: c06910101be248f4116848c30885501f7527b785a4d8fa788d95f426146648834384079c3595ecd85b923682e5eeefe11da3ea76215447d3ef46afa044e89f0a
+Description: Open SnowBoard settings from the Home Screen.
 Name: SnowBoard
 Author: Spark
 
