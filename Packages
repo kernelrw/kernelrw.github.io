@@ -12174,6 +12174,25 @@ Description: Lightweight bypass for WhatsApp iOS version deprecation, security b
 Name: WAImmortal Lite
 Author: turkbro
 
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm
+Version: 2027.1.2
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 272
+Depends: mobilesubstrate
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debians/iphoneos-arm/com.turkbro.waimmortal.lite_2027.1.2_iphoneos-arm.deb
+Size: 37678
+MD5sum: cf7025a5ffa4d06f488bcaa5559b8464
+SHA1: d3eb7b27656b4d792af1f89ee236026319bd86ad
+SHA256: 20c68400668f39324a5ac4463b871e8013b8cb77b96e7b4b9ccbd6fa7330827f
+SHA512: 406b9bcbe5bac7920ce1805082990b4b272091f1fbe2e9523159693d79ef0dd413de3980d67e4382f2cd1aef0948ef154816e885def986ac5a315c93748e0ff6
+Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootful & rootless jailbreaks (iOS 14+)
+Name: WAImmortal Lite
+Author: turkbro
+
 Package: com.turkbro.waimmortal
 Architecture: iphoneos-arm
 Version: 1.2.0
@@ -12304,6 +12323,25 @@ SHA1: a1fd3d24b2abb953f9d0f5ef6565f0912511d78e
 SHA256: 6f382f297786b60f6056f2a111b7bc9c95ddb18e756abad5e4383e90c1b41fa8
 SHA512: 48915b957718b4806e43b9189db7207a0c3da8429ed97762984a158b4b2e63c9e3348be63e9f3a61aa35d3a27cb0713c97875b8f09b2fb4f0ac5e1b857f679c9
 Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
+Name: WAImmortal
+Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm
+Version: 2027.1.2
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 716
+Depends: mobilesubstrate
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debians/iphoneos-arm/com.turkbro.waimmortal_2027.1.2_iphoneos-arm.deb
+Size: 148968
+MD5sum: fa979a0cbd23aa1e51ca1ce51e52a5c6
+SHA1: 2d9148faa98c778aaeae13d9bc07730b04b70542
+SHA256: 54368305b8d72300a83423a0f4892f03f14a3e7e7a47c0dee35971deafe92089
+SHA512: 2ea031e99b978498e1c6a90399323bc0be0e31fe1f93caa05499e4945c6317c4396180e59588dca2118dd37bfae037b7294ba6da1516a0d96cd09dd59aabe372
+Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootful & rootless jailbreaks (iOS 14+)
 Name: WAImmortal
 Author: turkbro
 
@@ -29990,6 +30028,25 @@ Description: Lightweight bypass for WhatsApp iOS version deprecation, security b
 Name: WAImmortal Lite
 Author: turkbro
 
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm64
+Version: 2027.1.2
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 272
+Depends: mobilesubstrate
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debians/iphoneos-arm64/com.turkbro.waimmortal.lite_2027.1.2_iphoneos-arm64.deb
+Size: 37656
+MD5sum: 77975802820c5a5ed1d0002bd8be9d10
+SHA1: a7029183f8e0ca9217847144d3391899cac79b8b
+SHA256: 6bdb88700daf3642971d138c5e37d55fc78bfd3718f7a80ea4599da18e272bd7
+SHA512: 1ffc389ad5e9896f7b714ad97c829fac130618a8cd9eece651b1f08cb30f05f79205afe1301d20c9d370bde70b612d320adcda4e256c30800ea9522a98e9050c
+Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootful & rootless jailbreaks (iOS 14+)
+Name: WAImmortal Lite
+Author: turkbro
+
 Package: com.turkbro.waimmortal
 Architecture: iphoneos-arm64
 Version: 1.2.0
@@ -30120,6 +30177,25 @@ SHA1: f8a32cd47757942d3a4e1634eb9d9b37b6b3e3fc
 SHA256: 3f7c36d4d7de44dcbddd94c4aa44d3ad4432a2cf78978fe4b23e3df9512f6257
 SHA512: d684ba2fe900769191fbd06e90ba09b90c1d25898df88faac83df5c5257955f60ed1b11c0b864aa148c7abe82d9a994ac37566a0871ca1803992eb818751e3ae
 Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
+Name: WAImmortal
+Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm64
+Version: 2027.1.2
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 716
+Depends: mobilesubstrate
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debians/iphoneos-arm64/com.turkbro.waimmortal_2027.1.2_iphoneos-arm64.deb
+Size: 148696
+MD5sum: 7de9c5edb15bb0049996894d7340f433
+SHA1: b5224bc63c9e63f9a12adb326ef1ed1d6e989f99
+SHA256: 6ee05e44e9f85316c2f004be8687c90e41dc34e46a7e280088258a36fa22c850
+SHA512: bffa157c364660a62cb6f65926a776e9eab4b2a3020902fc28d5857f8a328e09d904361878e8c2d9018d3261add5162ea6a638859c14ce1123d46628ece3fb3a
+Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootful & rootless jailbreaks (iOS 14+)
 Name: WAImmortal
 Author: turkbro
 
@@ -48765,6 +48841,25 @@ Description: Lightweight bypass for WhatsApp iOS version deprecation, security b
 Name: WAImmortal Lite
 Author: turkbro
 
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm64e
+Version: 2027.1.2
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 272
+Depends: mobilesubstrate
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debians/iphoneos-arm64e/com.turkbro.waimmortal.lite_2027.1.2_iphoneos-arm64e.deb
+Size: 37702
+MD5sum: e0fb75caceaafc659ba527d72bd91c64
+SHA1: 144f2e768aac05c4b009e1621b1b47adeaca8982
+SHA256: b58cf265fa7491efa0d62eadcf10ff0e81e2cfca07896b04fad873c427183892
+SHA512: 318c45f48dd7da13cc9285d7c83adac59a2de12c389b303114d729d8b871f7a3d1aa83709260325629964a2440062e85c026a04e057c5743e59afbe97653e489
+Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootful & rootless jailbreaks (iOS 14+)
+Name: WAImmortal Lite
+Author: turkbro
+
 Package: com.turkbro.waimmortal
 Architecture: iphoneos-arm64e
 Version: 1.2.0
@@ -48896,6 +48991,25 @@ SHA1: 200abc0fc24320a69f4b3ba74692d65751f0b4bf
 SHA256: 93c33fb6604ca18059743223b2f91cd7161bcaca72c55160502c3600695c2070
 SHA512: 7b35b4adab779f4bb9fa20590fa8d990636cd12d2182204b83069210510d276ea25781944cba44b18fb10ad93625c6627e56ee5f37e50726c2bfc1e439ad4140
 Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
+Name: WAImmortal
+Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm64e
+Version: 2027.1.2
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 716
+Depends: mobilesubstrate
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debians/iphoneos-arm64e/com.turkbro.waimmortal_2027.1.2_iphoneos-arm64e.deb
+Size: 149762
+MD5sum: ae404016069af760d44c26bfd1bfb8ad
+SHA1: ef11f4862c188fbff3b414cb4ba07cd3f7aebd21
+SHA256: 75dd12deb00fef93b4f797fa1c71cc7666bb2fe7a3346ef239f8aaba3bcf90ff
+SHA512: d6d327ee81ac64808f623ab043efc737a39eb9264a9c563de64a346e2f8cc7c6ec2c890845e0e531c66cc4d9ce8fd4457d4091a6c6e68a09345a8fd8a12ab28d
+Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootful & rootless jailbreaks (iOS 14+)
 Name: WAImmortal
 Author: turkbro
 
