@@ -15685,6 +15685,72 @@ Description: Ignore unwanted calls!
 Name: WAIgnoreCalls
 Author: nowesr1
 
+Package: uk.551.wamsgfix
+Architecture: iphoneos-arm
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551.UK
+Installed-Size: 152
+Depends: mobilesubstrate, firmware (>= 12.0)
+Conflicts: uk.551.watextcompat, uk.551.wareporttoken, uk.551.watokenfix
+Filename: ./debians/iphoneos-arm/uk.551.wamsgfix_1.0.0_iphoneos-arm.deb
+Size: 4002
+MD5sum: 3466c8aedde73e3948fd60f4943e97c5
+SHA1: 674d1dbcc4431e117f5e72ed8bcd202a7f3b4467
+SHA256: 6ec76830b56d9b0966155dd2f0e824232bb1be5336ec90adb73277f6bcb7ae84
+SHA512: 5b4c2afa0453ac1990857ebd7889e4d3e31fc90b95944b37f9b9b046c582ef81fc630573375ae6689075912f73788cb6e6b91858df6ff6b616872159138eeec8
+Description: Fixes ordinary messages stuck on one tick in WhatsApp Messenger 25.1.80 by sending a current reporting token version.
+Name: WAMsgFix
+Author: 551.UK
+
+Package: uk.local.faceosversion
+Architecture: iphoneos-arm
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551UK & Kernelrw
+Installed-Size: 628
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm/uk.local.faceosversion_1.0.0_iphoneos-arm.deb
+Size: 66544
+MD5sum: a224efcd9da46a11063ae9569502e502
+SHA1: 6d3333376a69b728a7d3fc528e030b871ea2c956
+SHA256: 904dc0eaee0a93e2b4711701b60f771342cfc7b89a6fbcc6b6b789389d644e4d
+SHA512: 520e2f79cfb7b5c417e46afb099fc77e0da3114b2342006cf6e2f86f5461c0806cfb1aa5da02adc0a5eca1852eb6ff489546ca9f4767d0c77c66b71624acd9a4
+Description: Jailbreak tweak that spoofs iOS version identifiers within Facebook to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Name: FaceOSVersion
+
+Package: uk.local.igosversion
+Architecture: iphoneos-arm
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551UK & Kernelrw
+Installed-Size: 636
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm/uk.local.igosversion_1.0.0_iphoneos-arm.deb
+Size: 72352
+MD5sum: c812e6500901af87a9e07182be0e6245
+SHA1: cfc982130a2fb8426bc4c5533ca1210bb408a5a7
+SHA256: f4f21c0753ca858e844362c9a79952021cf2671b653c76fe1b9eeb9f97273256
+SHA512: 06e2c467d4a14f74befa324d74a5aa6d137393a3e25f79527e603e4ced6b9ba58917cdad88eb4ee2c2ea31615279823df5f0501af798386541f1ee29f1d0d4ab
+Description: Jailbreak tweak that spoofs iOS version identifiers within Instagram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Name: IGOSVersion
+
+Package: uk.local.teleosversion
+Architecture: iphoneos-arm
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 628
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm/uk.local.teleosversion_1.0.0_iphoneos-arm.deb
+Size: 66708
+MD5sum: 5d2193c93539f2429b5f4b7d3bd31b2a
+SHA1: c7fd41f359050296f97465f847bd5f31f7da97d3
+SHA256: 22280c72e51df5f6e18177b1c07f6cb63e74ab582deecf839e38827406f18e1a
+SHA512: b05f490fd1756f53d9dd76237cb0dee50978807cebe78e6f80b7733f56febbeaea8aeb89fa0a195bced741af2604c4d0300d8533669bc66504b7844506ea8538
+Description: Jailbreak tweak that spoofs iOS version identifiers within Telegram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Name: TeleOSVersion
+
 Package: uk.local.waosversion
 Architecture: iphoneos-arm
 Version: 0.3.75
@@ -34348,6 +34414,72 @@ Description: Ignore unwanted calls!
 Name: WAIgnoreCalls
 Author: nowesr1
 
+Package: uk.551.wamsgfix
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551.UK
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 12.0)
+Conflicts: uk.551.watextcompat, uk.551.wareporttoken, uk.551.watokenfix
+Filename: ./debians/iphoneos-arm64/uk.551.wamsgfix_1.0.0_iphoneos-arm64.deb
+Size: 3720
+MD5sum: 69464ae700d0ff4510882713979ed30a
+SHA1: ae28203435c26bbb8c69a2a01ad1fd560bf863df
+SHA256: bf60d9f4bb4b5dfeaa79520448bd6ebddb5dfcd3949a2c6d2fe9c15c30ccb5b4
+SHA512: 6220556b607c3e455fa7868b83ab84746cda333f97b73d0e5c6eb9605ed6f97810570606818e74222fb882cbabb8211c926bdd0af396d0fb9fd1fd5ce9f4859e
+Description: Fixes ordinary messages stuck on one tick in WhatsApp Messenger 25.1.80 by sending a current reporting token version.
+Name: WAMsgFix
+Author: 551.UK
+
+Package: uk.local.faceosversion
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551UK & Kernelrw
+Installed-Size: 632
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64/uk.local.faceosversion_1.0.0_iphoneos-arm64.deb
+Size: 67892
+MD5sum: bde3738a450776075c449285cf7846a3
+SHA1: fe46de4880b6f23acfce5b155355859c583ae42a
+SHA256: 3ca249bff6bac374f8322960b1d4a7ad796ded43e564c3f44359a8874f133b5e
+SHA512: cab197ef7197cffeced59e30f8c323df601495679822b9f1a9f5bc9d4be56888c839bbb91c9edd06ab74e7156840c74db7cf5dff466573f4f442d0119786c222
+Description: Jailbreak tweak that spoofs iOS version identifiers within Facebook to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Name: FaceOSVersion
+
+Package: uk.local.igosversion
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551UK & Kernelrw
+Installed-Size: 632
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64/uk.local.igosversion_1.0.0_iphoneos-arm64.deb
+Size: 73608
+MD5sum: 5c386635774e301a373f989fa60ddb41
+SHA1: d905714fbc748a78e3554661447f207e6efb7590
+SHA256: 172fec3588afe0199a6eee70b833535eeee633d548ea0954021a8db2d248055f
+SHA512: 026144859b88ac4bc46a40621e3de7b9abcee026b6371afc392b4eae5c02133c8c3993ee962701407683588ab6f377419cf0d832deefe0db635fab6e3dacd39f
+Description: Jailbreak tweak that spoofs iOS version identifiers within Instagram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Name: IGOSVersion
+
+Package: uk.local.teleosversion
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 632
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64/uk.local.teleosversion_1.0.0_iphoneos-arm64.deb
+Size: 67924
+MD5sum: 52b2f5366cf57a6e6710c08358578f44
+SHA1: ff14e980b52860a58accd53c4e7dbddc5cd1e906
+SHA256: fb78870d2b5efeae97b730091e3bf832678ba38c1d56c246afd936f3514d5e2d
+SHA512: 84a11f8bed7bc3606f4264d7695b930eadd0823c6b3a819f99fdfe9b206bf4e80ef0892b4945c4806bcc5645fd016d1f2e8c0709890a1e0e515addc6e7b561d7
+Description: Jailbreak tweak that spoofs iOS version identifiers within Telegram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Name: TeleOSVersion
+
 Package: uk.local.waosversion
 Architecture: iphoneos-arm64
 Version: 0.3.74
@@ -52827,6 +52959,72 @@ SileoDepiction: https://raw.githubusercontent.com/nowesr1/WhatsApp-Location-Spoo
 Sponsor: thebigboss.org <http://thebigboss.org>
 dev: nowesr1
 Icon: https://raw.githubusercontent.com/nowesr1/WhatsApp-Location-Spoofer/refs/heads/main/Sileo/icon.png
+
+Package: uk.551.wamsgfix
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551.UK
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 12.0)
+Conflicts: uk.551.watextcompat, uk.551.wareporttoken, uk.551.watokenfix
+Filename: ./debians/iphoneos-arm64e/uk.551.wamsgfix_1.0.0_iphoneos-arm64e.deb
+Size: 3662
+MD5sum: 8689f353a891bc76bb2ca5f55818b145
+SHA1: 62b9e3b2977c2e1d1a8c90b09c252f0db12fa117
+SHA256: fc62eb6ad0fe2020858001da6a1c6979c92ad600c55b32db85310f61fccd0c5a
+SHA512: 00c5cd512b66b858bac65b1a3905bcc6480001921c67d5fa892b0bc528b10777beaed8de34827646677207d9d6b76d19c65bfa0a90cf3ade899b8457e58fa824
+Description: Fixes ordinary messages stuck on one tick in WhatsApp Messenger 25.1.80 by sending a current reporting token version.
+Name: WAMsgFix
+Author: 551.UK
+
+Package: uk.local.faceosversion
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551UK & Kernelrw
+Installed-Size: 628
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64e/uk.local.faceosversion_1.0.0_iphoneos-arm64e.deb
+Size: 66840
+MD5sum: 813edb87abbe5b2de6ef658647aa9cfc
+SHA1: b8a92d986220332271cfa8c9819ef87469905e92
+SHA256: fabb8a48c7df4942e0e112b6e40a7d3360a67dee54b1cb483956f85b3f6b796c
+SHA512: 6a2faffd9ce4bdd863473d433fb850f75bc4e12be0d765e0a0852f7d8d662ddea6686c99f137b14f1169ee8519c33b3f768199857d2a379ae48280c9e904ca70
+Description: Jailbreak tweak that spoofs iOS version identifiers within Facebook to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Name: FaceOSVersion
+
+Package: uk.local.igosversion
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551UK & Kernelrw
+Installed-Size: 628
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64e/uk.local.igosversion_1.0.0_iphoneos-arm64e.deb
+Size: 72288
+MD5sum: 6e090f932feb87e6efe6f64e61fcfd69
+SHA1: faad0682d2b256db114f5a0e11e9edfe74fa9d38
+SHA256: c5c991d441afdb4c50bd65c2c0369c367106981aaa575492081d0692025b4313
+SHA512: 88a6046fef58c5a7e49c9ad5270cefe846871abdf69c3e5c8afba8beb5639b02c2616f43fc6727dc3db61905decf7f354f40ea246ba9b8e9a62ef75cf25ddaf9
+Description: Jailbreak tweak that spoofs iOS version identifiers within Instagram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Name: IGOSVersion
+
+Package: uk.local.teleosversion
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 628
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64e/uk.local.teleosversion_1.0.0_iphoneos-arm64e.deb
+Size: 66976
+MD5sum: 7eaac7972d3d10dc568027fe48e6b421
+SHA1: 8d0d0800d3a09fe34e0e1a7aeef89dadc1194672
+SHA256: 0b13d7d72abeb6cce38676ee4d7271ab5b32e85ed630b3b2e3ad3c39e6ff2aa8
+SHA512: 96318ed36e34bd196fdaa93dce45d0c7ea736572e20d32b6019811fd2328a5af5da8ee0da0558582f4eb33c6a9fbc563aec1780d5296e8761b343cd549706682
+Description: Jailbreak tweak that spoofs iOS version identifiers within Telegram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Name: TeleOSVersion
 
 Package: uk.local.waosversion
 Architecture: iphoneos-arm64e
