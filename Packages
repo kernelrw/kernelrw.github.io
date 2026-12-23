@@ -7435,6 +7435,29 @@ Description: Bypass the forced 'sunset' upgrade screen in the ChatGPT app on iOS
 Name: ChatGBeFree GPT
 Author: Liam
 
+Package: com.liamschwie.chatgbefree
+Architecture: iphoneos-arm
+Version: 2.4.1
+Section: Tweaks
+Maintainer: Liam
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Conflicts: com.liam.chatgbefree
+Replaces: com.liam.chatgbefree
+Filename: ./debians/iphoneos-arm/com.liamschwie.chatgbefree_iphoneos-arm.deb
+Size: 93788
+MD5sum: 5aadc58206d83eef79bff81639bf7be3
+SHA1: 9511a0c15a098235f0e9d2127312e6b5ba23463d
+SHA256: 6115a49b60c28744c376a03b5f54f76e35a7558611cc6d3e69945f883aea7781
+SHA512: 02ff681ddd9f121790c4de19fee4a2ffe5fb909a6cc00c30f78366934b96b6f69b2c77b391e0c27e585e87d2dfdbbc011fc22a0cfc3aff3ac152fccc5175612d
+Homepage: https://github.com/liamschwie/ChatGBeFree
+Description: Bypass the forced 'sunset' upgrade screen in the ChatGPT app.
+Name: ChatGBeFree
+Depiction: https://qnblackcat.github.io/repo/depiction/web/com.liamschwie.chatgbefree_iphoneos-arm.html
+SileoDepiction: https://qnblackcat.github.io/repo/depiction/native/com.liamschwie.chatgbefree_iphoneos-arm.json
+ModernDepiction: https://qnblackcat.github.io/repo/depiction/native/com.liamschwie.chatgbefree_iphoneos-arm.json
+Tags: compatible_min::ios14.0
+Author: Liam
+
 Package: com.liuf.musicplayer
 Architecture: iphoneos-arm
 Version: 0.0.1
@@ -15739,15 +15762,15 @@ Package: uk.local.teleosversion
 Architecture: iphoneos-arm
 Version: 1.0.0
 Section: Tweaks
-Maintainer: 551UK
+Maintainer: 551UK & Kernelrw
 Installed-Size: 628
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: ./debians/iphoneos-arm/uk.local.teleosversion_1.0.0_iphoneos-arm.deb
-Size: 66708
-MD5sum: 5d2193c93539f2429b5f4b7d3bd31b2a
-SHA1: c7fd41f359050296f97465f847bd5f31f7da97d3
-SHA256: 22280c72e51df5f6e18177b1c07f6cb63e74ab582deecf839e38827406f18e1a
-SHA512: b05f490fd1756f53d9dd76237cb0dee50978807cebe78e6f80b7733f56febbeaea8aeb89fa0a195bced741af2604c4d0300d8533669bc66504b7844506ea8538
+Size: 66840
+MD5sum: 6996b88eae1b46666ce289d219b0320d
+SHA1: 9b6b3881de680922c1811d4edc4bf87482c8d356
+SHA256: 440602f985c8b336656286bbe71cb5b1a1c7de5ec77d522ed7baa16810c2ce02
+SHA512: 44ea4fa1bb15dedae0b3063a3a541900918ce03a8bfaf658470b3c7deae2a36e814d264e64aa67bff635970ab98150d89d397b03b783b504c7a7b38e62858ec9
 Description: Jailbreak tweak that spoofs iOS version identifiers within Telegram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
 Name: TeleOSVersion
 
@@ -23748,6 +23771,29 @@ SHA256: 45cc6c81154c01346ec9c950b5072cb7e1d245982b7653d76a4040f01c24b186
 SHA512: a51a891dec9b51bdcb64e015acc2c7e94fbc143298ef625817b8f48527716a4e1d8f028e7601c83bb22851665b0e2668f9ce52a153795376696bdf99405a11f9
 Description: Bypass the forced 'sunset' upgrade screen in the ChatGPT app on iOS16 .
 Name: ChatGBeFree GPT
+Author: Liam
+
+Package: com.liamschwie.chatgbefree
+Architecture: iphoneos-arm64
+Version: 2.4.1
+Section: Tweaks
+Maintainer: Liam
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Conflicts: com.liam.chatgbefree
+Replaces: com.liam.chatgbefree
+Filename: ./debians/iphoneos-arm64/com.liamschwie.chatgbefree_iphoneos-arm64.deb
+Size: 93918
+MD5sum: c0f95fc73b3bbc668b30ac214c3a6120
+SHA1: 1863be0b87b9f20870ae9db17e97b6ec1f86d6c7
+SHA256: 9ecd119e4efb3de795b02690188bc1ad44ea96c347bade1280321542b7541931
+SHA512: 344a0cb9bc19a50823affa9e6372cd27892c1f26f869296c615b9199f246d5b87a793c0e9e315af3b4d70e8fb5ee48be489b8cc8852cd766bf65640140162a11
+Homepage: https://github.com/liamschwie/ChatGBeFree
+Description: Bypass the forced 'sunset' upgrade screen in the ChatGPT app.
+Name: ChatGBeFree
+Depiction: https://qnblackcat.github.io/repo/depiction/web/com.liamschwie.chatgbefree_iphoneos-arm64.html
+SileoDepiction: https://qnblackcat.github.io/repo/depiction/native/com.liamschwie.chatgbefree_iphoneos-arm64.json
+ModernDepiction: https://qnblackcat.github.io/repo/depiction/native/com.liamschwie.chatgbefree_iphoneos-arm64.json
+Tags: compatible_min::ios14.0
 Author: Liam
 
 Package: com.liuf.musicplayer
@@ -34468,15 +34514,15 @@ Package: uk.local.teleosversion
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Section: Tweaks
-Maintainer: 551UK
+Maintainer: 551UK & Kernelrw
 Installed-Size: 632
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: ./debians/iphoneos-arm64/uk.local.teleosversion_1.0.0_iphoneos-arm64.deb
-Size: 67924
-MD5sum: 52b2f5366cf57a6e6710c08358578f44
-SHA1: ff14e980b52860a58accd53c4e7dbddc5cd1e906
-SHA256: fb78870d2b5efeae97b730091e3bf832678ba38c1d56c246afd936f3514d5e2d
-SHA512: 84a11f8bed7bc3606f4264d7695b930eadd0823c6b3a819f99fdfe9b206bf4e80ef0892b4945c4806bcc5645fd016d1f2e8c0709890a1e0e515addc6e7b561d7
+Size: 68008
+MD5sum: a4c1c392deecc2981d2c482390ce5ef3
+SHA1: e2748ddc021f9b07ad0efb0321ce031d4e325941
+SHA256: a710073859ae171c5d5528d979c8edd68f49e7d6bafd1b937f78bebc4f9aa4fb
+SHA512: e421b52dfad923ad3f05ec573effabeb22e3fd459d798785d57c01577705953bd5067b7103d463bbfce134829e101f99336ebdc7cc3e4d5181d999c4044ced14
 Description: Jailbreak tweak that spoofs iOS version identifiers within Telegram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
 Name: TeleOSVersion
 
@@ -42420,6 +42466,29 @@ SHA256: 2fea4ad33dd66c565383aa1f7d4e136e7025ca4f20c4d8db9e150c84c50405b8
 SHA512: 0b62350054e59899275a5e450c130955d364c05082e8ae2e6b055a7da52fde39c5a34f63974b04e622f1c8a4950af93388ba72d605a7751b8476d9fc1268a9d4
 Description: Bypass the forced 'sunset' upgrade screen in the ChatGPT app on iOS16 .
 Name: ChatGBeFree GPT
+Author: Liam
+
+Package: com.liamschwie.chatgbefree
+Architecture: iphoneos-arm64e
+Version: 2.4.1
+Section: Tweaks
+Maintainer: Liam
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Conflicts: com.liam.chatgbefree
+Replaces: com.liam.chatgbefree
+Filename: ./debians/iphoneos-arm64e/com.liamschwie.chatgbefree_iphoneos-arm64e.deb
+Size: 93810
+MD5sum: e915983126553d80b91efde78a193657
+SHA1: 984106a22f434575fdd796ddcda1377ca80a806d
+SHA256: 65ec62ab522537d69ed47d18fe7f33d5faa0843373aef3b91b6cca21a66b5f8e
+SHA512: 9327f6dcf8cec3c70f219ea651904b78dda393baa8f2877705eaeb7327a4827b96268a68178808516f3de057e1d8722e0f9eb685dd77cf93df11fb11553d7445
+Homepage: https://github.com/liamschwie/ChatGBeFree
+Description: Bypass the forced 'sunset' upgrade screen in the ChatGPT app.
+Name: ChatGBeFree
+Depiction: https://qnblackcat.github.io/repo/depiction/web/com.liamschwie.chatgbefree_iphoneos-arm64e.html
+SileoDepiction: https://qnblackcat.github.io/repo/depiction/native/com.liamschwie.chatgbefree_iphoneos-arm64e.json
+ModernDepiction: https://qnblackcat.github.io/repo/depiction/native/com.liamschwie.chatgbefree_iphoneos-arm64e.json
+Tags: compatible_min::ios14.0
 Author: Liam
 
 Package: com.liuf.musicplayer
@@ -53014,15 +53083,15 @@ Package: uk.local.teleosversion
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
-Maintainer: 551UK
+Maintainer: 551UK & Kernelrw
 Installed-Size: 628
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: ./debians/iphoneos-arm64e/uk.local.teleosversion_1.0.0_iphoneos-arm64e.deb
-Size: 66976
-MD5sum: 7eaac7972d3d10dc568027fe48e6b421
-SHA1: 8d0d0800d3a09fe34e0e1a7aeef89dadc1194672
-SHA256: 0b13d7d72abeb6cce38676ee4d7271ab5b32e85ed630b3b2e3ad3c39e6ff2aa8
-SHA512: 96318ed36e34bd196fdaa93dce45d0c7ea736572e20d32b6019811fd2328a5af5da8ee0da0558582f4eb33c6a9fbc563aec1780d5296e8761b343cd549706682
+Size: 67076
+MD5sum: 64d4b133f623382ffe1b48da77cac152
+SHA1: d42ac9e9adecb3935ba3680eeeef5b808b33a71a
+SHA256: d198d2c6a02d02c4a652a0f961589508ef879e968610d18ffb59412399ebd9a6
+SHA512: f78b6a0338d4ef069866438764dab092fb6a36fb41f67495733173b1cd97d08c1c311403c675135a1441227c6a3a6c70399ad535549ac2d2cd41a60e2343a273
 Description: Jailbreak tweak that spoofs iOS version identifiers within Telegram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
 Name: TeleOSVersion
 
