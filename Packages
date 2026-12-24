@@ -13381,6 +13381,27 @@ Author: Ploosh <me@ploosh.dev>, CoolStar <coolstarorganization@gmail.com>
 Icon: https://repo.ploosh.dev/assets/libhooker-oss.png
 SileoDepiction: https://repo.ploosh.dev/meta/libhooker-oss.json
 
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm
+Version: 0.3.3
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 14597
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified, ldid, launchctl
+Filename: ./debians/iphoneos-arm/dev.px86.encore-lite_0.3.3_iphoneos-arm.deb
+Size: 2525772
+MD5sum: 8a8047d6e89f810ac1a22513bcbb7190
+SHA1: 2cd04b3cd4c77b424a220e3df784097285e403a4
+SHA256: 582f66f78d41fdca10f13da0ac62b7aa454aa0d8ee20a19df8916a935dedd4ad
+SHA512: 7e5fe5cfba343a04b822e9e2ddaffa03b81b9628d61a6fa21d1eca0d4fb42ed7ba30fca42d450212db70976c83ac33bcf5ec47f3fb755a7cbb99d615ae06304b
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
 Package: dev.quiprr.redditna
 Architecture: iphoneos-arm
 Version: 1.0.0
@@ -31830,6 +31851,27 @@ Name: libhooker-oss
 Author: Ploosh <me@ploosh.dev>, CoolStar <coolstarorganization@gmail.com>
 Icon: https://repo.ploosh.dev/assets/libhooker-oss.png
 SileoDepiction: https://repo.ploosh.dev/meta/libhooker-oss.json
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.3.3
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 14614
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified, ldid, launchctl
+Filename: ./debians/iphoneos-arm64/dev.px86.encore-lite_0.3.3_iphoneos-arm64.deb
+Size: 2530024
+MD5sum: 09f95848035b250c864a32a4f095e096
+SHA1: e801b7b17720a558017bd8b6b7702f68506e3ef2
+SHA256: 911e336d81b1d26c849751658847f44d1a31740e1f5768d741d5458677b35570
+SHA512: a61484fd65a67e6d17adbb40770d4e4d49772442bba95374e01bf12838eebeac79e5b9a5b0a959f33ce233a2eb9de565c50acb80fe000554df3a4a5806d978eb
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
 
 Package: dev.quiprr.redditna
 Architecture: iphoneos-arm64
@@ -50346,6 +50388,27 @@ SHA512: 7bb04fa307c08592abaae404bfa352e1b8457b096d4c0759fa94a430ee30dadfe77c0285
 Description: An awesome tweak for Instagram!
 Name: Theta
 Author: objc_msgSend
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.3.3
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 14614
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified, ldid, launchctl
+Filename: ./debians/iphoneos-arm64e/dev.px86.encore-lite_0.3.3_iphoneos-arm64e.deb
+Size: 2530488
+MD5sum: 8272090239d630dc67239d87ff563194
+SHA1: c47ce1cbc3844c97ead1ccde804fdd01565ea076
+SHA256: 206f6dc9615747570845823fcb18eae6fd589db7840f282195a393b88e4fa8a0
+SHA512: d37396fc3f0ec0370613f7592bde037dc084f6368f5337f87b2a9e9a1b3c5380e4b88eba7e177f782aa0f5cae0a1429d6c7cb129cd633f60b2fb79de13edb487
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
 
 Package: dev.quiprr.redditna
 Architecture: iphoneos-arm64e
