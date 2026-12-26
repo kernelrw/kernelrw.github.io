@@ -896,6 +896,24 @@ Description: best Tweak for Telegram
 Name: iQTele
 Author: 7md
 
+Package: com.7md.iqtelegram
+Architecture: iphoneos-arm
+Version: 1.7
+Section: Tweaks
+Maintainer: 7md
+Installed-Size: 2764
+Depends: mobilesubstrate
+Filename: ./debians/iphoneos-arm/com.7md.iqtelegram_1.7_iphoneos-arm.deb
+Size: 951788
+MD5sum: 6ca18bc8f3f8b6f4c0df93425020db79
+SHA1: 9bdc70d166907b66098e780b0094f38d053f1725
+SHA256: 6fd0f8e36ae8af4dcfc5d74e06a33881be71669def17c60d189043780a5e67c8
+SHA512: 85a459b1bf0bb5fad8b015b3f50e8448d3f656b71d6570d06b7b285734cdb62fe26a69d3df4ab58e1f9fce53b6c4623ca8cc7d9c3be387b55ff72dba11fa4477
+Homepage: https://t.me/r71il
+Description: best Tweak for Telegram
+Name: iQTele
+Author: 7md
+
 Package: com.82flex.amlyrics
 Architecture: iphoneos-arm
 Version: 0.0.1
@@ -3292,6 +3310,24 @@ Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/WireVolumeSlider.png?raw=true
 
+Package: com.dangkhoa.hotspotpro
+Architecture: iphoneos-arm
+Version: 0.7.1
+Section: Networking
+Maintainer: DangKhoa <dangkhoa116@gmail.com>
+Installed-Size: 1084
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: ./debians/iphoneos-arm/com.dangkhoa.hotspotpro_0.7.1_iphoneos-arm.deb
+Size: 115418
+MD5sum: 56004f499142d03e3260902c6205364e
+SHA1: 0cd29acea06a147ac212f64394aa1fb6da8864aa
+SHA256: 9ca3d86578da4bdac0a2c699e8c36afecf44fbcc40b2952eda84199af7fa3896
+SHA512: 281922167d6d6d5835c178f881fdff18f0f933793905e47dd081ce1dd1b4bbbfe767be093633b516a42b3848273fa90f0e0de1e74aeb0b238a81f99a53f10862
+Description: See how much data your Personal Hotspot has shared, who is using it, and cap them.
+Tag: purpose::extension, role::enduser
+Name: HotspotPro
+Author: DangKhoa <dangkhoa116@gmail.com>
+
 Package: com.darwindev.alternative-springboardservices
 Architecture: iphoneos-arm
 Version: 0.1-2
@@ -4918,6 +4954,29 @@ MD5sum: ea3254a6b3d93842a6378fb9f9f8a79e
 SHA1: 4d4e31b787eb59c7eced957583ee09fd109204b6
 SHA256: e3c8cd4132ee48bdcfb17667f6640a15c0edee61f94784900ecd2c4010859257
 SHA512: 4c7bd162ecc34e172520bcd16bfb0cb9da7056c12ae24a7237f724857a734c45f55438d6fe0ea6a73169d90635286ef1ad72684ea3ccb3569465a2350fd601b2
+Homepage: https://github.com/EolnMsuk/NetShield2/
+Description: Control internet access with permission notifications, saved rules and connection monitoring.
+Name: NetShield2
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/Icon.png
+Depiction: https://github.com/EolnMsuk/NetShield2/#readme
+SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
+
+Package: com.eolnmsuk.netshield
+Architecture: iphoneos-arm
+Version: 3.1.0
+Section: Networking
+Maintainer: EolnMsuk
+Installed-Size: 13064
+Depends: firmware (>= 15.0), firmware (<< 19.0), uikittools
+Conflicts: com.netshield.tweak
+Replaces: com.netshield.tweak
+Filename: ./debians/iphoneos-arm/com.eolnmsuk.netshield_3.1.0_iphoneos-arm.deb
+Size: 11376218
+MD5sum: 0caec4025bdb69f04bc9e9847c457f2e
+SHA1: 5b4351144d46d8f8cb402fbe3d2184cbfa88c6c9
+SHA256: 7a6f58c117e40c011c9a41a9215d18d0726bef085b5f68bd23901c7fcdf81500
+SHA512: 46650ec8290e3cf3895bb2d147e54467b39c000055b274690ca0662485e13ed93d13a32a85ac69e7f3db1db3fbad9ee2e3da5814cbf955e87da226e476bd17b0
 Homepage: https://github.com/EolnMsuk/NetShield2/
 Description: Control internet access with permission notifications, saved rules and connection monitoring.
 Name: NetShield2
@@ -16814,6 +16873,24 @@ Description: best Tweak for Telegram
 Name: iQTele
 Author: 7md
 
+Package: com.7md.iqtelegram
+Architecture: iphoneos-arm64
+Version: 1.7
+Section: Tweaks
+Maintainer: 7md
+Installed-Size: 2764
+Depends: mobilesubstrate
+Filename: ./debians/iphoneos-arm64/com.7md.iqtelegram_1.7_iphoneos-arm64.deb
+Size: 952556
+MD5sum: e585d31599f1f898e998e88c6ce87e95
+SHA1: e20397af5ce17961c0244e26f130572fdc6fc09a
+SHA256: 7acdeca5dde8dcd4d729a88ea3617e7658712f9d83f37c96bb492b6512aa44ff
+SHA512: cea58c7997f5d58155ab82e6785ab56ad674ddd24f78408aa1074d106ada78f963cc0663d1d74c24a51e4f3b6c7aba75eb2d88eab68246f922863e068c55be5d
+Homepage: https://t.me/r71il
+Description: best Tweak for Telegram
+Name: iQTele
+Author: 7md
+
 Package: com.82flex.amlyrics
 Architecture: iphoneos-arm64
 Version: 0.0.1
@@ -18971,6 +19048,23 @@ Author: CreatureSurvive <support@creaturecoding.com>
 Sponsor: thebigboss.org <http://thebigboss.org>
 dev: creaturecoding
 
+Package: com.crescentpane.crescent
+Architecture: iphoneos-arm64
+Version: 0.4.3
+Section: Tweaks
+Maintainer: itsdubai
+Installed-Size: 456
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64/com.crescentpane.crescent_0.4.3_iphoneos-arm64.deb
+Size: 43548
+MD5sum: de86f37ea57c379a6078fbe3b5947f48
+SHA1: 85ac722a967bb2d129085bd0356cb3f44fcd7653
+SHA256: 60dfd5af6b7e8148652e96a318c0692fd962324016b8200002e7442a79d11301
+SHA512: b62c0e08c4f902086080d72b83f4c07ce2694f184d6360f3cea737df50e40b0659d31249bac46e2490f3ab75f6373e5160f6c4031d076e8d3478ca08193e9050
+Description: One-handed arc of shortcuts, opened by dragging diagonally out of a screen corner.
+Name: Crescent
+Author: itsdubai
+
 Package: com.cureux.cc26
 Architecture: iphoneos-arm64
 Version: 0.3.7b
@@ -19603,6 +19697,24 @@ Sponsor: thebigboss.org <http://thebigboss.org>
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/WireVolumeSlider.png?raw=true
+
+Package: com.dangkhoa.hotspotpro
+Architecture: iphoneos-arm64
+Version: 0.7.1
+Section: Networking
+Maintainer: DangKhoa <dangkhoa116@gmail.com>
+Installed-Size: 1084
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: ./debians/iphoneos-arm64/com.dangkhoa.hotspotpro_0.7.1_iphoneos-arm64.deb
+Size: 115852
+MD5sum: bfccdd450766c5bd05d3271a4080fabb
+SHA1: 23b109113d6b28ae9b07b4745638a3acd90bc4d2
+SHA256: 05162cfffe98b7f6a3350b1a7ab9e89d5599328a5e74baf67db9e89452acfd18
+SHA512: a925c2c83e22aaaa08d6b500d6da744e4889ebb6e712817fd48452ff9ebcb4655c1be0a384d77d17dadfd6ecee3421be4c3d78b243ba9761dedd14b80505415b
+Description: See how much data your Personal Hotspot has shared, who is using it, and cap them.
+Tag: purpose::extension, role::enduser
+Name: HotspotPro
+Author: DangKhoa <dangkhoa116@gmail.com>
 
 Package: com.daniel.sargon
 Architecture: iphoneos-arm64
@@ -21342,6 +21454,29 @@ MD5sum: 65a992fe778ae10113748484f8a888c0
 SHA1: 82f0963ec5e632865b7b9ec200945f8af41c5c9c
 SHA256: 44792124e27a3a216029a5569f0de1597d960a9174448272b1ae56e139eaebfc
 SHA512: 65aa3b8d1da2ed3cf94058236a823485ac0bb82105d0a5e7cfeb472e1cc92d7c1cdc257a5b8a208c219613cc3a25d505cd190d879ee78f9a5dce740763cd2b6c
+Homepage: https://github.com/EolnMsuk/NetShield2/
+Description: Control internet access with permission notifications, saved rules and connection monitoring.
+Name: NetShield2
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/Icon.png
+Depiction: https://github.com/EolnMsuk/NetShield2/#readme
+SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
+
+Package: com.eolnmsuk.netshield
+Architecture: iphoneos-arm64
+Version: 3.1.0
+Section: Networking
+Maintainer: EolnMsuk
+Installed-Size: 13064
+Depends: firmware (>= 15.0), firmware (<< 19.0), uikittools
+Conflicts: com.netshield.tweak
+Replaces: com.netshield.tweak
+Filename: ./debians/iphoneos-arm64/com.eolnmsuk.netshield_3.1.0_iphoneos-arm64.deb
+Size: 11376688
+MD5sum: f0a3936268371cc4b0b66b668085709c
+SHA1: cea6b4c43b372a1eed7cba14e0d603461f7387ad
+SHA256: f1e062949e8c79c2739d3f5680d27d7fe582deef135589670504869be9740143
+SHA512: bf888874e243f25727cdb659fdf8ca26547a6bcf5eb26daed9a9af0fcf09ae5353fb6f94bdfae3ffcffac94821a334821c49f6b5d642cc4e99360b32f2e3a796
 Homepage: https://github.com/EolnMsuk/NetShield2/
 Description: Control internet access with permission notifications, saved rules and connection monitoring.
 Name: NetShield2
@@ -35872,6 +36007,25 @@ Description: best Tweak for Telegram
 Name: iQTele
 Author: 7md
 
+Package: com.7md.iqtelegram
+Architecture: iphoneos-arm64e
+Version: 1.7
+Section: Tweaks
+Maintainer: 7md
+Installed-Size: 2764
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: ./debians/iphoneos-arm64e/com.7md.iqtelegram_1.7_iphoneos-arm64e.deb
+Size: 2577420
+MD5sum: 16c5381a687b94265025366c0b77bb3c
+SHA1: 3f6b481783fa6bf0c80d6837603e1c670b796be9
+SHA256: 399988fc1e0c8644855094c8d1b87ca23fdff846ddc035e18639d5188836b547
+SHA512: 3b98038f1a1e19fd73e504010006388b64a9c4d35e9a936992b9f17884b1ab144d81fb0b9aa036aac292d492a3bdd67de8759bc09ff08f8af71b662518ecedd6
+Homepage: https://t.me/r71il
+Description: best Tweak for Telegram
+Name: iQTele
+Author: 7md
+
 Package: com.82flex.amlyrics
 Architecture: iphoneos-arm64e
 Version: 0.0.1
@@ -37993,6 +38147,23 @@ Author: CreatureSurvive <support@creaturecoding.com>
 Depiction: https://creaturecoding.com/?page=depiction&id=libcscolorpicker
 SileoDepiction: https://creaturecoding.com/sileo/depiction/?package_id=libcscolorpicker
 
+Package: com.crescentpane.crescent
+Architecture: iphoneos-arm64e
+Version: 0.4.3
+Section: Tweaks
+Maintainer: itsdubai
+Installed-Size: 456
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debians/iphoneos-arm64e/com.crescentpane.crescent_0.4.3_iphoneos-arm64e.deb
+Size: 42080
+MD5sum: cd48f611e789a100a71f401f9a12d064
+SHA1: f78254ba45fe5ac602a0f915bdbb2e030bacaf8b
+SHA256: 7b4ed5b9768204a1cbc1dee2e7167071b3f7e28adb0ce167412b81254642c7f8
+SHA512: 9b813324b3b28cd588bbc5161a62a25c688b7dccac71d612d5a4f55cb7a2613ad90af8a16b1101c5ffd7637d1bf5acc51fba6b021c00eae7c93dae4d7c3c002d
+Description: One-handed arc of shortcuts, opened by dragging diagonally out of a screen corner.
+Name: Crescent
+Author: itsdubai
+
 Package: com.cureux.cc26
 Architecture: iphoneos-arm64e
 Version: 0.3.7b
@@ -38479,6 +38650,25 @@ Sponsor: thebigboss.org <http://thebigboss.org>
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/WireVolumeSlider.png?raw=true
+
+Package: com.dangkhoa.hotspotpro
+Architecture: iphoneos-arm64e
+Version: 0.7.1
+Section: Networking
+Maintainer: DangKhoa <dangkhoa116@gmail.com>
+Installed-Size: 1084
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: ./debians/iphoneos-arm64e/com.dangkhoa.hotspotpro_0.7.1_iphoneos-arm64e.deb
+Size: 161888
+MD5sum: 3ff6a6ce09fcdf203d0ff2d2a578f398
+SHA1: 5b15e95d966fd4caf8e8d55a245213e9439e4511
+SHA256: f01f725a26aac2dbfe9b427a97d50c611c06d7830f5da39f6cb27eab6bb82d9d
+SHA512: af4ca9535f0ff2acaee03b1f602e60a9ccd7d60d54dc28d601327989188257eebeea92bbff6e202913e00d6f274cd95637087caf1a0690f10ab6b7c5af0de122
+Description: See how much data your Personal Hotspot has shared, who is using it, and cap them.
+Tag: purpose::extension, role::enduser
+Name: HotspotPro
+Author: DangKhoa <dangkhoa116@gmail.com>
 
 Package: com.daniel.sargon
 Architecture: iphoneos-arm64e
@@ -39824,6 +40014,29 @@ MD5sum: d1d96f5c470168965d3a6221fbcdd109
 SHA1: 722bcd7b2b605f8aca5cdd7c1d383113f8f6b821
 SHA256: 6495b50bdeb118d388b14c3bf1262f633ba0bfc59322947dea9b43845aebc5a0
 SHA512: 9bb8a72ef89a0a2dd07baa0ed572176eb26e1c1c289ed8b82b9b8f51e861fea5e50c8b9157e4c17b4057615c931feb91be4e102b367f59caa3bd52efedc0aa62
+Homepage: https://github.com/EolnMsuk/NetShield2/
+Description: Control internet access with permission notifications, saved rules and connection monitoring.
+Name: NetShield2
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/Icon.png
+Depiction: https://github.com/EolnMsuk/NetShield2/#readme
+SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
+
+Package: com.eolnmsuk.netshield
+Architecture: iphoneos-arm64e
+Version: 3.1.0
+Section: Networking
+Maintainer: EolnMsuk
+Installed-Size: 13064
+Depends: firmware (>= 15.0), firmware (<< 19.0), uikittools
+Conflicts: com.netshield.tweak
+Replaces: com.netshield.tweak
+Filename: ./debians/iphoneos-arm64e/com.eolnmsuk.netshield_3.1.0_iphoneos-arm64e.deb
+Size: 11376918
+MD5sum: 149bbe2b28d944f18b491b358c82ffe3
+SHA1: 27a578578a34dfa8dc3ec83ed8646603fca8e620
+SHA256: 5a1bc6457a568347003b94601a9c5f5f1afd57d6b78779708b96d6572d570687
+SHA512: 421de7c8a7e5ec78062b45b4c3430ace75e01cc0fb6bd222f2a0c1fca82fc1b50ca58e611d58ffa736aa5e71760a8785717daca14c9e38280af687fa4d570a81
 Homepage: https://github.com/EolnMsuk/NetShield2/
 Description: Control internet access with permission notifications, saved rules and connection monitoring.
 Name: NetShield2
