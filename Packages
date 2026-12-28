@@ -6524,6 +6524,23 @@ Author: iCraze
 
 Package: com.icraze.boringsslcertfix
 Architecture: iphoneos-arm
+Version: 1.2.1
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: ./debians/iphoneos-arm/com.icraze.boringsslcertfix_1.2.1_iphoneos-arm.deb
+Size: 3234
+MD5sum: 38f3fa3fc44b4f5fca1304ce8051bcab
+SHA1: d2c512b18377b01644846e86573e624b19f5068b
+SHA256: 90dbf70607b30d77558a7915b92cb15f2055ec350a2321acc1dc82a2412dcc18
+SHA512: c4466937d160b65daceaa3b2b9dc108d1fba320c624f376a72b8ed5996a6e74b843e31e2365f297baec03021f3aab5c3503cc07e38f8424044778ccdfe0075df
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Name: BoringSSLCertFix
+Author: iCraze
+
+Package: com.icraze.boringsslcertfix
+Architecture: iphoneos-arm
 Version: 1.3
 Section: Tweaks
 Maintainer: iCraze
@@ -6556,6 +6573,23 @@ Description: First Iraqi Bank jailbreak detection bypass
 Name: FIB Jailbreak Bypass
 Author: iCraze
 Icon: https://github.com/F0rd0w/f0rd0w.github.io/blob/main/depictions/web/com.f0rd0w.sample/screenshots/FIB.png?raw=true
+
+Package: com.icraze.mobilebackupfix
+Architecture: iphoneos-arm
+Version: 1.0.1
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debians/iphoneos-arm/com.icraze.mobilebackupfix_1.0.1_iphoneos-arm.deb
+Size: 3702
+MD5sum: 487b9bbdfef634c40adac33e143b5ea9
+SHA1: d1c7df318e20d6c677373ecc25fc51df64109e22
+SHA256: dedf66b9747618ac9749a5507c1709126ab517dd1fcfac8c84028e0216d64158
+SHA512: ae63665dd1ee9429391ef6390368c1a7ff661f455199a91bda2e86fcc50217847c9537ce72d2e818b9cea583b40cf81b9b171768a0b55b0a1ebd7ac49b580a87
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Name: MobileBackupFix
+Author: iCraze
 
 Package: com.icraze.mobilebackupfix
 Architecture: iphoneos-arm
@@ -22898,6 +22932,23 @@ Author: iCraze
 
 Package: com.icraze.boringsslcertfix
 Architecture: iphoneos-arm64
+Version: 1.2.1
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: ./debians/iphoneos-arm64/com.icraze.boringsslcertfix_1.2.1_iphoneos-arm64.deb
+Size: 3324
+MD5sum: 34e48ee1162849881afdf41dc3abfbeb
+SHA1: cd43d4acfe3923875a9e6b2a4da5f8536fdedcff
+SHA256: 0a2d46705efa3d3c308b0fd9d95ca23d683d6cd09dc2cb8837b3c5c0da2f0a64
+SHA512: d958f0c87374078cdaeb577a6b7fab4a0afd895503a518c1e64fceef00389a7c9ff3bb5fc9bacc618cfdf646b98305fbf45dc43e1cf6ffd569684aa070a689e7
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Name: BoringSSLCertFix
+Author: iCraze
+
+Package: com.icraze.boringsslcertfix
+Architecture: iphoneos-arm64
 Version: 1.3
 Section: Tweaks
 Maintainer: iCraze
@@ -22946,6 +22997,23 @@ SHA256: d309ca1bbcf7fef14a2912f74c81a866913221286636d6884ba35d9ce0a9df13
 SHA512: 335f780419f8bb9e082a55862433a06e11f9ffc59f28308fca0c676a16edce827c94f7cb8b1150acaf10588df4a16c02ca7c957a61edf96ce20b0db8750251fc
 Description: iPhone X gestures and iPad status bar for all devices
 Name: Gestures15
+Author: iCraze
+
+Package: com.icraze.mobilebackupfix
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debians/iphoneos-arm64/com.icraze.mobilebackupfix_1.0.1_iphoneos-arm64.deb
+Size: 3784
+MD5sum: ee4563b793c478efbee43a0d9e427842
+SHA1: 52a3890cd16a51595d5445a50c454ec113ef2fc5
+SHA256: 04abaee1a63289157f3284373fa23920e2603c5e1aa5ab6313b617cfde943520
+SHA512: 9672c8a1d0e8bae06c140e0372dfbe68165afb391a2508c27b776491b440ebc2c73b84fca956be51299154bd779e6d0dc30dfbf252d6ac65a366909cf19807bd
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Name: MobileBackupFix
 Author: iCraze
 
 Package: com.icraze.mobilebackupfix
@@ -41597,6 +41665,23 @@ Author: iCraze
 
 Package: com.icraze.boringsslcertfix
 Architecture: iphoneos-arm64e
+Version: 1.2.1
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: ./debians/iphoneos-arm64e/com.icraze.boringsslcertfix_1.2.1_iphoneos-arm64e.deb
+Size: 3256
+MD5sum: dccb8a3c634041c468ca675a792bad9b
+SHA1: a74883850bc21f9346bf323f03860bb468bef644
+SHA256: 7d6896a31b2d30ec7f1c98f5079dc95708a55b3f551cc2ed665835fdadaac47c
+SHA512: 5eee8275279f57f07b637ca5e1b923effc97549cf509de74c9c195a4782bf1725c39257ac07bdbbf6981ee8700ef7d64644048d1a22619ad18c605c42612f297
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Name: BoringSSLCertFix
+Author: iCraze
+
+Package: com.icraze.boringsslcertfix
+Architecture: iphoneos-arm64e
 Version: 1.3
 Section: Tweaks
 Maintainer: iCraze
@@ -41629,6 +41714,23 @@ Description: First Iraqi Bank jailbreak detection bypass
 Name: FIB Jailbreak Bypass
 Author: iCraze
 Icon: https://github.com/F0rd0w/f0rd0w.github.io/blob/main/depictions/web/com.f0rd0w.sample/screenshots/FIB.png?raw=true
+
+Package: com.icraze.mobilebackupfix
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debians/iphoneos-arm64e/com.icraze.mobilebackupfix_1.0.1_iphoneos-arm64e.deb
+Size: 3720
+MD5sum: 5677aab907acf427793fa21c93f3e682
+SHA1: 0ba8e1342f1e2fae0c57bd85d4366b62e0e927df
+SHA256: 5cbb2b5c6374f21d56efefb4039a48f333bb890fc111139f10da2189e4ca0f29
+SHA512: 88f46a969651f9ce5de51f1370986716547c4203a4cda4b4dc60ee231856db2712c5571831432ebc1a37d8a0f46100376d72287d513693ef5f65162b00f8a735
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Name: MobileBackupFix
+Author: iCraze
 
 Package: com.icraze.mobilebackupfix
 Architecture: iphoneos-arm64e
