@@ -38156,6 +38156,27 @@ Name: RingerActions
 Author: Chr1s
 Icon: https://api.ios-repo-updates.com/1.0/image/?u=https%3A%2F%2Fmedia.havoc.app%2F620c1d2588124c0a2af3f781&s=180x180&f=webp
 
+Package: com.christian.pop
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: Christian <christianmarcelino99@gmail.com>
+Installed-Size: 276
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 27.0)
+Filename: ./debians/iphoneos-arm64e/com.christian.pop_1.0.1_iphoneos-arm64e.deb
+Size: 51168
+MD5sum: d2ed42277fa228b2769b35d3c74a6ec7
+SHA1: bb00007ac6605595e1e56a31c20a31abe62b057d
+SHA256: a882c10f759af60c1b8d21a6202d36a995b4ff642dcc7bb779ee3d02c447d62d
+SHA512: c875ffb852096b005bddccb9dc09e96e800497a0f29949ce4200ff7307c626941cdefd603bc08b3becb2e051e3aa51a3a7b9f22873ace05cdae9f2601df6a343
+Description: Pull a red badge until it pops. Gone without opening the app.
+Tag: compatible_min::ios14.0
+Author: Christian <christianmarcelino99@gmail.com>
+Name: Pop
+Icon: https://img.chariz.cloud/icon/pop/icon@3x.png
+Depiction: https://chariz.com/get/pop
+
 Package: com.christopher.olympus
 Architecture: iphoneos-arm64e
 Version: 1.0.0
