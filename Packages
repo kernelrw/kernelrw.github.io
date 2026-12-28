@@ -6545,6 +6545,23 @@ Description: Jailbreak tweak to patch CVE-2025-31207, a bug that allows sandboxe
 Name: AppEnumFix
 Author: iCraze
 
+Package: com.icraze.boringsslcertfix
+Architecture: iphoneos-arm
+Version: 1.3
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: ./debians/iphoneos-arm/com.icraze.boringsslcertfix_1.3_iphoneos-arm.deb
+Size: 3238
+MD5sum: f832457df836ed5127efbca3b33f3157
+SHA1: 9b589c1bb990f67d3203cdd23c711ad5bbb87b90
+SHA256: f3d05c0d96b6379b7d446ec3537a5287971a257d024efa058a5e8a99dbc19942
+SHA512: 1a5d9b4509e1c2c60a30e246d2d0658a749646a9dfbcfd11f91eca2cf77814bb8ba7032b8bc2acd75fbb12694f482ed0004fc381502918496e40566a26e25e4f
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Name: BoringSSLCertFix
+Author: iCraze
+
 Package: com.icraze.fibbypass
 Architecture: iphoneos-arm
 Version: 1.0
@@ -6562,6 +6579,23 @@ Description: First Iraqi Bank jailbreak detection bypass
 Name: FIB Jailbreak Bypass
 Author: iCraze
 Icon: https://github.com/F0rd0w/f0rd0w.github.io/blob/main/depictions/web/com.f0rd0w.sample/screenshots/FIB.png?raw=true
+
+Package: com.icraze.mobilebackupfix
+Architecture: iphoneos-arm
+Version: 1.1
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debians/iphoneos-arm/com.icraze.mobilebackupfix_1.1_iphoneos-arm.deb
+Size: 3704
+MD5sum: 40545f3c90d965a83b0f00db541cc6c8
+SHA1: dd7de822fb78112b29db9e4161c8314fbb034ca9
+SHA256: 10efb9c548db9e7f0395051710683a74222888918ad7f9575aa220ebf2be9fcb
+SHA512: b7a13212dc10a7189939f1a554d5ab6d1bb589405e8e85eb138365d15d6971eb46e71643ac1d63acb53a397956efb4a8d5c4a2fa4bb68f4510c05812a78b231c
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Name: MobileBackupFix
+Author: iCraze
 
 Package: com.icraze.nosettingsads
 Architecture: iphoneos-arm
@@ -12275,6 +12309,26 @@ Description: Lightweight bypass for WhatsApp iOS version deprecation, security b
 Name: WAImmortal Lite
 Author: turkbro
 
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm
+Version: 2027.1.7
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 304
+Depends: mobilesubstrate
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debians/iphoneos-arm/com.turkbro.waimmortal.lite_2027.1.7_iphoneos-arm.deb
+Size: 48808
+MD5sum: 11cfc567e298426e69e74ee748c05456
+SHA1: 3a8473042a85615262b130d8ed17b587fec132e2
+SHA256: 0265a479f0758375ce4f12b92ebbe906c5cf3e93c05aeeace90f54d0319536b4
+SHA512: 87c7f9f754cf00fcb407fb4de484903be57d275ba00d017f93cec62123ead195e04fe462caf9181731d765a3be01cbfb8483040cae9713b4171b059a9ea56668
+Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootful & rootless jailbreaks (iOS 14+)
+Name: WAImmortal Lite
+Author: turkbro
+Icon: https://teebee1337.github.io/assets/icons/com.turkbro.waimmortal.lite.png
+
 Package: com.turkbro.waimmortal
 Architecture: iphoneos-arm
 Version: 1.2.0
@@ -12426,6 +12480,26 @@ SHA512: 2ea031e99b978498e1c6a90399323bc0be0e31fe1f93caa05499e4945c6317c4396180e5
 Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootful & rootless jailbreaks (iOS 14+)
 Name: WAImmortal
 Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm
+Version: 2027.1.7
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 1004
+Depends: mobilesubstrate
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debians/iphoneos-arm/com.turkbro.waimmortal_2027.1.7_iphoneos-arm.deb
+Size: 233566
+MD5sum: 2d41f00669b0f518affd5d3a9c9c15af
+SHA1: a40886ca6b90ba86e83da626583fd4f491d0c42e
+SHA256: 296449eaece9f0fa308d1c17d94bf6bbc3791408ca8e29148c445cd79862df59
+SHA512: 008b1b9ee20a4bad9c28388349ee7f50209271d8aab9c48dc8340501f4e4e216dc128fb0a903860788bdd1c2e93fdae5c16f66154be7bdc72a269194cee1ab7f
+Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootful & rootless jailbreaks (iOS 14+)
+Name: WAImmortal
+Author: turkbro
+Icon: https://teebee1337.github.io/assets/icons/com.turkbro.waimmortal.png
 
 Package: com.uckermark.betaalert
 Architecture: iphoneos-arm
@@ -22868,6 +22942,23 @@ Description: Jailbreak tweak to patch CVE-2025-31207, a bug that allows sandboxe
 Name: AppEnumFix
 Author: iCraze
 
+Package: com.icraze.boringsslcertfix
+Architecture: iphoneos-arm64
+Version: 1.3
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: ./debians/iphoneos-arm64/com.icraze.boringsslcertfix_1.3_iphoneos-arm64.deb
+Size: 3320
+MD5sum: 008fca2926b15a5aa14deca7e353a1d4
+SHA1: ad6f3d7010c6933a3244c3446dd9a0c71c7b44e8
+SHA256: 28cc0f5337e105c10bc9e75817ebb9d41683bdba7fb14d5b7127f3cb4e19e7e1
+SHA512: 2ee08fe172da3456f914fc047e06bedfa334428c8b0d1b683c30cd21585ff75aabae3337d56ce709e04204d591bdf68091caf5115d5f65d2f6ddd5e5a05bdadc
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Name: BoringSSLCertFix
+Author: iCraze
+
 Package: com.icraze.fibbypass
 Architecture: iphoneos-arm64
 Version: 1.0
@@ -22901,6 +22992,23 @@ SHA256: d309ca1bbcf7fef14a2912f74c81a866913221286636d6884ba35d9ce0a9df13
 SHA512: 335f780419f8bb9e082a55862433a06e11f9ffc59f28308fca0c676a16edce827c94f7cb8b1150acaf10588df4a16c02ca7c957a61edf96ce20b0db8750251fc
 Description: iPhone X gestures and iPad status bar for all devices
 Name: Gestures15
+Author: iCraze
+
+Package: com.icraze.mobilebackupfix
+Architecture: iphoneos-arm64
+Version: 1.1
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debians/iphoneos-arm64/com.icraze.mobilebackupfix_1.1_iphoneos-arm64.deb
+Size: 3782
+MD5sum: 4e948f24df2e8aa77934d58e7c3dc33f
+SHA1: d47679f8ec719724aad0731096fe4c7c9952c663
+SHA256: bcab4bdbf328540099412a7a7c7ea88556f1536866cff6a1eef6854e86a306d2
+SHA512: 683c5408528e364cad0e997dc7cf7b0a1c74e902793f173ed57b82bca59c275416ed858caf3581a833ae6c243017059f03ddd530af63c98be7e66fee9bc5c00c
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Name: MobileBackupFix
 Author: iCraze
 
 Package: com.icraze.nosettingsads
@@ -30315,6 +30423,26 @@ Description: Lightweight bypass for WhatsApp iOS version deprecation, security b
 Name: WAImmortal Lite
 Author: turkbro
 
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm64
+Version: 2027.1.7
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 304
+Depends: mobilesubstrate
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debians/iphoneos-arm64/com.turkbro.waimmortal.lite_2027.1.7_iphoneos-arm64.deb
+Size: 49046
+MD5sum: fda115e4bb4667f57cbcad25b08dfb5a
+SHA1: ad2819a88ae3fee7f27e0887b14160783a5497de
+SHA256: 299ac030fbf7b1914556e5851e483a1df4d900dd389f5d1f1803039982a77554
+SHA512: ddfef2826093d28ea0faf3a6085336a017a19a4b1d937bf606da2bd591792c5e29ee6630a5f19ec387fccbe4b96adc52cd1addc9a81da7742332b490ca91e73c
+Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootful & rootless jailbreaks (iOS 14+)
+Name: WAImmortal Lite
+Author: turkbro
+Icon: https://teebee1337.github.io/assets/icons/com.turkbro.waimmortal.lite.png
+
 Package: com.turkbro.waimmortal
 Architecture: iphoneos-arm64
 Version: 1.2.0
@@ -30466,6 +30594,26 @@ SHA512: bffa157c364660a62cb6f65926a776e9eab4b2a3020902fc28d5857f8a328e09d9043618
 Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootful & rootless jailbreaks (iOS 14+)
 Name: WAImmortal
 Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm64
+Version: 2027.1.7
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 1004
+Depends: mobilesubstrate
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debians/iphoneos-arm64/com.turkbro.waimmortal_2027.1.7_iphoneos-arm64.deb
+Size: 235514
+MD5sum: 5f9f6adb18cda4122dd76d92f43754c1
+SHA1: 4a9510f2a2f1454b9f57fddd75fd9086f19ceec8
+SHA256: 06910f217a0f681dbbf7dfa0a5ef89b40220b75ba1524d9a564773060a554deb
+SHA512: 65e08fa9996d02e5d377882ac64c998b331bade09beb63d6922d5a3d396afe9bc25314a244a68342900be84d4379eaefdcbb300b153199cfef17fca6b4f539cd
+Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootful & rootless jailbreaks (iOS 14+)
+Name: WAImmortal
+Author: turkbro
+Icon: https://teebee1337.github.io/assets/icons/com.turkbro.waimmortal.png
 
 Package: com.uckermark.betaalert
 Architecture: iphoneos-arm64
@@ -41516,6 +41664,23 @@ Description: Jailbreak tweak to patch CVE-2025-31207, a bug that allows sandboxe
 Name: AppEnumFix
 Author: iCraze
 
+Package: com.icraze.boringsslcertfix
+Architecture: iphoneos-arm64e
+Version: 1.3
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: ./debians/iphoneos-arm64e/com.icraze.boringsslcertfix_1.3_iphoneos-arm64e.deb
+Size: 3252
+MD5sum: 5cfd4a6688b829cefa4bb295c1d8409c
+SHA1: 8e91c871e5b6ed687893e0a8acca6d296444647f
+SHA256: 89092db32aba72ba1d6288de20987c04ef20718f84aafe8940ec9bdb2b149740
+SHA512: 428a31fd885c01d1c2d5b7766b2366715a6eeca5341e00a331633088a2599644df28dd88bdc3d48a7c23d4eaa86fe79a3faba49d7fc3dc9ff910fd5e826ca3c0
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Name: BoringSSLCertFix
+Author: iCraze
+
 Package: com.icraze.fibbypass
 Architecture: iphoneos-arm64e
 Version: 1.0
@@ -41533,6 +41698,23 @@ Description: First Iraqi Bank jailbreak detection bypass
 Name: FIB Jailbreak Bypass
 Author: iCraze
 Icon: https://github.com/F0rd0w/f0rd0w.github.io/blob/main/depictions/web/com.f0rd0w.sample/screenshots/FIB.png?raw=true
+
+Package: com.icraze.mobilebackupfix
+Architecture: iphoneos-arm64e
+Version: 1.1
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debians/iphoneos-arm64e/com.icraze.mobilebackupfix_1.1_iphoneos-arm64e.deb
+Size: 3720
+MD5sum: 1177eb73eb97d07356981dbca2eeeb85
+SHA1: 5ae9bb000552b0243643be8796edc2749b6babc1
+SHA256: 71cda34c119b474c7f44d8d9e7b8bc7991c48ab94819c4a76aaa231a41cc6c7c
+SHA512: d8f10f7e207628619250c1883068fff489f01b62b0a16750fc3a2263c6179c4259be2eaa20962a8164551c8069909f30ce02a0cf6cea3da2eb9be09281187e6b
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Name: MobileBackupFix
+Author: iCraze
 
 Package: com.icraze.nosettingsads
 Architecture: iphoneos-arm64e
@@ -49316,6 +49498,26 @@ Description: Lightweight bypass for WhatsApp iOS version deprecation, security b
 Name: WAImmortal Lite
 Author: turkbro
 
+Package: com.turkbro.waimmortal.lite
+Architecture: iphoneos-arm64e
+Version: 2027.1.7
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 304
+Depends: mobilesubstrate
+Conflicts: com.turkbro.waimmortal
+Replaces: com.turkbro.waimmortal
+Filename: ./debians/iphoneos-arm64e/com.turkbro.waimmortal.lite_2027.1.7_iphoneos-arm64e.deb
+Size: 49092
+MD5sum: 8110c36ac1e80097ee5fcb76b1042407
+SHA1: 9d82e0f50b9086bb0361e24e93794c9dcfb14e99
+SHA256: 73e27c9473ac28872bb880a0958b36780ace05f29e1db4b91c09841cbf06746b
+SHA512: b0f4b8e08084a8e257335971481f076e809f92b63887634d2caf3668f4a2decb4d0b82e30d525f7da7aa35b8fb13a81cd0ff011ae3e9889e75e924d28ccbc812
+Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootful & rootless jailbreaks (iOS 14+)
+Name: WAImmortal Lite
+Author: turkbro
+Icon: https://teebee1337.github.io/assets/icons/com.turkbro.waimmortal.lite.png
+
 Package: com.turkbro.waimmortal
 Architecture: iphoneos-arm64e
 Version: 1.2.0
@@ -49468,6 +49670,26 @@ SHA512: d6d327ee81ac64808f623ab043efc737a39eb9264a9c563de64a346e2f8cc7c6ec2c8908
 Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootful & rootless jailbreaks (iOS 14+)
 Name: WAImmortal
 Author: turkbro
+
+Package: com.turkbro.waimmortal
+Architecture: iphoneos-arm64e
+Version: 2027.1.7
+Section: Tweaks
+Maintainer: turkbro
+Installed-Size: 1004
+Depends: mobilesubstrate
+Conflicts: com.turkbro.waimmortal.lite
+Replaces: com.turkbro.waimmortal.lite
+Filename: ./debians/iphoneos-arm64e/com.turkbro.waimmortal_2027.1.7_iphoneos-arm64e.deb
+Size: 235074
+MD5sum: f1d6a27f9e205efeecdbfa3694124385
+SHA1: 4e51d10d80d09b03ee5ea0a36b4d3daedff56e59
+SHA256: 103cec3a7fe1c2795d29b154c953c2c0d76ea649dc1d17649baa094d5d2a040d
+SHA512: 87d95d1bd27a911810133f77415aa984483d12537cc127da2be3aade0075582854e04987d246ff6cb8c617379b6380b7bc460c4745b7ac38e5f6697a125a9d98
+Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootful & rootless jailbreaks (iOS 14+)
+Name: WAImmortal
+Author: turkbro
+Icon: https://teebee1337.github.io/assets/icons/com.turkbro.waimmortal.png
 
 Package: com.udevs.debhoarder
 Architecture: iphoneos-arm64e
