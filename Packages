@@ -101,7 +101,7 @@ Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=chargelimit
 Description: Manage battery and prevent long-time overcharge
 Name: ChargeLimiter
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=chargelimiterDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: chaoge <571652571@qq.com>
 dev: chaoge
 Icon: file:///var/jb/Applications/ChargeLimiter.app/AppIcon29x29@2x.png
@@ -512,7 +512,7 @@ SHA512: b45b7f2964acb5a0c783c29f46274634bbec9b53207d418e17de5cdaf77c60b8d550ce4c
 Description: Raises the Jetsam memory limit of WhatsApp's notification ServiceExtension in order to fix missing notifications while WhatsApp is closed. Userspace reboot is needed after install
 Name: FixWANotifs
 Author: 0xkuj
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/FWAN.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/FWAN.png
 
 Package: com.0xkuj.fixwanotifsextended
 Architecture: iphoneos-arm
@@ -531,7 +531,7 @@ SHA512: 8ef0ae8ea717a01e93f1f05529fe6caf240f26effe3dd4f47c5e4ed67d326cb123960dd6
 Description: Raises the Jetsam memory limit of WhatsApp's and common social apps notification ServiceExtension in order to fix missing notifications while those apps are closed. Userspace reboot is required after install
 Name: FixWANotifs Extended
 Author: 0xkuj & Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/FWAN.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/FWAN.png
 
 Package: com.0xkuj.nopastealerts166
 Architecture: iphoneos-arm
@@ -840,7 +840,7 @@ Homepage: https://t.me/r71il
 Description: Best Tweak for Instagram
 Name: iQGram
 Author: 7md
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/iQGram.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/iQGram.png
 
 Package: com.7md.iqgram
 Architecture: iphoneos-arm
@@ -1137,7 +1137,7 @@ Description: Reduce ordinary iOS apps' ability to detect screenshots, screen rec
  Unseen reduces ordinary apps' ability to detect or interfere with screenshots, screen recordings, and hidden layer flags. Tested on iOS 15.0/16.x/18.3, arm64/arm64e.
 Name: Unseen
 Author: 82flex
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Unseen@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Unseen@10x.png
 
 Package: com.82flex.unseen
 Architecture: iphoneos-arm
@@ -1155,7 +1155,7 @@ SHA512: fc645c75097cd76e0316d42735b8953a7d46f1fc5293f1d0bf39a08222cae7e5b84766e4
 Description: Neutralizes CALayer disableUpdateMask in the render server
 Name: Unseen
 Author: 82flex
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Unseen@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Unseen@10x.png
 
 Package: com.82flex.unseen
 Architecture: iphoneos-arm
@@ -1189,7 +1189,7 @@ SHA512: 6da888719e1544a91040c0051d74aaa26fcb15d7d330499b81f2485247243e3ce9047f1e
 Description: The ultimate Instagram tweak with deleted messages recovery and more.
 Name: Beegram For Instagram
 Author: Ali Latif
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Beegram.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Beegram.png
 
 Package: com.alilatif.beegram
 Architecture: iphoneos-arm
@@ -1240,7 +1240,7 @@ SHA512: c3506471b28cee6b990d69033a041ba604205fda8fba47eac5432c30ead093eedd7fc23f
 Description: Best free alternative for Regram
 Name: Beegram For Instagram
 Author: Ali Latif
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Beegram.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Beegram.png
 
 Package: com.alilatif.beegram
 Architecture: iphoneos-arm
@@ -1483,7 +1483,7 @@ Description: WhatsApp Customisation
  * Multiple accounts
 Name: WGold For WhatsApp
 Author: Ali Latif
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/WGold@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/WGold@100x.png
 
 Package: com.alilatif.wgold
 Architecture: iphoneos-arm
@@ -1513,7 +1513,7 @@ Description: WhatsApp Customisation
  * Multiple accounts
 Name: WGold For WhatsApp
 Author: Ali Latif
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/WGold@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/WGold@100x.png
 
 Package: com.alilatif.wgold
 Architecture: iphoneos-arm
@@ -1897,7 +1897,7 @@ Tag: purpose::extension, compatible::ios13
 Author: Asterix <asterix_gaul@outlook.com>
 Name: DigitalBattery13-16
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=digitalbattery13Dp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: asterix
 Icon: file:///Library/PreferenceBundles/DigitalBattery13.bundle/icon@2x.png
 
@@ -1921,7 +1921,7 @@ Tag: purpose::extension, compatible::ios11, compatible::ios12
 Author: Asterix <asterix_gaul@outlook.com>
 Name: DigitalNotchedBattery (iOS 11/12)
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=digitalnotchedbatteryDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: asterix
 Icon: file:///Library/PreferenceBundles/DigitalNotchedBatteryPrefs.bundle/icon@2x.png
 
@@ -1980,7 +1980,7 @@ Description: customize the look of the Settings app,
 Tag: purpose::extension
 Name: BackgroundSettings
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=backgroundsettingsDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: Sniper @DNS_Sys <aeeo@hotmail.com>
 dev: sniper
 Icon: file:///Library/PreferenceBundles/backgroundsettings.bundle/icon@2x.png
@@ -2022,7 +2022,7 @@ Tag: role::developer, compatible::ios16
 Name: Powercuff R3vamp
 Author: rpetrich, dlevi309, Baldaran, F0rd0w
 Depiction: http://rpetri.ch/cydia/powercuff/
-Icon: Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png
 
 Package: com.baldaran.powercuff-r3vamp
 Architecture: iphoneos-arm
@@ -2043,7 +2043,7 @@ Tag: role::developer, compatible::ios16
 Name: Powercuff R3vamp
 Author: rpetrich, dlevi309, Baldaran, F0rd0w
 Depiction: http://rpetri.ch/cydia/powercuff/
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png
 
 Package: com.bandarhl.bhinsta
 Architecture: iphoneos-arm
@@ -2164,7 +2164,7 @@ SHA512: 00168a1abe1dd700417a77dee42340fdda54e57bf51011621db30cc0c58c0c523011cb7c
 Description: Uninstall temperature control and just keep everything simple. Supports command line switching modes: ins off (native temperature control) / ins low (low power) / ins max (full performance) / ins status (view current mode)
 Name: Insulation
 Author: be-huge & doimty
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Insultation@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Insultation@10x.png
 
 Package: com.brend0n.autocalloutbar
 Architecture: iphoneos-arm
@@ -2235,7 +2235,7 @@ Name: VolumeMixer
 Author: Brend0n <brendonjkding@126.com>
 Icon: file:///Library/PreferenceBundles/volumemixer.bundle/icon@2x.png
 Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.volumemixer
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
+SileoDepiction: https://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
 
 Package: com.brend0n.volumemixer
 Architecture: iphoneos-arm
@@ -2255,7 +2255,7 @@ Name: VolumeMixer
 Author: Brend0n <brendonjkding@126.com>
 Icon: file:///Library/PreferenceBundles/volumemixer.bundle/icon@2x.png
 Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.volumemixer
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
+SileoDepiction: https://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
 
 Package: com.brend0n.volumemixer
 Architecture: iphoneos-arm
@@ -2275,7 +2275,7 @@ Name: VolumeMixer
 Author: Brend0n <brendonjkding@126.com>
 Icon: file:///Library/PreferenceBundles/volumemixer.bundle/icon@2x.png
 Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.volumemixer
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
+SileoDepiction: https://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
 
 Package: com.burritoz.popnotification
 Architecture: iphoneos-arm
@@ -2702,7 +2702,7 @@ Tag: purpose::extension
 Author: Ethan Arbuckle <ethan.a.arbuckle@gmail.com>
 Name: CarPlayEnable
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=carplayenableDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: ethanarbuckle
 
 Package: com.cpdigitaldarkroom.barmoji
@@ -2768,7 +2768,7 @@ Tag: purpose::library, cydia::obsolete, compatible::ios10, compatible::ios11, co
 Name: libCSColorPicker
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libcscolorpickerDp
 Author: CreatureSurvive <support@creaturecoding.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: creaturecoding
 
 Package: com.cureux.cc26
@@ -2950,7 +2950,7 @@ Description: Remove the Space Between the Cells on System Wide!
 Tag: purpose::extension
 Name: ByeSeparatorsCell
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=byeseparatorscellDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/ByeSeparatorsCell.bundle/ByeSeparatorsCell@2x.png
@@ -2974,7 +2974,7 @@ Description: Show battery level and time banner on charge connect/disconnect!
 Tag: purpose::extension
 Name: ChargingBanner
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=chargingbannerDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/ChargingBanner.bundle/icon@2x.png
@@ -2998,7 +2998,7 @@ Description: Color 3D Touch Menus!
 Tag: purpose::extension
 Name: Color3DIcons
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=color3diconsDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/Color3DIcons.bundle/icon@2x.png
@@ -3022,7 +3022,7 @@ Description: Custom Text below Press Home to Open/Swipe up to Unlock & More!
 Tag: purpose::extension
 Name: Cthulhu
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=cthulhuDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/Cthulhu.bundle/icon@2x.png
@@ -3046,7 +3046,7 @@ Description: Customization for the Low Power Mode.
 Tag: purpose::extension
 Name: CustomLPM
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=customlpmDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/CustomLPM.bundle/CustomLPM@2x.png
@@ -3070,7 +3070,7 @@ Description: Customization for the Low Power Mode.
 Tag: purpose::extension
 Name: CustomLPM
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=customlpmDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/CustomLPM.bundle/CustomLPM@2x.png
@@ -3094,7 +3094,7 @@ Description: Enable Rotation Over All the Apps/LockScreen/HomeScreen on System W
 Tag: purpose::extension
 Name: Gyration
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=gyrationDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/Gyration.bundle/Gyration@2x.png
@@ -3118,7 +3118,7 @@ Description: Rotation Over All Apps/Custom Select Blacklist
 Tag: purpose::extension
 Name: GyrationApps
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=gyrationappsDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -3141,7 +3141,7 @@ Description: Increase the Lines for the Notifications!
 Tag: purpose::extension
 Name: MoreLinesNotifications
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=morelinesnotificationDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -3164,7 +3164,7 @@ Description: Custom options for the Switches on System Wide!
 Tag: purpose::extension
 Name: MySwitches
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=myswitchesDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/MySwitches.bundle/MySwitches@2x.png
@@ -3188,7 +3188,7 @@ Description: Disable Banners Auto Dismiss Timer/Tap Action!
 Tag: purpose::extension
 Name: NoBannerDismissTimer
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nobannerdismisstimerDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -3211,7 +3211,7 @@ Description: Hide New WhatsApp Channels Cell!
 Tag: purpose::extension
 Name: NoWAChannelsViewCell
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nowachannelsviewcellDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -3234,7 +3234,7 @@ Description: Disable Music/Audio from stopping when recording Videos!
 Tag: purpose::extension
 Name: PlayMusicOnRecord
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=playmusiconrecordDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/PlayMusicOnRecord.bundle/PlayMusicOnRecord@2x.png
@@ -3258,7 +3258,7 @@ Description: Make your Settings Minimal/Sleek & More!
 Tag: purpose::extension
 Name: SkinnySettings
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=skinnysettingsDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/SkinnySettings.bundle/SkinnySettings@2x.png
@@ -3282,7 +3282,7 @@ Description: Remove Meta AI Circle Button!
 Tag: purpose::extension
 Name: WANoMetaCircle
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wanometacircleDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -3305,10 +3305,10 @@ Description: Turns the Volume Slider into Customisable Outline & More!
 Tag: purpose::extension
 Name: WireVolumeSlider
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wirevolumesliderDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/WireVolumeSlider.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/WireVolumeSlider.png
 
 Package: com.dangkhoa.hotspotpro
 Architecture: iphoneos-arm
@@ -3381,7 +3381,7 @@ Author: MrDeNsor <alianwer9988@gmail.com>
 Name: IGFormat
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=igformatDp
 SileoDepiction: https://raw.githubusercontent.com/6gr8/IGFormat/main/format.json
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: mrdensor
 Icon: https://github.com/6gr8/IGFormat/raw/main/IGFormatLogo.png
 
@@ -3529,7 +3529,7 @@ Tag: purpose::extension
 Author: MrDeNsor <alianwer9988@gmail.com>
 Name: Respr1ng
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=respr1ngDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: mrdensor
 
 Package: com.den.shortcutx
@@ -3551,7 +3551,7 @@ Tag: purpose::extension
 Author: MrDeNsor <alianwer9988@gmail.com>
 Name: ShortCutx
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=shortcutxDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: mrdensor
 
 Package: com.den.twigalaxy
@@ -4522,7 +4522,7 @@ Tag: purpose::extension
 Author: ElioDev <eliofeghaliiphone@gmail.com>
 Name: Zoom Jailbreak Detection Bypass
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=zoomjbdetectionbypassDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: eliodev
 
 Package: com.eliofegh.uiswitch-changer
@@ -5000,7 +5000,7 @@ Tag: purpose::extension
 Name: Dawn
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=dawnDp
 Author: EthanRDoesMC <ethanrdoesmc@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: ethanrdoesmc
 Icon: file:///Library/PreferenceBundles/DawnSettings.bundle/icon@2x.png
 
@@ -5084,7 +5084,7 @@ SHA512: 36c89befe106e54b47c592fe23d108f9af87253622c6afc8b9fb5dc45279337a1f3e4cba
 Description: Cursor removal blinking animation, customizable cursor color.
 Author: CydiaGeek <lucaluca86@aol.com>
 Name: LazyCursor
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Icon: https://github.com/F0rd0w/f0rd0w.github.io/blob/main/depictions/web/com.f0rd0w.sample/screenshots/LazyCursor@01x.png?raw=true
 
 Package: com.f0rd0w.lspoof
@@ -5420,7 +5420,7 @@ SHA512: b1f8d78309734c2734f350e11591e8ce9eb3fc0bb8a2a59a2bee988a01e0bd8a9b277424
 Description: Decrypt iOS apps with TrollStore
 Name: TrollDecrypt
 Author: fiore
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/TrollDecrypt.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/TrollDecrypt.png
 
 Package: com.fiore.trolldecrypt
 Architecture: iphoneos-arm
@@ -5455,7 +5455,7 @@ Description: View & Manage Applications Data from your Home Screen
 Name: AppData
 Author: Fouad Raheb
 Markdowndescription: View & Manage Applications Data from your Home Screen<br><br>• v1.4.6: Fix iOS15 crash issues<br><br>• v1.4.5: Modify the API interface for obtaining the downgraded version number of an application
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/AppData@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/AppData@100x.png
 
 Package: com.fouadraheb.contactsync
 Architecture: iphoneos-arm
@@ -5475,7 +5475,6 @@ Description: Sync WhatsApp Profile Pictures to your Contacts
 Name: ContactSync
 Author: Fouad Raheb <support@fouadraheb.com>
 Depiction: https://apt.fouadraheb.com/package/com.fouadraheb.contactsync
-SileoDepiction: https://apt.fouadraheb.com/package/com.fouadraheb.contactsync
 Icon: file:///Library/Application Support/ContactSync/Resources.bundle/Logo@3x.png
 
 Package: com.fouadraheb.watusi3
@@ -6097,7 +6096,7 @@ Description: Free & Open Source Tweak for Instagram
 Tag: purpose::extension, compatible::ios12, compatible::ios13
 Name: Instagram No Ads
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=instanoadsDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: Hao Nguyen <hao.ict56@gmail.com>
 dev: haoict
 Icon: file:///Library/PreferenceBundles/INAPref.bundle/icon@2x.png
@@ -6366,7 +6365,7 @@ SHA512: d5b60d6464176657d13b07a0aca064aa0cb9718df60d760d3f71013c106d50c881282f3c
 Description: Pin apps with custom tweak configuration to the top in Choicy
 Name: ChoicyConfigPin
 Author: huami
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Choicycp.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Choicycp.png
 
 Package: com.hw.ostrichvpn
 Architecture: iphoneos-arm
@@ -6938,7 +6937,7 @@ SHA512: 8c5133d8f9e41fbd5d9655f4a41a4b4a69be97a7a0100fdfc1c9e3b9480c3f6326b48fd6
 Description: Shows upload & download speed in the status bar
 Name: PerfectNetworkSpeedInfo
 Author: Johnzaro <johnzrgnns@gmail.com>
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/PerfectNetworkSpeedInfo@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/PerfectNetworkSpeedInfo@100x.png
 
 Package: com.julioverne.autolockx
 Architecture: iphoneos-arm
@@ -7087,8 +7086,8 @@ SHA512: 593c9cc78e8a2368b94ad5fe402d8d555c4efafa4c417a25d789e091bc5fd32e92291ed9
 Description: True application backgrounding management.
 Name: Adytum
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Adytum.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Adytum.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/Adytum/js.json
 
 Package: com.kernelrw.adytum
 Architecture: iphoneos-arm
@@ -7107,8 +7106,8 @@ SHA512: 08b7d2a2b812773377e85d4d2fb0bb217e3103128ea10bf96c767355a46a61c829fb92de
 Description: True application backgrounding management.
 Name: Adytum
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Adytum.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Adytum.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/Adytum/js.json
 
 Package: com.kernelrw.adytum
 Architecture: iphoneos-arm
@@ -7149,7 +7148,7 @@ Description: True application backgrounding management.
 Name: Adytum
 Author: Kernelrw
 Icon: https://img.chariz.cloud/icon/adytum/icon@3x.png
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/Adytum/js.json
 
 Package: com.kernelrw.cartooncolor
 Architecture: iphoneos-arm
@@ -7216,8 +7215,8 @@ SHA512: a3b93b6e6846ebee1e338f8b6db8c699fb86d71da8389b3a223875c70fd5950cf0846443
 Description: Brings iPhone Duo status orbit to older devices.
 Name: DuoCap
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/DuoCap/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/DuoCap/js.json
 
 Package: com.kernelrw.duocap
 Architecture: iphoneos-arm
@@ -7235,8 +7234,8 @@ SHA512: 6533a429198b3b5050685bc97ef86ef20646610bf0c1db15692bee2a41405b5f88c28039
 Description: Brings iPhone Duo status orbit to older devices.
 Name: DuoCap
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/DuoCap/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/DuoCap/js.json
 
 Package: com.kernelrw.duocap
 Architecture: iphoneos-arm
@@ -7255,8 +7254,8 @@ SHA512: c8a30cdf0e6dfb617ad06f042d4b3ef3ded22e76531520d5e90a277f50cb05922d41a5e7
 Description: Brings iPhone Duo status orbit to older devices.
 Name: DuoCap
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/DuoCap/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/DuoCap/js.json
 
 Package: com.kernelrw.duocap
 Architecture: iphoneos-arm
@@ -7274,8 +7273,8 @@ SHA512: 6598547ece6b8e41f27ee12a44cf85cf3ad181cda3f29ca4f4b6119cb2cd977449e22719
 Description: Brings iPhone Duo status orbit to older devices.
 Name: DuoCap
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/DuoCap/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/DuoCap/js.json
 
 Package: com.kernelrw.fatigue
 Architecture: iphoneos-arm
@@ -7293,8 +7292,8 @@ SHA256: 08fcaba50ce255f10bebb0116f4f69115aadd770185968726be195337bb5c608
 SHA512: 650ee910f349b09c4e7988f434555c2e85d7fec7c7fbb2aed0a172355a0b022e80d6a10738bede3e0294456b00655657aa79162447e26daed80898691d03a3f6
 Description: Customized autoscrolling for modern jailbroken devices .
 Name: Fatigue
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Fatigue.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Fatigue/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Fatigue.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/Fatigue/js.json
 Author: Kernelrw
 
 Package: com.kernelrw.hacen-tehran
@@ -7404,7 +7403,7 @@ Tag: purpose::extension, compatible::ios10, compatible::ios11, compatible::ios12
 Name: SafeShutdown
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=safeshutdownDp
 SileoDepiction: https://kurrt.com/repo/safeshutdown/sileo.php
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: Kurrt <dev@kurrt.com>
 dev: kurrt
 Icon: file:///Library/PreferenceBundles/SafeShutdownPrefs.bundle/icons/safeshutdown@2x.png
@@ -7518,7 +7517,7 @@ Tag: purpose::extension
 Name: WhatsPad
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=whatspadData
 Author: Lee Heap <lee.heap@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: lheap
 
 Package: com.liam.chatgbefree
@@ -8608,7 +8607,7 @@ Description: Custom Characters Deletion Fast Speed on Keyboard!
 Tag: purpose::extension
 Name: FastDeleteKey
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=fastdeletekeyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: https://api.ios-repo-updates.com/1.0/image/?u=https%3A%2F%2Fcydia.saurik.com%2Ficon%2Fcom.cydiageek.fastdeletekey.png&s=180x180&f=webp
@@ -9003,7 +9002,7 @@ Description: Legacy WhatsApp version support by spoofing as up-to-date
 Author: Dayanch96 <dayanch1996@gmail.com>
 Name: WALegacy
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=walegacyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: dvntm
 Icon: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ulKJl8weaCGiz618j2drFjUxiGRGSX4spA&s
 
@@ -9908,7 +9907,7 @@ Tag: purpose::extension
 Author: opa334 <opa334@protonmail.com>
 Name: Choicy
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=choicyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: opa334
 Icon: file:///Library/PreferenceBundles/ChoicyPrefs.bundle/ChoicyIcon@2x.png
 
@@ -9931,7 +9930,7 @@ Tag: purpose::extension
 Author: opa334 <opa334@protonmail.com>
 Name: Choicy
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=choicyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: opa334
 Icon: file:///Library/PreferenceBundles/ChoicyPrefs.bundle/ChoicyIcon@2x.png
 
@@ -9991,7 +9990,7 @@ Tag: purpose::extension
 Author: opa334 <opa334@protonmail.com>
 Name: Choicy
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=choicyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: opa334
 Icon: file:///Library/PreferenceBundles/ChoicyPrefs.bundle/ChoicyIcon@2x.png
 
@@ -10239,10 +10238,7 @@ SHA256: 2e1b8e97005e6d586a3f0b28bc9b67b0be54edac1225d3985e76c148a113df23
 SHA512: 6569f140b95e33e9f43665c701c93d1956d6992e77a460baf7d5b54f84f91831b092f646ce7edeb2cf6138f6ada1539a327fb41fb062f4b089c54236046688fc
 Description: Single List of Notifications!
 Name: KeepItSimple
-Depiction: https:///depiction/web/com.p2kdev.keepitsimple.html
-SileoDepiction: https:///depiction/native/com.p2kdev.keepitsimple.json
 ModernDepiction: https:///depiction/native/com.p2kdev.keepitsimple.json
-Icon: https:///assets/com.p2kdev.keepitsimple/icon.png
 Tags: compatible_min::ios15.0, compatible_max::ios17.0
 
 Package: com.p2kdev.safariblocker
@@ -10259,10 +10255,7 @@ SHA256: f38c011dd6b5e934872016498e6c5d9907602f8f2b7c6071c023870e45bac113
 SHA512: ef252b487682a74778324760b1bae07378a5f79221583bf8ca2da355dd9ed76b41f3990fcff165b4cae5f91c04d9b47171cd1fdccc2d7527fe2ec066b6754c6e
 Description: Block New Tabs with Options!
 Name: SafariBlocker
-Depiction: https:///depiction/web/com.p2kdev.safariblocker.html
-SileoDepiction: https:///depiction/native/com.p2kdev.safariblocker.json
 ModernDepiction: https:///depiction/native/com.p2kdev.safariblocker.json
-Icon: https:///assets/com.p2kdev.safariblocker/icon.png
 Tags: compatible_min::ios15.0, compatible_max::ios17.0
 
 Package: com.p2kdev.safarifind
@@ -10279,10 +10272,7 @@ SHA256: 298b3f114182002239932508bb0d4970a7a5a1abf0006262514f2c6d00cce655
 SHA512: 4514269f689c278035dc85a22a30d34c2ea4c7fabea7446a8262629700988247c0218bd41d018228c10a5b54d35455cb1a862f5676c70756b0b81cd6bbdbe15d
 Description: Easy access to find feature in Safari!
 Name: SafariFind
-Depiction: https:///depiction/web/com.p2kdev.safarifind.html
-SileoDepiction: https:///depiction/native/com.p2kdev.safarifind.json
 ModernDepiction: https:///depiction/native/com.p2kdev.safarifind.json
-Icon: https:///assets/com.p2kdev.safarifind/icon.png
 Tags: compatible_min::ios15.0, compatible_max::ios17.0
 
 Package: com.p2kdev.swipetoreply
@@ -10679,9 +10669,9 @@ SHA512: 92862bee39e7977f0e709b1fb4f9423bf16ddeb306fe36d6c121bbc62f2237b7f66a1030
 Description: Block all Facebook™ Ads! Super simple to use, light & FAST. This Tweak removes FB NewsFeed ads, Story ads, Video ads & All Sponsored Posts.
 Name: Facebook NO ADS
 Author: pxcex
-Depiction: https://d.plutorepo.com/posts/Facebook NO ADS
+Depiction: https://d.plutorepo.com/posts/Facebook%20NO%20ADS
 Icon: https://cdn.plutorepo.com/media/static/content/?filename=1630819541646-icontweak.jpg
-SileoDepiction: https://repo.plutorepo.com/sileo-depiction/Facebook NO ADS
+SileoDepiction: https://repo.plutorepo.com/sileo-depiction/Facebook%20NO%20ADS
 
 Package: com.r0.relocatereborn
 Architecture: iphoneos-arm
@@ -10907,9 +10897,9 @@ Tag: purpose::extension
 Name: Powercuff
 Depiction: http://rpetri.ch/cydia/powercuff/
 Author: Ryan Petrich <rpetrich+powercuff@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: rpetrich
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png
 
 Package: com.rpetrich.rocketbootstrap
 Architecture: iphoneos-arm
@@ -10930,7 +10920,7 @@ Tag: purpose::extension, role::developer
 Name: RocketBootstrap
 Depiction: https://www.rpetrich.com/cydia/rocketbootstrap/beta/
 Author: Ryan Petrich <rpetrich+rocketbootstrap@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: rpetrich
 
 Package: com.rpetrich.rocketbootstrap
@@ -10952,7 +10942,7 @@ Tag: purpose::extension, role::developer
 Name: RocketBootstrap
 Depiction: https://www.rpetrich.com/cydia/rocketbootstrap/beta/
 Author: Ryan Petrich <rpetrich+rocketbootstrap@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: rpetrich
 
 Package: com.rpgfarm.a-bypass
@@ -11081,7 +11071,7 @@ SHA512: e8bd33eae4f30eb7874cfda1b7aef9cb36ccccc655e6a5791ddf4cd3c41b421bbf4627e3
 Description: An alternative to Activator
 Name: RemoteCompanion
 Author: Saihgupr
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/RC.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/RC.png
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm
@@ -11100,7 +11090,7 @@ SHA512: fb86108f750375c29752266dc751052cda71e7f738e4beed11561c123c12709dc02ec30b
 Description: A modern Activator replacement for modern jailbreaks. Bind triggers like Touch ID, Power/Volume buttons, and Status Bar gestures to system actions, Siri automation, and custom TCP commands. GitHub: https://github.com/saihgupr/RemoteCompanion
 Name: RemoteCompanion
 Author: Saihgupr
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/RC.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/RC.png
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm
@@ -11120,7 +11110,7 @@ SHA512: 54294266ab16c5ddd2a5881d361e30ce417dd94226bb0a2e2a2b5f0c89d0bfa71be45ef9
 Description: A modern Activator replacement for modern jailbreaks. Bind triggers like Touch ID, Power/Volume buttons, and Status Bar gestures to system actions, Siri automation, and custom TCP commands.
 Name: RemoteCompanion
 Author: Saihgupr
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/RemoteCompanion.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/RemoteCompanion.png
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm
@@ -11140,7 +11130,7 @@ SHA512: 340799843b6fc7b6a9e7dbfd7766046d26317307bbc95b981a5a672292da14e14932761f
 Description: A modern Activator replacement for rootless jailbreaks. Bind triggers like Touch ID, Power/Volume buttons, and Status Bar gestures to system actions, Siri automation, and custom TCP commands. https://github.com/saihgupr/RemoteCompanion
 Name: RemoteCompanion
 Author: Saihgupr
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/RemoteCompanion.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/RemoteCompanion.png
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm
@@ -12050,7 +12040,7 @@ Tag: purpose::extension, compatible::ios8
 Name: Watchdog Lite
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=watchdogliteDp
 Author: Allan Kerr <Personal.AllanKerr@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: allankerr
 Icon: file:///Library/PreferenceBundles/WatchdogPreferences.bundle/Watchdog@2x.png
 
@@ -12091,7 +12081,7 @@ Tag: purpose::extension
 Name: Alert Controller
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=alertcontrollerDp
 Author: Tomasz Poliszuk <tomaszpoliszuk+bigboss@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: tomaszpoliszuk
 Icon: file:///Library/PreferenceBundles/AlertControllerSettings.bundle/icons/AlertController@3x.png
 
@@ -12550,7 +12540,7 @@ Package: com.un1ockdev.proudlockx
 Architecture: iphoneos-arm
 Version: 1.0.0
 Section: Tweaks
-Maintainer: un1ockdev <https://github.com/un1ockdev>
+Maintainer: un1ockdev [https://github.com/un1ockdev](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fun1ockdev)
 Installed-Size: 2440
 Depends: mobilesubstrate, preferenceloader
 Filename: ./debians/iphoneos-arm/com.un1ockdev.proudlockx_1.0.0_iphoneos-arm.deb
@@ -12561,7 +12551,7 @@ SHA256: dab5ffeb68743d20f3da34e37c5792cf0bbc1ee804a4061645eba3a07509e968
 SHA512: e9c831630298887415964b671022c73085dc5ebdde5659d2a4a09917ef71958c595fb2a165a8ee9a1df1d387df671eb02b3377a0d810df8031f9c083b4348d34
 Description: Modern iPhone X statusbar and padlock for iOS 16 rootless devices. Tested on iPhone 8 Plus. Optimized for Dopamine.
 Name: ProudLockX
-Author: un1ockdev <https://x.com/gmzl80>
+Author: un1ockdev [https://x.com/gmzl80](https://www.google.com/search?q=https%3A%2F%2Fx.com%2Fgmzl80)
 Icon: https://raw.githubusercontent.com/un1ockdev/repo/main/icon@3x.png
 SileoDepiction: https://raw.githubusercontent.com/un1ockdev/repo/main/depiction.json
 Twitter: https://x.com/gmzl80
@@ -12634,7 +12624,7 @@ SHA512: ef393672c20b1729ee2ad73043cfe5ed2258b2d2007ceaa351881a3e4e2e99b62ae667ac
 Description: Vanson U Know?
 Name: VansonModifier
 Author: Vanson
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/VansonMod@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/VansonMod@10x.png
 
 Package: com.vanson.modifier
 Architecture: iphoneos-arm
@@ -12651,7 +12641,7 @@ SHA512: 1ae269ba08fbc98eb548550875f66a45eeedc358e51115842930db38cdaf10c629b59f6a
 Description: Vanson U Know?
 Name: VansonModifier
 Author: Vanson
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/VansonMod@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/VansonMod@10x.png
 
 Package: com.vanson.modifier
 Architecture: iphoneos-arm
@@ -12767,7 +12757,7 @@ SHA512: 2717712409e1199c869dd1b94f8cb5cde6f29918d0a445cd103984865d292ea2cce27af7
 Description: The best Tweak For Telegram iOS
 Name: Lead
 Author: w3ltyyy
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png
 
 Package: com.w3ltyyy.lead
 Architecture: iphoneos-arm
@@ -12784,7 +12774,7 @@ SHA512: 9874e754b2aae591cba9a4544537d9cf86d82c91d8ea39acd4b9ce744d80fe7f614639a6
 Description: The best Tweak For Telegram iOS
 Name: Lead
 Author: w3ltyyy
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png
 
 Package: com.w3ltyyy.lead
 Architecture: iphoneos-arm
@@ -12817,7 +12807,7 @@ SHA512: 3f2c588550d0c4ae1e0bad1411a3ec7bf418c1fc7a1d852f1f03e0b67d5608f43aeb7b64
 Description: The best Tweak For Telegram iOS
 Name: Lead
 Author: w3ltyyy
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png
 
 Package: com.wings.rtcc
 Architecture: iphoneos-arm
@@ -13000,7 +12990,7 @@ Description: ZXTouch Main Application
 Tag: role::developer
 Name: ZXTouch
 Author: Jason Z
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/ZXTouch@2x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/ZXTouch@2x.png
 
 Package: con.dell.speedview
 Architecture: iphoneos-arm
@@ -13596,7 +13586,6 @@ SHA512: f96385c8f2852d5297f637327bbe88b45d745c3047f15e9dde510c723318e373a94f2f30
 Homepage: RY7YY
 Description: Customizing the Jodel app
 Name: JedBo
-Depiction: RY7YY
 Author: RY7YY
 
 Package: dev.traurige.batterybuddy
@@ -14027,7 +14016,7 @@ Name: DoubleCut
 Author: r_plus <anasthasia.r+doublecut@gmail.com>
 dev: rplus
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=doublecutDp
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DoubleCut.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DoubleCut.png
 
 Package: jp.r-plus.menusupport
 Architecture: iphoneos-arm
@@ -14045,7 +14034,7 @@ SHA512: 26518a0dc0126a0f3d83bb5ca6649f83d6b07e791a38a88abd995399297cbc1844ae0ac6
 Description: Simply plugin loader for iOS system menu.
 Name: MenuSupport
 Author: r_plus
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/MenuSupport.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/MenuSupport.png
 
 Package: jp.soh.freepip
 Architecture: iphoneos-arm
@@ -14610,7 +14599,7 @@ SHA512: d67cd6bddc8f2d71c8d05e44969d28942cf199b01e93bdc110a6a1b09f04a706ba20b12d
 Description: Legacy version of Shadow v2 for fallback/historical purposes. Compatible with iOS 8 - 14. No support will be given for this package.
 Name: Shadow (legacy)
 Author: jjolano
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Shadow@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Shadow@100x.png
 
 Package: me.jjolano.shadow
 Architecture: iphoneos-arm
@@ -14657,7 +14646,7 @@ SHA512: 83f06ac55426c57f772436ce0dbf23bee57fe8803d3d4fcecac5f05367da6422cbf908db
 Description: A modern jailbreak detection bypass.
 Name: Shadow
 Author: jjolano
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Shadow@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Shadow@100x.png
 
 Package: me.kernelrw.sileorespring
 Architecture: iphoneos-arm
@@ -14892,7 +14881,7 @@ SHA512: 164e206808e283b05c48e9bb765712e467106be69dfb7061e8d73936db74f592ee18504d
 Description: Stage Manager Reimagined for iPhone
 Name: Dynamic Stage
 Author: tomt000
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DynamicStage@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DynamicStage@100x.png
 Depiction: https://havoc.app/depiction/dynamicstage
 
 Package: mobilesubstrate
@@ -14950,7 +14939,7 @@ SHA512: f8af9bdf929ecbc094d7d452fc17c5305f3646db7d2a3e57c53113eaf83a807224dbb14a
 Description: Lower the volume to zero during phone calls
 Name: Silence
 Author: waruhachi
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Silence.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Silence.png
 
 Package: moe.waru.call17
 Architecture: iphoneos-arm
@@ -15649,7 +15638,7 @@ Tag: purpose::extension, compatible::ios12, compatible::ios13
 Author: Netskao <admin@initnil.com>
 Name: NetWorkManage
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=networkmanageDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: netskao
 Icon: file:///Library/PreferenceBundles/NetWorkManage.bundle/NetWorkManage@2x.png
 
@@ -15703,7 +15692,7 @@ SHA512: 758790a3d2a98be53d3d1983d48abacd80554697c831195bb7c016955b5a1d193e2c3f29
 Description: Puts haptics in places apple should have! Updated for iOS17+
 Name: Haptic13
 Author: Brandon Plank & Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Haptic13.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Haptic13.png
 
 Package: org.coolstar.classicfolders2
 Architecture: iphoneos-arm
@@ -15741,7 +15730,7 @@ Description: Remove the large titles system-wide on iOS 11
 Tag: purpose::extension, compatible::ios11
 Name: NoLargeTitles
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nolargetitlesDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CoolStar <coolstarorganization@gmail.com>
 dev: coolstar
 
@@ -15835,7 +15824,7 @@ Author: nowesr1 <nowe9r@hotmail.com>
 Name: WALocationSpoofer
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=walocationspooferDp
 SileoDepiction: https://raw.githubusercontent.com/nowesr1/WhatsApp-Location-Spoofer/main/Sileo/depiction.json
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: nowesr1
 Icon: https://raw.githubusercontent.com/nowesr1/WhatsApp-Location-Spoofer/refs/heads/main/Sileo/icon.png
 
@@ -16558,7 +16547,7 @@ SHA512: b2703157aec6568fb7eeb890002cf01d86f6f4dc2c6bd155ad7727e76c0366c0cd4f8a09
 Description: Raises the Jetsam memory limit of WhatsApp's notification ServiceExtension in order to fix missing notifications while WhatsApp is closed. Userspace reboot is needed after install
 Name: FixWANotifs
 Author: 0xkuj
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/FWAN.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/FWAN.png
 
 Package: com.0xkuj.fixwanotifsextended
 Architecture: iphoneos-arm64
@@ -16577,7 +16566,7 @@ SHA512: 247f5696dc2e851f92d399e59dd75c1a57e3fe0f64f61befd29ab6ed6382363c7cb5f37b
 Description: Raises the Jetsam memory limit of WhatsApp's and common social apps notification ServiceExtension in order to fix missing notifications while those apps are closed. Userspace reboot is required after install
 Name: FixWANotifs Extended
 Author: 0xkuj & Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/FWAN.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/FWAN.png
 
 Package: com.0xkuj.nopastealerts166
 Architecture: iphoneos-arm64
@@ -16902,7 +16891,7 @@ Homepage: https://t.me/r71il
 Description: Best Tweak for Instagram
 Name: iQGram
 Author: 7md
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/iQGram.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/iQGram.png
 
 Package: com.7md.iqgram
 Architecture: iphoneos-arm64
@@ -17235,7 +17224,7 @@ SHA512: 6ea5fe08c9dc90391fa2ec28402b653534c438d2d66bae79fa2b696d3504293e3f22be4d
 Description: Neutralizes CALayer disableUpdateMask in the render server
 Name: Unseen
 Author: 82flex
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Unseen@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Unseen@10x.png
 
 Package: com.82flex.unseen
 Architecture: iphoneos-arm64
@@ -17306,7 +17295,7 @@ SHA512: 80718f3122ab8371addf693b4d0edd0e7cfcbb17edeaca890355ae7d9e233a582360a855
 Description: The ultimate Instagram tweak with deleted messages recovery and more.
 Name: Beegram For Instagram
 Author: Ali Latif
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Beegram.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Beegram.png
 
 Package: com.alilatif.beegram
 Architecture: iphoneos-arm64
@@ -17357,7 +17346,7 @@ SHA512: 1f4b904492941d65c7c6ce01226189ef25794613c58d656edf03c3a32e3a148b46855d36
 Description: Best free alternative for Regram
 Name: Beegram For Instagram
 Author: Ali Latif
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Beegram.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Beegram.png
 
 Package: com.alilatif.beegram
 Architecture: iphoneos-arm64
@@ -17600,7 +17589,7 @@ Description: WhatsApp Customisation
  * Multiple accounts
 Name: WGold For WhatsApp
 Author: Ali Latif
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/WGold@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/WGold@100x.png
 
 Package: com.alilatif.wgold
 Architecture: iphoneos-arm64
@@ -17630,7 +17619,7 @@ Description: WhatsApp Customisation
  * Multiple accounts
 Name: WGold For WhatsApp
 Author: Ali Latif
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/WGold@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/WGold@100x.png
 
 Package: com.alilatif.wgold
 Architecture: iphoneos-arm64
@@ -18036,7 +18025,7 @@ Tag: purpose::extension, compatible::ios13
 Author: Asterix <asterix_gaul@outlook.com>
 Name: DigitalBattery13-16
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=digitalbattery13Dp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: asterix
 Icon: file:///var/jb/Library/PreferenceBundles/DigitalBattery13.bundle/icon@2x.png
 
@@ -18060,7 +18049,7 @@ Tag: purpose::extension, compatible::ios11, compatible::ios12
 Author: Asterix <asterix_gaul@outlook.com>
 Name: DigitalNotchedBattery (iOS 11/16)
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=digitalnotchedbatteryDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: asterix
 Icon: file:///var/jb/Library/PreferenceBundles/DigitalNotchedBatteryPrefs.bundle/icon@2x.png
 
@@ -18101,7 +18090,7 @@ Description: customize the look of the Settings app,
 Tag: purpose::extension
 Name: BackgroundSettings
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=backgroundsettingsDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: Sniper @DNS_Sys <aeeo@hotmail.com>
 dev: sniper
 Icon: file:///Library/PreferenceBundles/backgroundsettings.bundle/icon@2x.png
@@ -18143,7 +18132,7 @@ Tag: role::developer, compatible::ios16
 Name: Powercuff R3vamp
 Author: rpetrich, dlevi309, Baldaran, F0rd0w
 Depiction: http://rpetri.ch/cydia/powercuff/
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png
 
 Package: com.baldaran.powercuff-r3vamp
 Architecture: iphoneos-arm64
@@ -18164,7 +18153,7 @@ Tag: role::developer, compatible::ios16
 Name: Powercuff R3vamp
 Author: rpetrich, dlevi309, Baldaran, F0rd0w
 Depiction: http://rpetri.ch/cydia/powercuff/
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png
 
 Package: com.bandarhl.bhinsta
 Architecture: iphoneos-arm64
@@ -18337,7 +18326,7 @@ SHA512: e1b163a80cd929e2fc7e7efe492c66f6bd4228693b8208336c4705863c9c21b02371673b
 Description: Uninstall temperature control and just keep everything simple. Supports command line switching modes: ins off (native temperature control) / ins low (low power) / ins max (full performance) / ins status (view current mode)
 Name: Insulation
 Author: be-huge & doimty
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Insultation@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Insultation@10x.png
 
 Package: com.brend0n.autocalloutbar
 Architecture: iphoneos-arm64
@@ -18408,7 +18397,7 @@ Name: VolumeMixer
 Author: Brend0n <brendonjkding@126.com>
 Icon: file:///Library/PreferenceBundles/volumemixer.bundle/icon@2x.png
 Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.volumemixer
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
+SileoDepiction: https://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
 
 Package: com.brend0n.volumemixer
 Architecture: iphoneos-arm64
@@ -18428,7 +18417,7 @@ Name: VolumeMixer
 Author: Brend0n <brendonjkding@126.com>
 Icon: file:///Library/PreferenceBundles/volumemixer.bundle/icon@2x.png
 Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.volumemixer
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
+SileoDepiction: https://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
 
 Package: com.brend0n.volumemixer
 Architecture: iphoneos-arm64
@@ -18448,7 +18437,7 @@ Name: VolumeMixer
 Author: Brend0n <brendonjkding@126.com>
 Icon: file:///Library/PreferenceBundles/volumemixer.bundle/icon@2x.png
 Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.volumemixer
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
+SileoDepiction: https://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
 
 Package: com.c1d3r.pulloverpro
 Architecture: iphoneos-arm64
@@ -18490,14 +18479,14 @@ Tag: purpose::daemon
 Author: saurik, Cannathea <csupport@cannathea.com>
 Name: Apple File Conduit "2" (iOS 11+, arm64)
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=afc2kpplessDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: cannathea
 
 Package: com.carterware.bond
 Architecture: iphoneos-arm64
 Version: 0.2.1
 Section: Tweaks
-Maintainer: CarterWare <https://tweaks.carterware.net>
+Maintainer: CarterWare [https://tweaks.carterware.net](https://www.google.com/search?q=https%3A%2F%2Ftweaks.carterware.net)
 Installed-Size: 428
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Filename: ./debians/iphoneos-arm64/com.carterware.bond_0.2.1_iphoneos-arm64.deb
@@ -18518,7 +18507,7 @@ Package: com.carterware.carterblock
 Architecture: iphoneos-arm64
 Version: 1.2.19
 Section: Tweaks
-Maintainer: CarterWare <https://tweaks.carterware.net>
+Maintainer: CarterWare [https://tweaks.carterware.net](https://www.google.com/search?q=https%3A%2F%2Ftweaks.carterware.net)
 Installed-Size: 572
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader, curl, bash
 Filename: ./debians/iphoneos-arm64/com.carterware.carterblock_1.2.19_iphoneos-arm64.deb
@@ -18542,7 +18531,7 @@ Package: com.carterware.current
 Architecture: iphoneos-arm64
 Version: 1.0.2
 Section: Tweaks
-Maintainer: CarterWare <https://tweaks.carterware.net>
+Maintainer: CarterWare [https://tweaks.carterware.net](https://www.google.com/search?q=https%3A%2F%2Ftweaks.carterware.net)
 Installed-Size: 408
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Filename: ./debians/iphoneos-arm64/com.carterware.current_1.0.2_iphoneos-arm64.deb
@@ -18565,7 +18554,7 @@ Package: com.carterware.mountaineer
 Architecture: iphoneos-arm64
 Version: 1.4.15
 Section: Tweaks
-Maintainer: CarterWare <https://tweaks.carterware.net>
+Maintainer: CarterWare [https://tweaks.carterware.net](https://www.google.com/search?q=https%3A%2F%2Ftweaks.carterware.net)
 Installed-Size: 1776
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Filename: ./debians/iphoneos-arm64/com.carterware.mountaineer_1.4.15_iphoneos-arm64.deb
@@ -18590,7 +18579,7 @@ Package: com.carterware.thump
 Architecture: iphoneos-arm64
 Version: 1.1.2
 Section: Tweaks
-Maintainer: CarterWare <https://tweaks.carterware.net>
+Maintainer: CarterWare [https://tweaks.carterware.net](https://www.google.com/search?q=https%3A%2F%2Ftweaks.carterware.net)
 Installed-Size: 616
 Depends: firmware (>= 15.0), ellekit | mobilesubstrate, preferenceloader
 Filename: ./debians/iphoneos-arm64/com.carterware.thump_1.1.2_iphoneos-arm64.deb
@@ -18615,7 +18604,7 @@ Package: com.carterware.tiktokwarm
 Architecture: iphoneos-arm64
 Version: 1.0.16
 Section: Tweaks
-Maintainer: CarterWare <https://tweaks.carterware.net>
+Maintainer: CarterWare [https://tweaks.carterware.net](https://www.google.com/search?q=https%3A%2F%2Ftweaks.carterware.net)
 Installed-Size: 472
 Depends: firmware (>= 15.0), ellekit | mobilesubstrate, preferenceloader
 Filename: ./debians/iphoneos-arm64/com.carterware.tiktokwarm_1.0.16_iphoneos-arm64.deb
@@ -18991,7 +18980,7 @@ Description: App notification library.
 Tag: purpose::extension, compatible::ios8, compatible::ios9, compatible::ios10, compatible::ios11, compatible::ios12, compatible::ios13, compatible::ios14
 Name: libnotifications
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libnotificationsDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CokePokes <cokepokes@gmail.com>
 dev: cokepokes
 
@@ -19130,7 +19119,7 @@ Tag: purpose::library, cydia::obsolete, compatible::ios10, compatible::ios11, co
 Name: libCSColorPicker
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libcscolorpickerDp
 Author: CreatureSurvive <support@creaturecoding.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: creaturecoding
 
 Package: com.crescentpane.crescent
@@ -19329,7 +19318,7 @@ Description: Remove the Space Between the Cells on System Wide!
 Tag: purpose::extension
 Name: ByeSeparatorsCell
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=byeseparatorscellDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/ByeSeparatorsCell.bundle/ByeSeparatorsCell@2x.png
@@ -19353,7 +19342,7 @@ Description: Show battery level and time banner on charge connect/disconnect!
 Tag: purpose::extension
 Name: ChargingBanner
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=chargingbannerDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/ChargingBanner.bundle/icon@2x.png
@@ -19377,7 +19366,7 @@ Description: Color 3D Touch Menus!
 Tag: purpose::extension
 Name: Color3DIcons
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=color3diconsDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/Color3DIcons.bundle/icon@2x.png
@@ -19401,7 +19390,7 @@ Description: Custom Text below Press Home to Open/Swipe up to Unlock & More!
 Tag: purpose::extension
 Name: Cthulhu
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=cthulhuDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/Cthulhu.bundle/icon@2x.png
@@ -19425,7 +19414,7 @@ Description: Choose Custom Calls Backgrounds Style!
 Tag: purpose::extension
 Name: CustomCallBackground
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=customcallbackgroundDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/CustomCallBackground.bundle/icon@2x.png
@@ -19449,7 +19438,7 @@ Description: Customization for the Low Power Mode.
 Tag: purpose::extension
 Name: CustomLPM
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=customlpmDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/CustomLPM.bundle/CustomLPM@2x.png
@@ -19473,7 +19462,7 @@ Description: Customization for the Low Power Mode.
 Tag: purpose::extension
 Name: CustomLPM
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=customlpmDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/CustomLPM.bundle/CustomLPM@2x.png
@@ -19497,7 +19486,7 @@ Description: Adjustable Speed Effects opening/closing Apps/Switcher!
 Tag: purpose::extension
 Name: Ermete
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ermeteDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/Ermete.bundle/icon@2x.png
@@ -19521,7 +19510,7 @@ Description: Enable Rotation Over All the Apps/LockScreen/HomeScreen on System W
 Tag: purpose::extension
 Name: Gyration
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=gyrationDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/Gyration.bundle/Gyration@2x.png
@@ -19545,7 +19534,7 @@ Description: Rotation Over All Apps/Custom Select Blacklist
 Tag: purpose::extension
 Name: GyrationApps
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=gyrationappsDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -19568,7 +19557,7 @@ Description: Increase the Lines for the Notifications!
 Tag: purpose::extension
 Name: MoreLinesNotifications
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=morelinesnotificationDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -19591,7 +19580,7 @@ Description: Custom options for the Switches on System Wide!
 Tag: purpose::extension
 Name: MySwitches
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=myswitchesDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/MySwitches.bundle/MySwitches@2x.png
@@ -19615,7 +19604,7 @@ Description: Disable Banners Auto Dismiss Timer/Tap Action!
 Tag: purpose::extension
 Name: NoBannerDismissTimer
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nobannerdismisstimerDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -19638,7 +19627,7 @@ Description: Prevent Permanent Passcode Locking by Mistake!
 Tag: purpose::extension
 Name: NoMoreDisabled
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nomoredisabledDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -19661,7 +19650,7 @@ Description: Hide New WhatsApp Channels Cell!
 Tag: purpose::extension
 Name: NoWAChannelsViewCell
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nowachannelsviewcellDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -19684,7 +19673,7 @@ Description: Hide New WhatsApp Channels Cell!
 Tag: purpose::extension
 Name: NoWAChannelsViewCell
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nowachannelsviewcellDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -19707,7 +19696,7 @@ Description: Disable Music/Audio from stopping when recording Videos!
 Tag: purpose::extension
 Name: PlayMusicOnRecord
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=playmusiconrecordDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/PlayMusicOnRecord.bundle/PlayMusicOnRecord@2x.png
@@ -19731,7 +19720,7 @@ Description: Make your Settings Minimal/Sleek & More!
 Tag: purpose::extension
 Name: SkinnySettings
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=skinnysettingsDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/SkinnySettings.bundle/SkinnySettings@2x.png
@@ -19755,7 +19744,7 @@ Description: Remove Meta AI Circle Button!
 Tag: purpose::extension
 Name: WANoMetaCircle
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wanometacircleDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -19778,10 +19767,10 @@ Description: Turns the Volume Slider into Customisable Outline & More!
 Tag: purpose::extension
 Name: WireVolumeSlider
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wirevolumesliderDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/WireVolumeSlider.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/WireVolumeSlider.png
 
 Package: com.dangkhoa.hotspotpro
 Architecture: iphoneos-arm64
@@ -19858,7 +19847,7 @@ Author: MrDeNsor <alianwer9988@gmail.com>
 Name: IGFormat
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=igformatDp
 SileoDepiction: https://raw.githubusercontent.com/6gr8/IGFormat/main/format.json
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: mrdensor
 Icon: https://github.com/6gr8/IGFormat/raw/main/IGFormatLogo.png
 
@@ -20023,7 +20012,7 @@ Tag: purpose::extension
 Author: MrDeNsor <alianwer9988@gmail.com>
 Name: Respr1ng
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=respr1ngDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: mrdensor
 
 Package: com.den.shortcutx
@@ -20045,7 +20034,7 @@ Tag: purpose::extension
 Author: MrDeNsor <alianwer9988@gmail.com>
 Name: ShortCutx
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=shortcutxDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: mrdensor
 
 Package: com.den.twigalaxy
@@ -21585,7 +21574,7 @@ Tag: purpose::extension
 Name: Dawn
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=dawnDp
 Author: EthanRDoesMC <ethanrdoesmc@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: ethanrdoesmc
 Icon: file:///Library/PreferenceBundles/DawnSettings.bundle/icon@2x.png
 
@@ -21698,7 +21687,7 @@ SHA512: 918df0d5a5b0d92299742b55af5f8357bce80737ba0f62a06652129661bf88008d4e2f7d
 Description: Cursor removal blinking animation, customizable cursor color.
 Author: CydiaGeek <lucaluca86@aol.com>
 Name: LazyCursor
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Icon: https://github.com/F0rd0w/f0rd0w.github.io/blob/main/depictions/web/com.f0rd0w.sample/screenshots/LazyCursor@01x.png?raw=true
 
 Package: com.f0rd0w.lspoof
@@ -21773,7 +21762,6 @@ Description: The all-in-one tweak for Instagram
 Name: Regram for Instagram
 Author: Fouad Raheb <support@fouadraheb.com>
 Depiction: https://apt.fouadraheb.com/package/com.fouadraheb.regram
-SileoDepiction: https://apt.fouadraheb.com/package/com.fouadraheb.regram
 Icon: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSJEiCIdQ9TA7kkcOn2yTsYR7dLsoRcIc8iq7SDPfyTg&s=10
 
 Package: com.f0u4d.onlinenotify
@@ -21943,7 +21931,7 @@ SHA512: 2b158464d63ace96da481acfbef2d5e88e40cda7f63e329d576f9df28c1b071fcc6a2eb2
 Description: Decrypt iOS apps with TrollStore
 Name: TrollDecrypt
 Author: fiore
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/TrollDecrypt.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/TrollDecrypt.png
 
 Package: com.fiore.trolldecrypt
 Architecture: iphoneos-arm64
@@ -21996,7 +21984,6 @@ Description: Sync WhatsApp Profile Pictures to your Contacts
 Name: ContactSync
 Author: Fouad Raheb <support@fouadraheb.com>
 Depiction: https://apt.fouadraheb.com/package/com.fouadraheb.contactsync
-SileoDepiction: https://apt.fouadraheb.com/package/com.fouadraheb.contactsync
 Icon: file:///Library/Application Support/ContactSync/Resources.bundle/Logo@3x.png
 
 Package: com.fouadraheb.watusi3
@@ -22379,7 +22366,7 @@ Description: Free & Open Source Tweak for Instagram
 Tag: purpose::extension, compatible::ios12, compatible::ios13
 Name: Instagram No Ads
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=instanoadsDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: Hao Nguyen <hao.ict56@gmail.com>
 dev: haoict
 Icon: file:///var/jb/Library/PreferenceBundles/INAPref.bundle/icon@2x.png
@@ -22664,7 +22651,7 @@ SHA512: 0e3f8a67a833c4b131a0e40f30b2be1be4124f71c39f5d80d2177a637c61412bd66e3fc0
 Description: Pin apps with custom tweak configuration to the top in Choicy
 Name: ChoicyConfigPin
 Author: huami
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Choicycp.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Choicycp.png
 
 Package: com.huayuarc.xuanhua120hz
 Architecture: iphoneos-arm64
@@ -23372,7 +23359,7 @@ SHA512: 0a41d4d46f1006e299a6fa4b9f84e47356edb5b5285297ea85945d644a02d5be57dfed44
 Description: Shows upload & download speed in the status bar
 Name: PerfectNetworkSpeedInfo
 Author: Johnzaro <johnzrgnns@gmail.com>
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/PerfectNetworkSpeedInfo@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/PerfectNetworkSpeedInfo@100x.png
 
 Package: com.julioverne.autolockx
 Architecture: iphoneos-arm64
@@ -23445,7 +23432,7 @@ Homepage: https://twitter.com/ijulioverne
 Description: Media Importer Directly From Music App , only importing songs & videos to music app working ; importing from within Music app is broken .
 Name: MImport
 Author: julioverne <julioverne@me.com>
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Mimport.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Mimport.png
 Depiction: https://julioverne.github.io/description.html?id=com.julioverne.mimport
 
 Package: com.julioverne.screendump13
@@ -23538,8 +23525,8 @@ SHA512: 44681e48a8c47f9b78bccb86556cbc6d861402fe8f53b046a9af984d0ddfdb2b584543b8
 Description: True application backgrounding management.
 Name: Adytum
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Adytum.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Adytum.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/Adytum/js.json
 
 Package: com.kernelrw.adytum
 Architecture: iphoneos-arm64
@@ -23558,8 +23545,8 @@ SHA512: ccaebc4c10d18c6e29d1a896837a439482973b9e5209d833c6cd5d5075f062355905ace9
 Description: True application backgrounding management.
 Name: Adytum
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Adytum.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Adytum.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/Adytum/js.json
 
 Package: com.kernelrw.adytum
 Architecture: iphoneos-arm64
@@ -23600,7 +23587,7 @@ Description: True application backgrounding management.
 Name: Adytum
 Author: Kernelrw
 Icon: https://img.chariz.cloud/icon/adytum/icon@3x.png
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/Adytum/js.json
 
 Package: com.kernelrw.cocon-next-arabic
 Architecture: iphoneos-arm64
@@ -23650,8 +23637,8 @@ SHA512: 5be1bf62d3085e886e5c87063c15a43a6d5f2fed93cd1ad9eb83afe617541a2be2441ea5
 Description: Brings iPhone Duo status orbit to older devices.
 Name: DuoCap
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/DuoCap/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/DuoCap/js.json
 
 Package: com.kernelrw.duocap
 Architecture: iphoneos-arm64
@@ -23669,8 +23656,8 @@ SHA512: dca5ac164786a12891d5f498d9f741adaa8b9e5509966e2b559c5224ea2d941ea8ad99c9
 Description: Brings iPhone Duo status orbit to older devices.
 Name: DuoCap
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/DuoCap/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/DuoCap/js.json
 
 Package: com.kernelrw.duocap
 Architecture: iphoneos-arm64
@@ -23689,8 +23676,8 @@ SHA512: 3425550495169611a7780dd51f72cb3a3aa8d0ffd10261b1b82d10816aa02b976b33503a
 Description: Brings iPhone Duo status orbit to older devices.
 Name: DuoCap
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/DuoCap/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/DuoCap/js.json
 
 Package: com.kernelrw.duocap
 Architecture: iphoneos-arm64
@@ -23708,8 +23695,8 @@ SHA512: 49a89986530cc61f2dfec65c01678351d60ad1df5334359cab3f10cc5e7c483f16cba639
 Description: Brings iPhone Duo status orbit to older devices.
 Name: DuoCap
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/DuoCap/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/DuoCap/js.json
 
 Package: com.kernelrw.fatigue
 Architecture: iphoneos-arm64
@@ -23727,8 +23714,8 @@ SHA256: bdca99cd3f0ab0737baf562a9e374d2c5ed4a4f8cdc6f0c44e8119650ec58e1a
 SHA512: e4631e3fea093407703e93a59b757a023cb7970f050bb558d3bee5a200b21db54cedf7fc400f0c87fe9557c53f9125b2aa933f797931465830d93b2f510e8d32
 Description: Customized autoscrolling for modern jailbroken devices .
 Name: Fatigue
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Fatigue.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Fatigue/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Fatigue.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/Fatigue/js.json
 Author: Kernelrw
 
 Package: com.kernelrw.hacen-tehran
@@ -23907,7 +23894,7 @@ Description: The all-in-one tweak for Facebook
 Tag: purpose::extension
 Name: Wolf
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wolfDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: Michael Lema <samewhitetee@gmail.com>
 dev: lema
 Icon: https://api.ios-repo-updates.com/1.0/image/?u=https%3A%2F%2Fapi.ios-repo-updates.com%2Fimages%2Frepositories%2Fhttps-senkawolf-github-io-repo.png&s=180x180&f=webp
@@ -24038,7 +24025,7 @@ Tag: purpose::extension
 Name: WhatsPad
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=whatspadData
 Author: Lee Heap <lee.heap@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: lheap
 
 Package: com.liam.chatgbefree
@@ -25439,7 +25426,7 @@ Description: Custom Characters Deletion Fast Speed on Keyboard!
 Tag: purpose::extension
 Name: FastDeleteKey
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=fastdeletekeyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: https://api.ios-repo-updates.com/1.0/image/?u=https%3A%2F%2Fcydia.saurik.com%2Ficon%2Fcom.cydiageek.fastdeletekey.png&s=180x180&f=webp
@@ -25834,7 +25821,7 @@ Description: Legacy WhatsApp version support by spoofing as up-to-date
 Author: Dayanch96 <dayanch1996@gmail.com>
 Name: WALegacy
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=walegacyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: dvntm
 Icon: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ulKJl8weaCGiz618j2drFjUxiGRGSX4spA&s
 
@@ -26886,7 +26873,7 @@ Tag: purpose::extension
 Author: opa334 <opa334@protonmail.com>
 Name: Choicy
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=choicyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: opa334
 Icon: file:///Library/PreferenceBundles/ChoicyPrefs.bundle/ChoicyIcon@2x.png
 
@@ -26909,7 +26896,7 @@ Tag: purpose::extension
 Author: opa334 <opa334@protonmail.com>
 Name: Choicy
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=choicyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: opa334
 Icon: file:///Library/PreferenceBundles/ChoicyPrefs.bundle/ChoicyIcon@2x.png
 
@@ -26969,7 +26956,7 @@ Tag: purpose::extension
 Author: opa334 <opa334@protonmail.com>
 Name: Choicy
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=choicyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: opa334
 Icon: file:///Library/PreferenceBundles/ChoicyPrefs.bundle/ChoicyIcon@2x.png
 
@@ -26993,7 +26980,7 @@ Tag: purpose::extension, role::developer
 Author: opa334 <opa334@protonmail.com>
 Name: libSandy
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: opa334
 
 Package: com.opa334.libsandy
@@ -27278,10 +27265,7 @@ SHA256: 19c7ef48b42e38c2f1268ea4cb86a92c48942df18b26f45433e8d217f263aa88
 SHA512: f4baf9c0b47eae2e760bbc2f65ff6804b1f3b6921b96551aab1984873f8bc493ffe2bd4fc47b98f2001cfb0bcd887be7b75bea886ed2d17c4822005c5c257d6c
 Description: Single List of Notifications!
 Name: KeepItSimple
-Depiction: https:///depiction/web/com.p2kdev.keepitsimple.html
-SileoDepiction: https:///depiction/native/com.p2kdev.keepitsimple.json
 ModernDepiction: https:///depiction/native/com.p2kdev.keepitsimple.json
-Icon: https:///assets/com.p2kdev.keepitsimple/icon.png
 Tags: compatible_min::ios15.0, compatible_max::ios17.0
 
 Package: com.p2kdev.modernsettings
@@ -27316,10 +27300,7 @@ SHA256: 40df06d12e24646880929415fc7d33c5c85d38a096404b9e83d9fee0c0fca7cf
 SHA512: 93931fb1718b9b82fbd203be3b59d8eb52ce7ddeda0ce6115be4df583ddf53e7afbf179f132367d2ee2da0734a588408a2bae0230477e0416a112ef4337bd4a7
 Description: Block New Tabs with Options!
 Name: SafariBlocker
-Depiction: https:///depiction/web/com.p2kdev.safariblocker.html
-SileoDepiction: https:///depiction/native/com.p2kdev.safariblocker.json
 ModernDepiction: https:///depiction/native/com.p2kdev.safariblocker.json
-Icon: https:///assets/com.p2kdev.safariblocker/icon.png
 Tags: compatible_min::ios15.0, compatible_max::ios17.0
 
 Package: com.p2kdev.safarifind
@@ -27336,10 +27317,7 @@ SHA256: 8c300906584791260768db4eac748e4529e5d239f5a39c8a9824fdd8cb105d52
 SHA512: 57725872f9b80b37b7b86a7a20f9e149048fecfb62082593b32b3e065a7bf689c24b96292adfb67fdd9751a1e18c8c19be4cc71c8fd0c7680fbae46320f79964
 Description: Easy access to find feature in Safari!
 Name: SafariFind
-Depiction: https:///depiction/web/com.p2kdev.safarifind.html
-SileoDepiction: https:///depiction/native/com.p2kdev.safarifind.json
 ModernDepiction: https:///depiction/native/com.p2kdev.safarifind.json
-Icon: https:///assets/com.p2kdev.safarifind/icon.png
 Tags: compatible_min::ios15.0, compatible_max::ios17.0
 
 Package: com.p2kdev.swipetoreply
@@ -27866,9 +27844,9 @@ SHA512: 6c071bcd674130c4bb2e18bbfa28b532f72278f3b32574ff670503a842d67d69ec8682ab
 Description: Block all Facebook™ Ads! Super simple to use, light & FAST. This Tweak removes FB NewsFeed ads, Story ads, Video ads & All Sponsored Posts.
 Name: Facebook NO ADS
 Author: pxcex
-Depiction: https://d.plutorepo.com/posts/Facebook NO ADS
+Depiction: https://d.plutorepo.com/posts/Facebook%20NO%20ADS
 Icon: https://cdn.plutorepo.com/media/static/content/?filename=1630819541646-icontweak.jpg
-SileoDepiction: https://repo.plutorepo.com/sileo-depiction/Facebook NO ADS
+SileoDepiction: https://repo.plutorepo.com/sileo-depiction/Facebook%20NO%20ADS
 
 Package: com.qiop1379.swipeextenderx
 Architecture: iphoneos-arm64
@@ -28208,9 +28186,9 @@ Tag: purpose::extension
 Name: Powercuff
 Depiction: http://rpetri.ch/cydia/powercuff/
 Author: Ryan Petrich <rpetrich+powercuff@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: rpetrich
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Powercuff.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Powercuff.png
 
 Package: com.rpetrich.rocketbootstrap
 Architecture: iphoneos-arm64
@@ -28231,7 +28209,7 @@ Tag: purpose::extension, role::developer
 Name: RocketBootstrap
 Depiction: https://www.rpetrich.com/cydia/rocketbootstrap/beta/
 Author: Ryan Petrich <rpetrich+rocketbootstrap@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: rpetrich
 
 Package: com.rpetrich.rocketbootstrap
@@ -28253,7 +28231,7 @@ Tag: purpose::extension, role::developer
 Name: RocketBootstrap
 Depiction: https://www.rpetrich.com/cydia/rocketbootstrap/beta/
 Author: Ryan Petrich <rpetrich+rocketbootstrap@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: rpetrich
 
 Package: com.rpetrich.rocketbootstrap
@@ -28275,7 +28253,7 @@ Tag: purpose::extension, role::developer
 Name: RocketBootstrap
 Depiction: https://www.rpetrich.com/cydia/rocketbootstrap/beta/
 Author: Ryan Petrich <rpetrich+rocketbootstrap@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: rpetrich
 
 Package: com.rullinoiz.ipa2deb
@@ -28350,7 +28328,7 @@ SHA512: 2df7f989ee8e0273f15497c50b51cc9f3b6349208871bfa331cc3383202e213879904736
 Description: An alternative to Activator
 Name: RemoteCompanion
 Author: Saihgupr
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/RC.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/RC.png
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm64
@@ -28369,7 +28347,7 @@ SHA512: 17b147c37de9d4f6bc43cf8b6f5353e0707f2317ba7245c5b352df60502ca077db1ca24a
 Description: A modern Activator replacement for modern jailbreaks. Bind triggers like Touch ID, Power/Volume buttons, and Status Bar gestures to system actions, Siri automation, and custom TCP commands. GitHub: https://github.com/saihgupr/RemoteCompanion
 Name: RemoteCompanion
 Author: Saihgupr
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/RC.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/RC.png
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm64
@@ -28389,7 +28367,7 @@ SHA512: 4419b7f4bb01ff6afe51ebf52a5185e6f4cb1b9f6ed97f989aead4f7553940f3c29ebb79
 Description: A modern Activator replacement for modern jailbreaks. Bind triggers like Touch ID, Power/Volume buttons, and Status Bar gestures to system actions, Siri automation, and custom TCP commands.
 Name: RemoteCompanion
 Author: Saihgupr
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/RemoteCompanion.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/RemoteCompanion.png
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm64
@@ -28409,7 +28387,7 @@ SHA512: f2d9c3977e6096d280904cc97a5f7668dff10d03d4eac3445b9c1ff7db201a15d0350350
 Description: A modern Activator replacement for rootless jailbreaks. Bind triggers like Touch ID, Power/Volume buttons, and Status Bar gestures to system actions, Siri automation, and custom TCP commands. https://github.com/saihgupr/RemoteCompanion
 Name: RemoteCompanion
 Author: Saihgupr
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/RemoteCompanion.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/RemoteCompanion.png
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm64
@@ -28946,7 +28924,7 @@ Architecture: iphoneos-arm64
 Version: 2.2.2
 Section: Tweaks
 Maintainer: kernelrw
-Depends: mobilesubstrate, preferenceloader, cy+cpu.arm64v8 | oldabi-xina | oldabi
+Depends: mobilesubstrate, preferenceloader, cy+cpu.arm64v8 | oldabi-xina | oldabi
 Filename: ./debians/iphoneos-arm64/com.spark.sneakycamm_2.2.2_iphoneos-arm64.deb
 Size: 103500
 MD5sum: b22f035ed2f9dc9e4f7a4dce09422e67
@@ -30173,7 +30151,7 @@ Tag: purpose::extension
 Name: Alert Controller
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=alertcontrollerDp
 Author: Tomasz Poliszuk <tomaszpoliszuk+bigboss@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: tomaszpoliszuk
 Icon: file:///var/jb/Library/PreferenceBundles/AlertControllerSettings.bundle/icons/AlertController@3x.png
 
@@ -30199,7 +30177,7 @@ Tag: purpose::extension
 Name: MagSafe Controller
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=magsafecontrollerDp
 Author: Tomasz Poliszuk
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: tomaszpoliszuk
 Icon: file:///Library/PreferenceBundles/MagSafeControllerSettings.bundle/icons/MagSafeController@3x.png
 
@@ -30694,7 +30672,7 @@ Package: com.un1ockdev.proudlockx
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Section: Tweaks
-Maintainer: un1ockdev <https://github.com/un1ockdev>
+Maintainer: un1ockdev [https://github.com/un1ockdev](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fun1ockdev)
 Installed-Size: 2440
 Depends: mobilesubstrate, preferenceloader
 Filename: ./debians/iphoneos-arm64/com.un1ockdev.proudlockx_1.0.0_iphoneos-arm64.deb
@@ -30705,7 +30683,7 @@ SHA256: 7798f3df2b53da133837ad3e632689c6af8ea84cbadc20e6d41eac4a9e23742c
 SHA512: 0215386352d7c4bc9a60285aad0fa0a19f7afb14914283d6412528c8314c0837bb95e2f89dfb4107a17972b06249837c34b2aae2a4202ddbdb53b09f2482c0cb
 Description: Modern iPhone X statusbar and padlock for iOS 16 rootless devices. Tested on iPhone 8 Plus. Optimized for Dopamine.
 Name: ProudLockX
-Author: un1ockdev <https://x.com/gmzl80>
+Author: un1ockdev [https://x.com/gmzl80](https://www.google.com/search?q=https%3A%2F%2Fx.com%2Fgmzl80)
 Icon: https://raw.githubusercontent.com/un1ockdev/repo/main/icon@3x.png
 SileoDepiction: https://raw.githubusercontent.com/un1ockdev/repo/main/depiction.json
 Twitter: https://x.com/gmzl80
@@ -30810,7 +30788,7 @@ SHA512: 948b1ac03bb02c071f7cd5cc03c696ccc971e41be80d62dcd3d1e8d6773f368af2a7360b
 Description: Vanson U Know?
 Name: VansonModifier
 Author: Vanson
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/VansonMod@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/VansonMod@10x.png
 
 Package: com.vanson.modifier
 Architecture: iphoneos-arm64
@@ -30827,7 +30805,7 @@ SHA512: 9e93584dc6bd2071e6c3fc47b2a7f5460ec2d0dedf187071ede74ef0d2227c0047ce2d6a
 Description: Vanson U Know?
 Name: VansonModifier
 Author: Vanson
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/VansonMod@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/VansonMod@10x.png
 
 Package: com.vanson.modifier
 Architecture: iphoneos-arm64
@@ -30943,7 +30921,7 @@ SHA512: fe9f0df3b5c4d77cd08f888d31ed1bcc42783557f154ef4b35ec84727321248abe4b39c5
 Description: The best Tweak For Telegram iOS
 Name: Lead
 Author: w3ltyyy
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png
 
 Package: com.w3ltyyy.lead
 Architecture: iphoneos-arm64
@@ -30960,7 +30938,7 @@ SHA512: 7288d6f90b33d0f28d39ef783f38d82338293311deaddb7cab52bcaeb846bbf2a7e86834
 Description: The best Tweak For Telegram iOS
 Name: Lead
 Author: w3ltyyy
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png
 
 Package: com.w3ltyyy.lead
 Architecture: iphoneos-arm64
@@ -30993,7 +30971,7 @@ SHA512: 50990bc7547a10e55decfcca8f4fe344e7f95f908ef6fdcf589fdffb66d9225ee027a72e
 Description: The best Tweak For Telegram iOS
 Name: Lead
 Author: w3ltyyy
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png
 
 Package: com.watchpair11.tweak
 Architecture: iphoneos-arm64
@@ -31414,7 +31392,7 @@ Description: ZXTouch Main Application
 Tag: role::developer
 Name: ZXTouch
 Author: Jason Z
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/ZXTouch@2x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/ZXTouch@2x.png
 
 Package: com.zqbb.limitcharging
 Architecture: iphoneos-arm64
@@ -31454,7 +31432,7 @@ Description: Manually set the charging limit more freely to protect battery heal
 	- Wi-Fi Not Disconnected on Lock Screen (Standby consumes 5% more power)
 Name: LimitCharging
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=limitchargingDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: zqbb <w2599z@gmail.com>
 dev: zqbb
 Icon: file:///var/jb/Library/PreferenceBundles/LimitCharging.bundle/icon@2x.png
@@ -32228,7 +32206,6 @@ SHA512: d9152432ce2b52f7f7990901011e40fb0bc1d95e434076c76b201f5e95c3c2e8760f926f
 Homepage: RY7YY
 Description: Customizing the Jodel app
 Name: JedBo
-Depiction: RY7YY
 Author: RY7YY
 
 Package: dev.traurige.batterybuddy
@@ -32487,7 +32464,7 @@ Description: New Statusbar features!!
 Tag: purpose::extension
 Name: Tapii
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=tapiiDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: mostafa89 <ella89sp@yahoo.com>
 dev: mostafa89
 Icon: file:///var/jb/Library/PreferenceBundles/Tapii.bundle/icon@2x.png
@@ -32596,7 +32573,7 @@ Name: DoubleCut
 Author: r_plus <anasthasia.r+doublecut@gmail.com>
 dev: rplus
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=doublecutDp
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DoubleCut.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DoubleCut.png
 
 Package: jp.r-plus.menusupport
 Architecture: iphoneos-arm64
@@ -32614,7 +32591,7 @@ SHA512: 8d0e9104aa3f876df3a8bd399c2da15c2e87c62d87ab2db92f4c26ab3c89f8f7c399a230
 Description: Simply plugin loader for iOS system menu.
 Name: MenuSupport
 Author: r_plus
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/MenuSupport.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/MenuSupport.png
 
 Package: jp.soh.freepip
 Architecture: iphoneos-arm64
@@ -33235,7 +33212,7 @@ SHA512: 98c29aef81ecaf5f08de969ac28a2e5dae7bf20282a32209a0281e414fa1bb10c55cd94d
 Description: A modern jailbreak detection bypass.
 Name: Shadow
 Author: jjolano
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Shadow@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Shadow@100x.png
 
 Package: me.krit.lockdown
 Architecture: iphoneos-arm64
@@ -33445,7 +33422,7 @@ SHA512: 77795c60913077ca3b53237efa4c402a72b4b7da9528516e77ee04b7607f5a979af90ff1
 Description: Stage Manager Reimagined for iPhone
 Name: Dynamic Stage
 Author: tomt000
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DynamicStage@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DynamicStage@100x.png
 Depiction: https://havoc.app/depiction/dynamicstage
 
 Package: moe.nef0pam.fastdelete
@@ -33481,7 +33458,7 @@ SHA512: 0e690717a60ef190e42f69a62a83797b0bf343c0c51689aa6a80c184dce09a6f7344ae74
 Description: Lower the volume to zero during phone calls
 Name: Silence
 Author: waruhachi
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Silence.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Silence.png
 
 Package: moe.waru.call17
 Architecture: iphoneos-arm64
@@ -34602,7 +34579,7 @@ SHA512: 3d00ff7df517ed47797b888ca8a74a5c54c1a5a4e30804ed77f3d09fb09b974998328130
 Description: Puts haptics in places apple should have! Updated for iOS17+
 Name: Haptic13
 Author: Brandon Plank & Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Haptic13.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Haptic13.png
 
 Package: org.coolstar.classicfolders2
 Architecture: iphoneos-arm64
@@ -34769,7 +34746,7 @@ Author: nowesr1 <nowe9r@hotmail.com>
 Name: WALocationSpoofer
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=walocationspooferDp
 SileoDepiction: https://raw.githubusercontent.com/nowesr1/WhatsApp-Location-Spoofer/main/Sileo/depiction.json
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: nowesr1
 Icon: https://raw.githubusercontent.com/nowesr1/WhatsApp-Location-Spoofer/refs/heads/main/Sileo/icon.png
 
@@ -35714,7 +35691,7 @@ Tag: purpose::extension
 Author: 0xkuj <kujmank@gmail.com>
 Name: Block WA Updates
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=blockwaupdatesDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: 0xkuj
 
 Package: com.0xkuj.contactsfs
@@ -35751,7 +35728,7 @@ SHA512: d2ca5b95d29b1231be4049b8d2a97d53699e32c75ab9518eb7d08a833c6fa4dfc13ae0e4
 Description: Raises the Jetsam memory limit of WhatsApp's notification ServiceExtension in order to fix missing notifications while WhatsApp is closed. Userspace reboot is needed after install
 Name: FixWANotifs
 Author: 0xkuj
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/FWAN.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/FWAN.png
 
 Package: com.0xkuj.fixwanotifsextended
 Architecture: iphoneos-arm64e
@@ -35770,7 +35747,7 @@ SHA512: fdce834fbd5eb1d6b87e5300ba7a6cf1e41c2ae951323b97e393d621005ab90e11d14c18
 Description: Raises the Jetsam memory limit of WhatsApp's and common social apps notification ServiceExtension in order to fix missing notifications while those apps are closed. Userspace reboot is required after install
 Name: FixWANotifs Extended
 Author: 0xkuj & Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/FWAN.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/FWAN.png
 
 Package: com.0xkuj.installdpkg
 Architecture: iphoneos-arm64e
@@ -36121,7 +36098,7 @@ Homepage: https://t.me/r71il
 Description: Best Tweak for Instagram
 Name: iQGram
 Author: 7md
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/iQGram.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/iQGram.png
 
 Package: com.7md.iqgram
 Architecture: iphoneos-arm64e
@@ -36387,7 +36364,7 @@ SHA512: 4bfe2c0676bbe49813fa196ed30b4bac91f0341dce1db8d20191f2dde50ec04a5fc0968b
 Description: Neutralizes CALayer disableUpdateMask in the render server
 Name: Unseen
 Author: 82flex
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Unseen@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Unseen@10x.png
 
 Package: com.82flex.unseen
 Architecture: iphoneos-arm64e
@@ -36476,7 +36453,7 @@ SHA512: 88a454890136b1116bfa305488515b9b9ade130502893e9d6ba453c38f147241e0291b0c
 Description: The ultimate Instagram tweak with deleted messages recovery and more.
 Name: Beegram For Instagram
 Author: Ali Latif
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Beegram.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Beegram.png
 
 Package: com.alilatif.beegram
 Architecture: iphoneos-arm64e
@@ -36530,7 +36507,7 @@ SHA512: bc24d099c62f4c5e49d25004bd8fb58ae39244212edbe26bb7cf74171bacbbbe2d451b1e
 Description: Best free alternative for Regram
 Name: Beegram For Instagram
 Author: Ali Latif
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Beegram.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Beegram.png
 
 Package: com.alilatif.beegram
 Architecture: iphoneos-arm64e
@@ -36691,7 +36668,7 @@ SHA512: e6d1cd3a8f89bfac30ec29a031f49380d55489a953f9379bb55e9f98f36dec36b1a05fea
 Description: The ultimate Instagram tweak with deleted messages recovery and more.
 Name: Beegram For Instagram
 Author: Ali Latif
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Beegram.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Beegram.png
 
 Package: com.alilatif.wgold
 Architecture: iphoneos-arm64e
@@ -36784,7 +36761,7 @@ Description: WhatsApp Customisation
  * Multiple accounts
 Name: WGold For WhatsApp
 Author: Ali Latif
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/WGold@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/WGold@100x.png
 
 Package: com.alilatif.wgold
 Architecture: iphoneos-arm64e
@@ -36815,7 +36792,7 @@ Description: WhatsApp Customisation
  * Multiple accounts
 Name: WGold For WhatsApp
 Author: Ali Latif
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/WGold@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/WGold@100x.png
 
 Package: com.alilatif.wgold
 Architecture: iphoneos-arm64e
@@ -37276,7 +37253,7 @@ Tag: role::developer, compatible::ios16
 Name: Powercuff R3vamp
 Author: rpetrich, dlevi309, Baldaran, F0rd0w
 Depiction: http://rpetri.ch/cydia/powercuff/
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png
 
 Package: com.baldaran.powercuff-r3vamp
 Architecture: iphoneos-arm64e
@@ -37297,7 +37274,7 @@ Tag: role::developer, compatible::ios16
 Name: Powercuff R3vamp
 Author: rpetrich, dlevi309, Baldaran, F0rd0w
 Depiction: http://rpetri.ch/cydia/powercuff/
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Powercuff@100x.png
 
 Package: com.bandarhl.bhinsta
 Architecture: iphoneos-arm64e
@@ -37480,7 +37457,7 @@ SHA512: 62cb7820ae1a5954af9a30deed03891cdd031b2402925ed9431e0c51e29311586703d9d7
 Description: Uninstall temperature control and just keep everything simple. Supports command line switching modes: ins off (native temperature control) / ins low (low power) / ins max (full performance) / ins status (view current mode)
 Name: Insulation
 Author: be-huge & doimty
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Insultation@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Insultation@10x.png
 
 Package: com.brend0n.autocalloutbar
 Architecture: iphoneos-arm64e
@@ -37590,7 +37567,7 @@ Description: Spoof OS version in Wallet App!
 Name: NoTransitCardVersionLimit
 Author: Brend0n <brendonjkding@126.com>
 Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.notransitcardversionlimit
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.notransitcardversionlimit/depiction.json
+SileoDepiction: https://brendonjkding.github.io/depictions/web/com.brend0n.notransitcardversionlimit/depiction.json
 
 Package: com.brend0n.redditnoad
 Architecture: iphoneos-arm64e
@@ -37610,7 +37587,7 @@ Description: No Promoted AD
 Name: RedditNoAD(Beta)
 Author: Brend0n <brendonjkding@126.com>
 Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.redditnoad
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.redditnoad/depiction.json
+SileoDepiction: https://brendonjkding.github.io/depictions/web/com.brend0n.redditnoad/depiction.json
 
 Package: com.brend0n.volumemixer
 Architecture: iphoneos-arm64e
@@ -37631,7 +37608,7 @@ Name: VolumeMixer
 Author: Brend0n <brendonjkding@126.com>
 Icon: file:///Library/PreferenceBundles/volumemixer.bundle/icon@2x.png
 Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.volumemixer
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
+SileoDepiction: https://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
 
 Package: com.brend0n.volumemixer
 Architecture: iphoneos-arm64e
@@ -37652,7 +37629,7 @@ Name: VolumeMixer
 Author: Brend0n <brendonjkding@126.com>
 Icon: file:///Library/PreferenceBundles/volumemixer.bundle/icon@2x.png
 Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.volumemixer
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
+SileoDepiction: https://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
 
 Package: com.brend0n.volumemixer
 Architecture: iphoneos-arm64e
@@ -37673,7 +37650,7 @@ Name: VolumeMixer
 Author: Brend0n <brendonjkding@126.com>
 Icon: file:///Library/PreferenceBundles/volumemixer.bundle/icon@2x.png
 Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.volumemixer
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
+SileoDepiction: https://brendonjkding.github.io/depictions/web/com.brend0n.volumemixer/depiction.json
 
 Package: com.cannathea.afc2d-arm64
 Architecture: iphoneos-arm64e
@@ -37698,7 +37675,7 @@ Tag: purpose::daemon
 Author: saurik, Cannathea <csupport@cannathea.com>
 Name: Apple File Conduit "2" (iOS 11+, arm64)
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=afc2kpplessDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: cannathea
 
 Package: com.cannathea.afc2d-arm64e
@@ -37729,7 +37706,7 @@ Package: com.carterware.bond
 Architecture: iphoneos-arm64e
 Version: 0.2.1+roothide
 Section: Tweaks
-Maintainer: CarterWare <https://tweaks.carterware.net>
+Maintainer: CarterWare [https://tweaks.carterware.net](https://www.google.com/search?q=https%3A%2F%2Ftweaks.carterware.net)
 Installed-Size: 428
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Filename: ./debians/iphoneos-arm64e/com.carterware.bond_0.2.1+roothide_iphoneos-arm64e.deb
@@ -37750,7 +37727,7 @@ Package: com.carterware.carterblock
 Architecture: iphoneos-arm64e
 Version: 1.2.19+roothide
 Section: Tweaks
-Maintainer: CarterWare <https://tweaks.carterware.net>
+Maintainer: CarterWare [https://tweaks.carterware.net](https://www.google.com/search?q=https%3A%2F%2Ftweaks.carterware.net)
 Installed-Size: 572
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader, curl, bash
 Filename: ./debians/iphoneos-arm64e/com.carterware.carterblock_1.2.19+roothide_iphoneos-arm64e.deb
@@ -37774,7 +37751,7 @@ Package: com.carterware.current
 Architecture: iphoneos-arm64e
 Version: 1.0.2+roothide
 Section: Tweaks
-Maintainer: CarterWare <https://tweaks.carterware.net>
+Maintainer: CarterWare [https://tweaks.carterware.net](https://www.google.com/search?q=https%3A%2F%2Ftweaks.carterware.net)
 Installed-Size: 408
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Filename: ./debians/iphoneos-arm64e/com.carterware.current_1.0.2+roothide_iphoneos-arm64e.deb
@@ -37797,7 +37774,7 @@ Package: com.carterware.mountaineer
 Architecture: iphoneos-arm64e
 Version: 1.4.15+roothide.1
 Section: Tweaks
-Maintainer: CarterWare <https://tweaks.carterware.net>
+Maintainer: CarterWare [https://tweaks.carterware.net](https://www.google.com/search?q=https%3A%2F%2Ftweaks.carterware.net)
 Installed-Size: 1776
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Filename: ./debians/iphoneos-arm64e/com.carterware.mountaineer_1.4.15+roothide.1_iphoneos-arm64e.deb
@@ -37822,7 +37799,7 @@ Package: com.carterware.thump
 Architecture: iphoneos-arm64e
 Version: 1.1.2+roothide
 Section: Tweaks
-Maintainer: CarterWare <https://tweaks.carterware.net>
+Maintainer: CarterWare [https://tweaks.carterware.net](https://www.google.com/search?q=https%3A%2F%2Ftweaks.carterware.net)
 Installed-Size: 616
 Depends: firmware (>= 15.0), ellekit | mobilesubstrate, preferenceloader
 Filename: ./debians/iphoneos-arm64e/com.carterware.thump_1.1.2+roothide_iphoneos-arm64e.deb
@@ -37847,7 +37824,7 @@ Package: com.carterware.tiktokwarm
 Architecture: iphoneos-arm64e
 Version: 1.0.16+roothide
 Section: Tweaks
-Maintainer: CarterWare <https://tweaks.carterware.net>
+Maintainer: CarterWare [https://tweaks.carterware.net](https://www.google.com/search?q=https%3A%2F%2Ftweaks.carterware.net)
 Installed-Size: 472
 Depends: firmware (>= 15.0), ellekit | mobilesubstrate, preferenceloader
 Filename: ./debians/iphoneos-arm64e/com.carterware.tiktokwarm_1.0.16+roothide_iphoneos-arm64e.deb
@@ -38227,7 +38204,7 @@ Description: App notification library.
 Tag: purpose::extension, compatible::ios8, compatible::ios9, compatible::ios10, compatible::ios11, compatible::ios12, compatible::ios13, compatible::ios14
 Name: libnotifications
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libnotificationsDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CokePokes <cokepokes@gmail.com>
 dev: cokepokes
 
@@ -38522,7 +38499,7 @@ Description: Show battery level and time banner on charge connect/disconnect!
 Tag: purpose::extension
 Name: ChargingBanner
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=chargingbannerDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/ChargingBanner.bundle/icon@2x.png
@@ -38547,7 +38524,7 @@ Description: Choose Custom Calls Backgrounds Style!
 Tag: purpose::extension
 Name: CustomCallBackground
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=customcallbackgroundDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/CustomCallBackground.bundle/icon@2x.png
@@ -38572,7 +38549,7 @@ Description: Customization for the Low Power Mode.
 Tag: purpose::extension
 Name: CustomLPM
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=customlpmDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/CustomLPM.bundle/CustomLPM@2x.png
@@ -38597,7 +38574,7 @@ Description: Adjustable Speed Effects opening/closing Apps/Switcher!
 Tag: purpose::extension
 Name: Ermete
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ermeteDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/Ermete.bundle/icon@2x.png
@@ -38622,7 +38599,7 @@ Description: Save Instagram Feed/Stories Pictures!
 Tag: purpose::extension
 Name: IGImageSave
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=igimagesaveDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -38646,7 +38623,7 @@ Description: Increase the Lines for the Notifications!
 Tag: purpose::extension
 Name: MoreLinesNotifications
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=morelinesnotificationDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -38670,7 +38647,7 @@ Description: Custom options for the Switches on System Wide!
 Tag: purpose::extension
 Name: MySwitches
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=myswitchesDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///var/jb/Library/PreferenceBundles/MySwitches.bundle/MySwitches@2x.png
@@ -38695,7 +38672,7 @@ Description: Prevent Permanent Passcode Locking by Mistake!
 Tag: purpose::extension
 Name: NoMoreDisabled
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nomoredisabledDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -38719,7 +38696,7 @@ Description: Hide New WhatsApp Channels Cell!
 Tag: purpose::extension
 Name: NoWAChannelsViewCell
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=nowachannelsviewcellDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -38743,7 +38720,7 @@ Description: Disable Music/Audio from stopping when recording Videos!
 Tag: purpose::extension
 Name: PlayMusicOnRecord
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=playmusiconrecordDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/PlayMusicOnRecord.bundle/PlayMusicOnRecord@2x.png
@@ -38767,7 +38744,7 @@ Description: Disable Music/Audio from stopping when recording Videos!
 Tag: purpose::extension
 Name: PlayMusicOnRecord
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=playmusiconrecordDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: file:///Library/PreferenceBundles/PlayMusicOnRecord.bundle/PlayMusicOnRecord@2x.png
@@ -38792,7 +38769,7 @@ Description: Remove Meta AI Circle Button!
 Tag: purpose::extension
 Name: WANoMetaCircle
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wanometacircleDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 
@@ -38816,10 +38793,10 @@ Description: Turns the Volume Slider into Customisable Outline & More!
 Tag: purpose::extension
 Name: WireVolumeSlider
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wirevolumesliderDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/WireVolumeSlider.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/WireVolumeSlider.png
 
 Package: com.dangkhoa.hotspotpro
 Architecture: iphoneos-arm64e
@@ -38994,7 +38971,7 @@ Tag: purpose::extension
 Author: MrDeNsor <alianwer9988@gmail.com>
 Name: ShortCutx
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=shortcutxDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: mrdensor
 
 Package: com.den.vibetok
@@ -40231,7 +40208,7 @@ Tag: purpose::extension
 Name: Dawn
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=dawnDp
 Author: EthanRDoesMC <ethanrdoesmc@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: ethanrdoesmc
 Icon: file:///Library/PreferenceBundles/DawnSettings.bundle/icon@2x.png
 
@@ -40332,7 +40309,7 @@ SHA512: 54c55a79668ed6fddd9d6a9e24c2a97088104d98681c29dd08a38ac99818225caca48ace
 Description: Cursor removal blinking animation, customizable cursor color.
 Author: CydiaGeek <lucaluca86@aol.com>
 Name: LazyCursor
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Icon: https://github.com/F0rd0w/f0rd0w.github.io/blob/main/depictions/web/com.f0rd0w.sample/screenshots/LazyCursor@01x.png?raw=true
 
 Package: com.f0rd0w.lspoof
@@ -40409,7 +40386,6 @@ Description: The all-in-one tweak for Instagram
 Name: Regram for Instagram
 Author: Fouad Raheb <support@fouadraheb.com>
 Depiction: https://apt.fouadraheb.com/package/com.fouadraheb.regram
-SileoDepiction: https://apt.fouadraheb.com/package/com.fouadraheb.regram
 Icon: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSJEiCIdQ9TA7kkcOn2yTsYR7dLsoRcIc8iq7SDPfyTg&s=10
 
 Package: com.f0u4d.onlinenotify
@@ -40585,7 +40561,7 @@ SHA512: 2977314e957ef54960291a6daeab5fc873c0138fee0ce9b91fc0befd5854a442db4ea2d5
 Description: Decrypt iOS apps with TrollStore
 Name: TrollDecrypt
 Author: fiore
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/TrollDecrypt.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/TrollDecrypt.png
 
 Package: com.fiore.trolldecrypt
 Architecture: iphoneos-arm64e
@@ -40640,7 +40616,6 @@ Description: Sync WhatsApp Profile Pictures to your Contacts
 Name: ContactSync
 Author: Fouad Raheb <support@fouadraheb.com>
 Depiction: https://apt.fouadraheb.com/package/com.fouadraheb.contactsync
-SileoDepiction: https://apt.fouadraheb.com/package/com.fouadraheb.contactsync
 Icon: file:///Library/Application Support/ContactSync/Resources.bundle/Logo@3x.png
 
 Package: com.fouadraheb.regram
@@ -40662,7 +40637,6 @@ Description: The all-in-one tweak for Instagram
 Name: Regram for Instagram
 Author: Fouad Raheb <support@fouadraheb.com>
 Depiction: https://apt.fouadraheb.com/package/com.fouadraheb.regram
-SileoDepiction: https://apt.fouadraheb.com/package/com.fouadraheb.regram
 Icon: file:///Library/Application Support/Regram/Resources.bundle/logo_filled@3x.png
 
 Package: com.fouadraheb.watusi3
@@ -41163,7 +41137,7 @@ SHA512: e0ceb58bd86ca3a0b62e47cdfe31c3870a12a8452712764cc21c28cdc2b25cd9a0c9ac7d
 Description: Pin apps with custom tweak configuration to the top in Choicy
 Name: ChoicyConfigPin
 Author: huami
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Choicycp.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Choicycp.png
 
 Package: com.huayuarc.systemproo
 Architecture: iphoneos-arm64e
@@ -41892,8 +41866,6 @@ Homepage: https://shuga.co/
 Description: Give your hand a rest by using gestures instead!
 Name: EZSwipe
 Authour: P2KDev
-Depiction: https:///depiction/web/com.imkpatil.ezswipe.html
-SileoDepiction: https:///depiction/native/com.imkpatil.ezswipe.json
 ModernDepiction: https:///depiction/native/com.imkpatil.ezswipe.json
 Icon: https://github.com/F0rd0w/f0rd0w.github.io/blob/main/depictions/web/com.f0rd0w.sample/screenshots/EZSwipe@1000x.png?raw=true
 Tags: compatible_min::ios15.0, compatible_max::ios17.0
@@ -42120,7 +42092,7 @@ SHA512: 4dbca2f9af8707e5401306df47c338951910b1a09a62eccaf099e594101617900e4c9999
 Description: Shows upload & download speed in the status bar
 Name: PerfectNetworkSpeedInfo
 Author: Johnzaro <johnzrgnns@gmail.com>
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/PerfectNetworkSpeedInfo@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/PerfectNetworkSpeedInfo@100x.png
 
 Package: com.jschiefner.advancedbrightnessslider
 Architecture: iphoneos-arm64e
@@ -42217,7 +42189,7 @@ Homepage: https://twitter.com/ijulioverne
 Description: Media Importer Directly From Music App , only importing songs & videos to music app working ; importing from within Music app is broken .
 Name: MImport
 Author: julioverne <julioverne@me.com>
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Mimport.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Mimport.png
 Depiction: https://julioverne.github.io/description.html?id=com.julioverne.mimport
 
 Package: com.kdt.caperfhudmodule
@@ -42275,8 +42247,8 @@ SHA512: d9289ea254ce008a6504bb0a07d502907f533f9681bff896e4d55c5713b5aff4d0d51073
 Description: True application background management for modern jailbroken devices (iOS15.0-iOS17.x).
 Name: Adytum
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Adytum.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Adytum.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/Adytum/js.json
 
 Package: com.kernelrw.adytum
 Architecture: iphoneos-arm64e
@@ -42295,8 +42267,8 @@ SHA512: ba342241bd28a4c8213fef1007ed72a7a2032d9b219222fcb42061a08cae85fee2eda73c
 Description: True application backgrounding management.
 Name: Adytum
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Adytum.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Adytum.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/Adytum/js.json
 
 Package: com.kernelrw.adytum
 Architecture: iphoneos-arm64e
@@ -42337,7 +42309,7 @@ Description: True application backgrounding management.
 Name: Adytum
 Author: Kernelrw
 Icon: https://img.chariz.cloud/icon/adytum/icon@3x.png
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/Adytum/js.json
 
 Package: com.kernelrw.ccautobrightness
 Architecture: iphoneos-arm64e
@@ -42413,8 +42385,8 @@ SHA512: 03a75d5c696234618b4dfad9c5cfbe2d7a5a0289d768d3ac20978c314f09e3d0c6ad44cd
 Description: Brings iPhone Duo status orbit to older devices.
 Name: DuoCap
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/DuoCap/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/DuoCap/js.json
 
 Package: com.kernelrw.duocap
 Architecture: iphoneos-arm64e
@@ -42432,8 +42404,8 @@ SHA512: 6d33c6c20040a3d16303a6aa3928acb64aa4168757236a084b6af193a81104e31ef932f7
 Description: Brings iPhone Duo status orbit to older devices.
 Name: DuoCap
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/DuoCap/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/DuoCap/js.json
 
 Package: com.kernelrw.duocap
 Architecture: iphoneos-arm64e
@@ -42452,8 +42424,8 @@ SHA512: 90b41d8b1603caeed4244aedcbf7107ab0b695294cef8a98cf7638d28606f6829c4ffe81
 Description: Brings iPhone Duo status orbit to older devices.
 Name: DuoCap
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/DuoCap/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/DuoCap/js.json
 
 Package: com.kernelrw.duocap
 Architecture: iphoneos-arm64e
@@ -42471,8 +42443,8 @@ SHA512: 67b7a66e882b905bcbcd92c898a06c684294767b6f6a77a0d02b000833b7b638c1050a02
 Description: Brings iPhone Duo status orbit to older devices.
 Name: DuoCap
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/DuoCap/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DuoCap.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/DuoCap/js.json
 
 Package: com.kernelrw.fatigue
 Architecture: iphoneos-arm64e
@@ -42490,8 +42462,8 @@ SHA256: c1c305731c7967e1fc21f931ffa3874792bb5d9f1fdf92bdae6e118089d273ff
 SHA512: 23f4afe65807fc55d32ac14016e48c8b4b5c1e631fbce822c3f9726caa788398ca7c4d83415ea25929ddd408185adfc15487c9a6658b85ab703f03b7792a5039
 Description: Customized autoscrolling for modern jailbroken devices .
 Name: Fatigue
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Fatigue.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Fatigue/js.json
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Fatigue.png
+SileoDepiction: https://kernelrw.github.io/SileoDepiction/Fatigue/js.json
 Author: Kernelrw
 
 Package: com.kernelrw.hacen-tehran
@@ -42815,7 +42787,7 @@ Description: The all-in-one tweak for Facebook
 Tag: purpose::extension
 Name: Wolf
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wolfDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: Michael Lema <samewhitetee@gmail.com>
 dev: lema
 Icon: file:///Library/Application%20Support/Wolf.bundle/wolf-icon@2x.png
@@ -42916,7 +42888,7 @@ Tag: purpose::extension
 Name: WhatsPad
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=whatspadData
 Author: Lee Heap <lee.heap@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: lheap
 
 Package: com.liam.chatgbefree
@@ -44203,7 +44175,7 @@ Description: Custom Characters Deletion Fast Speed on Keyboard!
 Tag: purpose::extension
 Name: FastDeleteKey
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=fastdeletekeyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
 Icon: https://api.ios-repo-updates.com/1.0/image/?u=https%3A%2F%2Fcydia.saurik.com%2Ficon%2Fcom.cydiageek.fastdeletekey.png&s=180x180&f=webp
@@ -44281,7 +44253,7 @@ Description: Manually set the charging limit more freely to protect battery heal
 	- Wi-Fi Not Disconnected on Lock Screen (Standby consumes 5% more power)
 Name: LimitCharging (限制充电)
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=limitchargingDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 Author: zqbb <w2599z@gmail.com>
 dev: zqbb
 Icon: file:///var/jb/Library/PreferenceBundles/LimitCharging.bundle/icon@2x.png
@@ -45587,7 +45559,7 @@ Tag: purpose::extension
 Author: opa334 <opa334@protonmail.com>
 Name: Choicy
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=choicyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: opa334
 Icon: file:///Library/PreferenceBundles/ChoicyPrefs.bundle/ChoicyIcon@2x.png
 
@@ -45611,7 +45583,7 @@ Tag: purpose::extension
 Author: opa334 <opa334@protonmail.com>
 Name: Choicy
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=choicyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: opa334
 Icon: file:///Library/PreferenceBundles/ChoicyPrefs.bundle/ChoicyIcon@2x.png
 
@@ -45691,7 +45663,7 @@ Tag: purpose::extension, role::developer
 Author: opa334 <opa334@protonmail.com>
 Name: libSandy
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: opa334
 
 Package: com.opa334.libsandy
@@ -46043,10 +46015,7 @@ SHA256: 10095d88bc713b25bad62ec4a00e3c82b896d10863934ca324f7cb33407e0157
 SHA512: d65cf8c88b8792d3d93febc06084c15587203259eb8319c0bb4ef7dcf84d28f4deac736c1b29d1f68965d37b1ca6168bfb4239cdf3793689ae0b060b74a868b9
 Description: Single List of Notifications!
 Name: KeepItSimple
-Depiction: https:///depiction/web/com.p2kdev.keepitsimple.html
-SileoDepiction: https:///depiction/native/com.p2kdev.keepitsimple.json
 ModernDepiction: https:///depiction/native/com.p2kdev.keepitsimple.json
-Icon: https:///assets/com.p2kdev.keepitsimple/icon.png
 Tags: compatible_min::ios15.0, compatible_max::ios17.0
 
 Package: com.p2kdev.nowplayingvolumecontrol
@@ -46106,10 +46075,7 @@ SHA256: 12873eb1c12fdd8d78901b04fdfbdf55f41fddbbc0919febb1a89453a87cd3a2
 SHA512: f4b39e3217e13cb1297064b03c76a535de8d4f75de63b2abd1fe3835ed08909f60b04c425cffa58a937be70b75c81fe0cf172d7e2b0a85b8ecb5cf261767ae07
 Description: Block New Tabs with Options!
 Name: SafariBlocker
-Depiction: https:///depiction/web/com.p2kdev.safariblocker.html
-SileoDepiction: https:///depiction/native/com.p2kdev.safariblocker.json
 ModernDepiction: https:///depiction/native/com.p2kdev.safariblocker.json
-Icon: https:///assets/com.p2kdev.safariblocker/icon.png
 Tags: compatible_min::ios15.0, compatible_max::ios17.0
 
 Package: com.p2kdev.safarifind
@@ -46127,10 +46093,7 @@ SHA256: 38b283cab711df6a6db42696adda6e5587b0f25d34c97a9691ba44c0099ddfab
 SHA512: 044ded622e6fdb702f9821bb3ba222e94c32013c9d51fbbb030fcac574b8342b9933ab4a236cbf678493a0bd471feee5ed33d24bc6c6738dc209357d83547a7f
 Description: Easy access to find feature in Safari!
 Name: SafariFind
-Depiction: https:///depiction/web/com.p2kdev.safarifind.html
-SileoDepiction: https:///depiction/native/com.p2kdev.safarifind.json
 ModernDepiction: https:///depiction/native/com.p2kdev.safarifind.json
-Icon: https:///assets/com.p2kdev.safarifind/icon.png
 Tags: compatible_min::ios15.0, compatible_max::ios17.0
 
 Package: com.p2kdev.swipetoreply
@@ -46890,9 +46853,9 @@ SHA512: 046cc485392bfdc6d398c7756f2c90ff3ee005f98dd4314a61ca66125da526f059d64c80
 Description: Block all Facebook™ Ads! Super simple to use, light & FAST. This Tweak removes FB NewsFeed ads, Story ads, Video ads & All Sponsored Posts.
 Name: Facebook NO ADS
 Author: pxcex
-Depiction: https://d.plutorepo.com/posts/Facebook NO ADS
+Depiction: https://d.plutorepo.com/posts/Facebook%20NO%20ADS
 Icon: https://cdn.plutorepo.com/media/static/content/?filename=1630819541646-icontweak.jpg
-SileoDepiction: https://repo.plutorepo.com/sileo-depiction/Facebook NO ADS
+SileoDepiction: https://repo.plutorepo.com/sileo-depiction/Facebook%20NO%20ADS
 
 Package: com.pxcex.hapticalert
 Architecture: iphoneos-arm64e
@@ -46987,10 +46950,7 @@ SHA512: d72325c6b4a00e766af98610f57c30c2f2c28d17fb8a3659b239e6cc56fe6d0fb2003d07
 Homepage: https://shuga.co/
 Description: An awesome MobileSubstrate tweak!
 Name: More Freq Emoji and No Auto Shift (roothide)
-Depiction: https:///depiction/web/com.qn.morefreqemojiandnoautoshift.html
-SileoDepiction: https:///depiction/native/com.qn.morefreqemojiandnoautoshift.json
 ModernDepiction: https:///depiction/native/com.qn.morefreqemojiandnoautoshift.json
-Icon: https:///assets/com.qn.morefreqemojiandnoautoshift/icon.png
 Tags: compatible_min::ios15.0, compatible_max::ios17.0
 
 Package: com.qn.tabguard
@@ -47445,9 +47405,9 @@ Tag: purpose::extension
 Name: Powercuff
 Depiction: http://rpetri.ch/cydia/powercuff/
 Author: Ryan Petrich <rpetrich+powercuff@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: rpetrich
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Powercuff.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Powercuff.png
 
 Package: com.rpetrich.rocketbootstrap
 Architecture: iphoneos-arm64e
@@ -47469,7 +47429,7 @@ Tag: purpose::extension, role::developer
 Name: RocketBootstrap
 Depiction: https://www.rpetrich.com/cydia/rocketbootstrap/beta/
 Author: Ryan Petrich <rpetrich+rocketbootstrap@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: rpetrich
 
 Package: com.rpetrich.rocketbootstrap
@@ -47492,7 +47452,7 @@ Tag: purpose::extension, role::developer
 Name: RocketBootstrap
 Depiction: https://www.rpetrich.com/cydia/rocketbootstrap/beta/
 Author: Ryan Petrich <rpetrich+rocketbootstrap@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: rpetrich
 
 Package: com.rpgfarm.a-font
@@ -47631,7 +47591,7 @@ SHA512: cd5142f2e6b619f818fcd5267a57a38d165a523dde82f04a547445f2152f013f76f9e902
 Description: An alternative to Activator
 Name: RemoteCompanion
 Author: Saihgupr
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/RC.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/RC.png
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm64e
@@ -47651,7 +47611,7 @@ SHA512: 643093e4854407090beefe07a351e391f1d482bf3984b6802a70ad8755cc1ca3c7590db7
 Description: A modern Activator replacement for modern jailbreaks. Bind triggers like Touch ID, Power/Volume buttons, and Status Bar gestures to system actions, Siri automation, and custom TCP commands. GitHub: https://github.com/saihgupr/RemoteCompanion
 Name: RemoteCompanion
 Author: Saihgupr
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/RC.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/RC.png
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm64e
@@ -47672,7 +47632,7 @@ SHA512: dd37e13024e5fc61745494b2582ca59d5fc2d327ecc4969cc2b3e3af59ae462b474f7206
 Description: A modern Activator replacement for modern jailbreaks. Bind triggers like Touch ID, Power/Volume buttons, and Status Bar gestures to system actions, Siri automation, and custom TCP commands.
 Name: RemoteCompanion
 Author: Saihgupr
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/RemoteCompanion.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/RemoteCompanion.png
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm64e
@@ -47693,7 +47653,7 @@ SHA512: c163b30fc4054376dd75516cf776c84ae117ec887bf2db648b30751becba547eec48bd15
 Description: A modern Activator replacement for rootless jailbreaks. Bind triggers like Touch ID, Power/Volume buttons, and Status Bar gestures to system actions, Siri automation, and custom TCP commands. https://github.com/saihgupr/RemoteCompanion
 Name: RemoteCompanion
 Author: Saihgupr
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/RemoteCompanion.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/RemoteCompanion.png
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm64e
@@ -49208,7 +49168,7 @@ Tag: purpose::extension
 Name: Alert Controller
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=alertcontrollerDp
 Author: Tomasz Poliszuk <tomaszpoliszuk+bigboss@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: tomaszpoliszuk
 Icon: file:///Library/PreferenceBundles/AlertControllerSettings.bundle/icons/AlertController@3x.png
 
@@ -49233,7 +49193,7 @@ Tag: purpose::extension
 Name: App Library Disabler
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=applibrarydisablerDp
 Author: Tomasz Poliszuk <tomaszpoliszuk+bigboss@gmail.com>
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: tomaszpoliszuk
 
 Package: com.tomaszpoliszuk.lockscreenbatterymagsafe
@@ -49256,7 +49216,7 @@ Tag: purpose::extension
 Name: 启用MagSafe充电动画
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=lockscreenbatterymagsafeDp
 Author: Tomasz Poliszuk
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: tomaszpoliszuk
 
 Package: com.tomaszpoliszuk.magsafecontroller
@@ -49282,7 +49242,7 @@ Tag: purpose::extension
 Name: MagSafe Controller
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=magsafecontrollerDp
 Author: Tomasz Poliszuk
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: tomaszpoliszuk
 Icon: file:///Library/PreferenceBundles/MagSafeControllerSettings.bundle/icons/MagSafeController@3x.png
 
@@ -49806,7 +49766,7 @@ Package: com.un1ockdev.proudlockx
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Section: Tweaks
-Maintainer: un1ockdev <https://github.com/un1ockdev>
+Maintainer: un1ockdev [https://github.com/un1ockdev](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fun1ockdev)
 Installed-Size: 2440
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader
@@ -49818,7 +49778,7 @@ SHA256: 835ad07f3f93bfe895091445ea0da2b0ac0e0461b057cea0cb3a8c7ab3400010
 SHA512: 0c182d265d9d1813e939ddd34ec9dbc4d46994300ec952db6c7e11e875cdb08a91ea38ecfdc6eeb06bbcca164d2b93a5fb7d8d693d1561ca828a0632b66e6a30
 Description: Modern iPhone X statusbar and padlock for iOS 16 rootless devices. Tested on iPhone 8 Plus. Optimized for Dopamine.
 Name: ProudLockX
-Author: un1ockdev <https://x.com/gmzl80>
+Author: un1ockdev [https://x.com/gmzl80](https://www.google.com/search?q=https%3A%2F%2Fx.com%2Fgmzl80)
 Icon: https://raw.githubusercontent.com/un1ockdev/repo/main/icon@3x.png
 SileoDepiction: https://raw.githubusercontent.com/un1ockdev/repo/main/depiction.json
 Twitter: https://x.com/gmzl80
@@ -49926,7 +49886,7 @@ SHA512: b7c94c9964ef0d9841c3bb492cd0d871f9a09d040a3523008acac1da6b8ea8c8f888151d
 Description: Vanson U Know?
 Name: VansonModifier
 Author: Vanson
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/VansonMod@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/VansonMod@10x.png
 
 Package: com.vanson.modifier
 Architecture: iphoneos-arm64e
@@ -49943,7 +49903,7 @@ SHA512: 70c9ff093744bb519c1ed0a40960c9b24a50448db8762bd5edd1696628ad3b7dfe640818
 Description: Vanson U Know?
 Name: VansonModifier
 Author: Vanson
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/VansonMod@10x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/VansonMod@10x.png
 
 Package: com.vanson.modifier
 Architecture: iphoneos-arm64e
@@ -50061,7 +50021,7 @@ SHA512: 91e2bbaf6c21c7013d3c30a292bbede58856ea50f38b2c0cd1f66dd3bfe58f55ecd63cf0
 Description: The best Tweak For Telegram iOS
 Name: Lead
 Author: w3ltyyy
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png
 
 Package: com.w3ltyyy.lead
 Architecture: iphoneos-arm64e
@@ -50078,7 +50038,7 @@ SHA512: eb81855e5f87fac9cc966b8507cfc0a413d03fb074c3815f00b2f4e0a51f3c1f10e8283e
 Description: The best Tweak For Telegram iOS
 Name: Lead
 Author: w3ltyyy
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png
 
 Package: com.w3ltyyy.lead
 Architecture: iphoneos-arm64e
@@ -50111,7 +50071,7 @@ SHA512: efcda35a44c74379f6e621de856b6671d8daa24df849495fcacc8a83cacb8ac63e686622
 Description: The best Tweak For Telegram iOS
 Name: Lead
 Author: w3ltyyy
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Lead@2x.png
 
 Package: com.watchpair11.tweak
 Architecture: iphoneos-arm64e
@@ -50931,7 +50891,6 @@ SHA512: d43a1198a54a1b976179012e70a1113ff6c6a03c012f7b83e5690fdbad2f3b8ff56819f5
 Homepage: RY7YY
 Description: Customizing the Jodel app
 Name: JedBo
-Depiction: RY7YY
 Author: RY7YY
 
 Package: dev.theos.orion14
@@ -51304,7 +51263,7 @@ Name: DoubleCut
 Author: r_plus <anasthasia.r+doublecut@gmail.com>
 dev: rplus
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=doublecutDp
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DoubleCut.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DoubleCut.png
 
 Package: jp.r-plus.menusupport
 Architecture: iphoneos-arm64e
@@ -51323,7 +51282,7 @@ SHA512: 73c199701fde7ef5e65134ffbd222676da61e70b1704a33397747ec37e6c72fa0bdd0d67
 Description: Simply plugin loader for iOS system menu.
 Name: MenuSupport
 Author: r_plus
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/MenuSupport.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/MenuSupport.png
 
 Package: jp.soh.freepip
 Architecture: iphoneos-arm64e
@@ -51891,7 +51850,7 @@ SHA512: 7aa6c7dae88a6bbde4ce9a84c3057c546a3419b9b3bb811279b09a58ba59360d3ad82bc7
 Description: A modern jailbreak detection bypass.
 Name: Shadow
 Author: jjolano
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Shadow@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Shadow@100x.png
 
 Package: me.luki.hislerim
 Architecture: iphoneos-arm64e
@@ -52077,7 +52036,7 @@ SHA512: 9aa734317af4843c389ae5552d48f1b82f3230b8bffdaf33670db20c8ba8825b52dad3ff
 Description: Stage Manager Reimagined for iPhone
 Name: Dynamic Stage
 Author: tomt000
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/DynamicStage@100x.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/DynamicStage@100x.png
 Depiction: https://havoc.app/depiction/dynamicstage
 
 Package: moe.nef0pam.fastdelete
@@ -52113,7 +52072,7 @@ SHA512: 6be94d65ef5d3bf66e8a6b19e1667ac5e44d24180b469428121f214f17cf08bec2c93978
 Description: Lower the volume to zero during phone calls
 Name: Silence
 Author: waruhachi
-Icon: https://github.com/kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Silence.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Silence.png
 
 Package: moe.waru.call17
 Architecture: iphoneos-arm64e
@@ -53114,7 +53073,7 @@ SHA512: 98a468d98a801d87ca67cf611ca399bb5165b1d553eb33d40add0cf1beebbbae5e559a7c
 Description: Puts haptics in places apple should have! Updated for iOS17+
 Name: Haptic13
 Author: Brandon Plank & Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Haptic13.png?raw=true
+Icon: https://kernelrw.github.io/depictions/web/com.kernelrw.sample/screenshots/Haptic13.png
 
 Package: org.coolstar.classicfolders2
 Architecture: iphoneos-arm64e
@@ -53362,10 +53321,7 @@ SHA512: b462aa1ae1bf946d60abfe562102f8ce6fa49c85726fbc2deb9d028e17ae1bec9fdd7d8a
 Homepage: https://shuga.co/
 Description: iPad-like key flicks on iPhone
 Name: FlicksForAll (roothide)
-Depiction: https:///depiction/web/org.wuffs.flickplus.html
-SileoDepiction: https:///depiction/native/org.wuffs.flickplus.json
 ModernDepiction: https:///depiction/native/org.wuffs.flickplus.json
-Icon: https:///assets/org.wuffs.flickplus/icon.png
 Tags: compatible_min::ios15.0, compatible_max::ios17.0
 
 Package: preferenceloader
@@ -53532,7 +53488,7 @@ Tag: purpose::extension
 Author: Hiraku <dev@hiraku.tw>
 Name: Data Logo Switcher
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=datalogoswitcherDp
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: hiraku
 Icon: file:///Library/PreferenceBundles/DataLogoSwitcher.bundle/Icon@2x.png
 
@@ -53556,7 +53512,7 @@ Author: nowesr1 <nowe9r@hotmail.com>
 Name: WALocationSpoofer
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=walocationspooferDp
 SileoDepiction: https://raw.githubusercontent.com/nowesr1/WhatsApp-Location-Spoofer/main/Sileo/depiction.json
-Sponsor: thebigboss.org <http://thebigboss.org>
+Sponsor: thebigboss.org [http://thebigboss.org](https://www.google.com/search?q=http%3A%2F%2Fthebigboss.org)
 dev: nowesr1
 Icon: https://raw.githubusercontent.com/nowesr1/WhatsApp-Location-Spoofer/refs/heads/main/Sileo/icon.png
 
