@@ -4962,6 +4962,29 @@ Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/I
 Depiction: https://github.com/EolnMsuk/NetShield2/#readme
 SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
 
+Package: com.eolnmsuk.netshield
+Architecture: iphoneos-arm
+Version: 3.1.2
+Section: Networking
+Maintainer: EolnMsuk
+Installed-Size: 4036
+Depends: firmware (>= 15.0), firmware (<< 19.0), uikittools
+Conflicts: com.netshield.tweak
+Replaces: com.netshield.tweak
+Filename: ./debians/iphoneos-arm/com.eolnmsuk.netshield_3.1.2_iphoneos-arm.deb
+Size: 3187578
+MD5sum: 95d7288c84a616e4580b864c9315a50d
+SHA1: 5df8e1dba717eb95a74c541414418daef5daad06
+SHA256: ebb55e3bf6f3a223895b64e9d1ab97200ecb6fa9872e60922c0872b3a4560704
+SHA512: 5477d4372b420993781a7ad6e71367e4795101aa1043f95f28e2257ced9eebe3b6fe408ae0cbe9d622d67063240ec06a2c37858bbd4bd888f82b01d24a92dd3e
+Homepage: https://github.com/EolnMsuk/NetShield2/
+Description: Control internet access with permission notifications, saved rules and connection monitoring.
+Name: NetShield2
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/Icon.png
+Depiction: https://github.com/EolnMsuk/NetShield2/#readme
+SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
+
 Package: com.eolnmsuk.quicksettings
 Architecture: iphoneos-arm
 Version: 1.0.6
@@ -21431,6 +21454,29 @@ MD5sum: 65a992fe778ae10113748484f8a888c0
 SHA1: 82f0963ec5e632865b7b9ec200945f8af41c5c9c
 SHA256: 44792124e27a3a216029a5569f0de1597d960a9174448272b1ae56e139eaebfc
 SHA512: 65aa3b8d1da2ed3cf94058236a823485ac0bb82105d0a5e7cfeb472e1cc92d7c1cdc257a5b8a208c219613cc3a25d505cd190d879ee78f9a5dce740763cd2b6c
+Homepage: https://github.com/EolnMsuk/NetShield2/
+Description: Control internet access with permission notifications, saved rules and connection monitoring.
+Name: NetShield2
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/Icon.png
+Depiction: https://github.com/EolnMsuk/NetShield2/#readme
+SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
+
+Package: com.eolnmsuk.netshield
+Architecture: iphoneos-arm64
+Version: 3.1.2
+Section: Networking
+Maintainer: EolnMsuk
+Installed-Size: 4036
+Depends: firmware (>= 15.0), firmware (<< 19.0), uikittools
+Conflicts: com.netshield.tweak
+Replaces: com.netshield.tweak
+Filename: ./debians/iphoneos-arm64/com.eolnmsuk.netshield_3.1.2_iphoneos-arm64.deb
+Size: 3187624
+MD5sum: e6fd8719ce32c33e2713cb145557e5ff
+SHA1: 360035b6ded18b6015b7cbab63faade7dab18572
+SHA256: 4658252bc545d9dc5aa9f262dc468254b3e13057539e928ea23caadda6d513c0
+SHA512: 0cfa6f77a714e9a4979c143fe5306513382ccc944d84b6d0e1d05dd2da378908384fef511dd0d4d351d12a2c4d1adbcfd8e11ba18b423545468f2e22a53349c3
 Homepage: https://github.com/EolnMsuk/NetShield2/
 Description: Control internet access with permission notifications, saved rules and connection monitoring.
 Name: NetShield2
@@ -39968,6 +40014,29 @@ MD5sum: d1d96f5c470168965d3a6221fbcdd109
 SHA1: 722bcd7b2b605f8aca5cdd7c1d383113f8f6b821
 SHA256: 6495b50bdeb118d388b14c3bf1262f633ba0bfc59322947dea9b43845aebc5a0
 SHA512: 9bb8a72ef89a0a2dd07baa0ed572176eb26e1c1c289ed8b82b9b8f51e861fea5e50c8b9157e4c17b4057615c931feb91be4e102b367f59caa3bd52efedc0aa62
+Homepage: https://github.com/EolnMsuk/NetShield2/
+Description: Control internet access with permission notifications, saved rules and connection monitoring.
+Name: NetShield2
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/Icon.png
+Depiction: https://github.com/EolnMsuk/NetShield2/#readme
+SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
+
+Package: com.eolnmsuk.netshield
+Architecture: iphoneos-arm64e
+Version: 3.1.2
+Section: Networking
+Maintainer: EolnMsuk
+Installed-Size: 4036
+Depends: firmware (>= 15.0), firmware (<< 19.0), uikittools
+Conflicts: com.netshield.tweak
+Replaces: com.netshield.tweak
+Filename: ./debians/iphoneos-arm64e/com.eolnmsuk.netshield_3.1.2_iphoneos-arm64e.deb
+Size: 3188064
+MD5sum: 1fe54f1085cfb4739bd10955ad3d9bf2
+SHA1: 6a7119b27646ab1f1493959e11946ef54b89a30d
+SHA256: ffaaaeed7d40033525ad853aeb63ffb5837d4fac9c627ed52f844167b488e203
+SHA512: 86e4a8b57488d81f9209ce364f192e7cc37e9a76d4f40cd7ac36a3a93723108b9834345491a8c487d25757b8a63132dafcc4ea393d698f49f828102a77b2c639
 Homepage: https://github.com/EolnMsuk/NetShield2/
 Description: Control internet access with permission notifications, saved rules and connection monitoring.
 Name: NetShield2
