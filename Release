@@ -1,7 +1,7 @@
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Codename: Kernelrw
 Components: main
-Date: Mon, 28 Dec 2026 04:45:08 +0000
+Date: Mon, 28 Dec 2026 05:31:06 +0000
 Description: Kernelrw
 Label: - Kernelrw
 Origin: - Kernelrw
@@ -10,28 +10,28 @@ Version: 1.0
 MD5Sum:
  1a419770e5f682c8082979f01edfa5b4          2406016 Packages
  ff02225378fd34d1bda1eeea341dc4f5           604782 Packages.bz2
- d4e98b8433a38efe8eb4aa26b45fdbc1           766132 Packages.gz
+ 3dbf35a897273cffbee38633e56ff03b           766132 Packages.gz
  6e687f816cf23bf8ba1c718838cf61f4           532020 Packages.xz
  c97116ad919e654819c0993ef0222c68           537660 Packages.zst
- c9ddb6a63a723a3b538345953cfd48c7              219 Release
+ 74609fe6bc46831bad684ee71e198712              219 Release
 SHA1:
  3af52290178707f78f4fd8857a0bf82df37f5849          2406016 Packages
  64ca33222bd4be320af23073b1acb03351a0888e           604782 Packages.bz2
- dfb53568ba2d0922f574d8bcc526c63a77cf532a           766132 Packages.gz
+ 7da69c5caf10272ad88800317a46bce176bf380e           766132 Packages.gz
  4954dfc759c3ad96121a9c3f1ab2aff375a0e781           532020 Packages.xz
  55dd85601bebe487fc6ab978b0c8e93c1716bcb0           537660 Packages.zst
- 2aea455142c7cb70ef87b5428b921637daae1455              219 Release
+ 0b65f636deaa1f885158ea242bef79b795946218              219 Release
 SHA256:
  98dd9b6dab38c33b82288e0b11c77e4053bb4e8e840929b38b90330dce11b9ff          2406016 Packages
  fd41e612e31360673259cb4b11e243ba2cd65bbf20887434fac93f26b99a1d60           604782 Packages.bz2
- 8823ec0d0d2cf2cab04237ec84d44cf15bda9f643cae2033ea1472abf3545573           766132 Packages.gz
+ 29c5aa3f2de80d1668fb18c01ae2709df290bd0eed936906fa097c8777c0a616           766132 Packages.gz
  4374b00a75b691c008104a57f668b0dba5435460c7a8cc25ec51eb81eb20edea           532020 Packages.xz
  e546dae9a8ab99ed783ce29a42365a94f62d3035616b6a94252f714116db1082           537660 Packages.zst
- 58b3dab936f2ed71346956e5230a11d4c76807a179f8bcc0a57e4819a98a9cf2              219 Release
+ a32b6a98d2e4d8f8c5cee669b5831899aa2e82ae29f3664b25d0b6b5de768496              219 Release
 SHA512:
  f74ed09db936258155800f666d355e21dbda991c8724c30a6ce98576fc7ed87f6e15117cfb8fbc5196ce015a50e647aeddc48015fd9c341ca2f8321f25552eeb          2406016 Packages
  c03cc163bd1de0e2a9aa72d27180a236c63638ffae656b1ed8bec8ee67d1e7701ef5c64c282f72cdef90c34deeb967fc88ce48e2c796c973c3aa7cad3e17ad0e           604782 Packages.bz2
- 806d1f8943b7f496a6361b25e217602d39068d159832da1e0dbe4155c376e7643d3908ae5292b3f7bef39d1afb6e383d68d17db7fb447dea76204b0fa849b306           766132 Packages.gz
+ f2f618f82925e2f127ae5c4a82ac0f50b8941c73cd37a3b4618986e40bfdbfd2275025e51dfcc1d31f07fcf0314d84c06b6465a15254f7cf4ab0ff3e93be0cea           766132 Packages.gz
  a0633bb6b2998181ece29bdbc2dbac458c8667ad32008fa657d077ecc5ddb3740fcad3407585eb2b79bf7f4fcb01865cede72a2514d38a815b97b351ec40cfed           532020 Packages.xz
  f9438c472e9a4040bab1ad83e3de39d9ec3dee6f11fe956f07c76da2f65d8ddacb984581acf253bbcf9b445708c6a850e3ede86bc3eb5d2b545f8142693e618d           537660 Packages.zst
- eae3b8dbe39a842950f3a301c7246a691ec67e73496e1fd98b44220326908a048c2476ece10cfc807c419aa9e7b9d8122aef4fcd1341225106904c6ddaae7d5b              219 Release
+ e2ce8bd38b490702dba9cf126fd54035c296da1bf651012d552d7b51c51d7723e24f11c5f9937ea4bbc9a369c50271f41b9983daf89fe9fe8ef41081c0d9a4c8              219 Release
