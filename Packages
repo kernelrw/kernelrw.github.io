@@ -4962,29 +4962,6 @@ Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/I
 Depiction: https://github.com/EolnMsuk/NetShield2/#readme
 SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
 
-Package: com.eolnmsuk.netshield
-Architecture: iphoneos-arm
-Version: 3.1.2
-Section: Networking
-Maintainer: EolnMsuk
-Installed-Size: 4036
-Depends: firmware (>= 15.0), firmware (<< 19.0), uikittools
-Conflicts: com.netshield.tweak
-Replaces: com.netshield.tweak
-Filename: ./debians/iphoneos-arm/com.eolnmsuk.netshield_3.1.2_iphoneos-arm.deb
-Size: 3187578
-MD5sum: 95d7288c84a616e4580b864c9315a50d
-SHA1: 5df8e1dba717eb95a74c541414418daef5daad06
-SHA256: ebb55e3bf6f3a223895b64e9d1ab97200ecb6fa9872e60922c0872b3a4560704
-SHA512: 5477d4372b420993781a7ad6e71367e4795101aa1043f95f28e2257ced9eebe3b6fe408ae0cbe9d622d67063240ec06a2c37858bbd4bd888f82b01d24a92dd3e
-Homepage: https://github.com/EolnMsuk/NetShield2/
-Description: Control internet access with permission notifications, saved rules and connection monitoring.
-Name: NetShield2
-Author: EolnMsuk
-Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/Icon.png
-Depiction: https://github.com/EolnMsuk/NetShield2/#readme
-SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
-
 Package: com.eolnmsuk.quicksettings
 Architecture: iphoneos-arm
 Version: 1.0.6
@@ -7129,15 +7106,15 @@ Installed-Size: 2648
 Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.altlist, com.opa334.ccsupport, preferenceloader
 Conflicts: com.sergy.immortalizer, com.sergy.immortalizerjailed, com.sergy.immortalizers, com.dao.immortalizer, com.evgeniy.immortalizerreborn, xyz.cypwn.immortalizer
 Filename: ./debians/iphoneos-arm/com.kernelrw.adytum_3.0_iphoneos-arm.deb
-Size: 290648
-MD5sum: 4211c772c2e9f97487b12d518dedd872
-SHA1: 6183dec2fe00cd94faa3e23876bc4eb92d4b3467
-SHA256: 738adabd5ac4fca9af0df928188a6f45394e1052f20a98b2e5f103ff9784b949
-SHA512: 83e0d1295a74ee3c033dbcd6c9a9968b83b725313b844d814c204d9895f0863ab2ff4550a06beaf3f9d7d21614c9e4ddf4ba70efdc10142ddd0c30d7a5af0a4b
+Size: 290956
+MD5sum: 9ae8bb0015355d765a57b867bf0c6842
+SHA1: 4af76fa912b0c509ad0e7eb77180738f484113b3
+SHA256: ccf87222e5968670d6a1c37441d68249e9e3c7d9ff58516e9b255149a3b5abe1
+SHA512: ef65b34e12af3f38e510ba8b719cc1e0b00b9b545f3d29bfd085b7af2a68045f2c127bb93fcc84ced959210026a106355c571c520edd5060358bf24e34aad0f6
 Description: True application backgrounding management.
 Name: Adytum
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Adytum.png?raw=true
+Icon: https://img.chariz.cloud/icon/adytum/icon@3x.png
 SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
 
 Package: com.kernelrw.cartooncolor
@@ -21536,29 +21513,6 @@ Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/I
 Depiction: https://github.com/EolnMsuk/NetShield2/#readme
 SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
 
-Package: com.eolnmsuk.netshield
-Architecture: iphoneos-arm64
-Version: 3.1.2
-Section: Networking
-Maintainer: EolnMsuk
-Installed-Size: 4036
-Depends: firmware (>= 15.0), firmware (<< 19.0), uikittools
-Conflicts: com.netshield.tweak
-Replaces: com.netshield.tweak
-Filename: ./debians/iphoneos-arm64/com.eolnmsuk.netshield_3.1.2_iphoneos-arm64.deb
-Size: 3187624
-MD5sum: e6fd8719ce32c33e2713cb145557e5ff
-SHA1: 360035b6ded18b6015b7cbab63faade7dab18572
-SHA256: 4658252bc545d9dc5aa9f262dc468254b3e13057539e928ea23caadda6d513c0
-SHA512: 0cfa6f77a714e9a4979c143fe5306513382ccc944d84b6d0e1d05dd2da378908384fef511dd0d4d351d12a2c4d1adbcfd8e11ba18b423545468f2e22a53349c3
-Homepage: https://github.com/EolnMsuk/NetShield2/
-Description: Control internet access with permission notifications, saved rules and connection monitoring.
-Name: NetShield2
-Author: EolnMsuk
-Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/Icon.png
-Depiction: https://github.com/EolnMsuk/NetShield2/#readme
-SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
-
 Package: com.eolnmsuk.quicksettings
 Architecture: iphoneos-arm64
 Version: 1.0.6
@@ -23569,15 +23523,15 @@ Installed-Size: 2648
 Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.altlist, com.opa334.ccsupport, preferenceloader
 Conflicts: com.sergy.immortalizer, com.sergy.immortalizerjailed, com.sergy.immortalizers, com.dao.immortalizer, com.evgeniy.immortalizerreborn, xyz.cypwn.immortalizer
 Filename: ./debians/iphoneos-arm64/com.kernelrw.adytum_3.0_iphoneos-arm64.deb
-Size: 291408
-MD5sum: 1a0b1299c4a27baaebfab6192dfb76ce
-SHA1: f5cffac20bfddc99b311db7ea2f0a05e5de8e0c8
-SHA256: b62459ffd47313da0e60a687bca549247533bf17e2b8d7cf6a1931b9de48caa5
-SHA512: 14aebdd53f3af63f4e236da798116168359fb9ac4b8e3a240fa17b3abf0502635ea38f63c330bc7e6511508a3780b404366525c582ab61ead13fce9512d96a64
+Size: 292784
+MD5sum: c1b18274f8ab28f2b8d8f5394aad522e
+SHA1: c50991bb9136e21f13c471ead93ecfd6d6b5d238
+SHA256: 3d1802a839ea99bf8912f6a97fc1c2e1600bd9111f573e8411e2aae372849bf7
+SHA512: 99c4ad391846765fbbfba654823cbd03fb6d8d9c1d52142e77a3397e9a52154299a97f258ddb41ce714c5a82029cccda5bec40bd89e1b0431f48c57274948089
 Description: True application backgrounding management.
 Name: Adytum
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Adytum.png?raw=true
+Icon: https://img.chariz.cloud/icon/adytum/icon@3x.png
 SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
 
 Package: com.kernelrw.cocon-next-arabic
@@ -40170,29 +40124,6 @@ Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/I
 Depiction: https://github.com/EolnMsuk/NetShield2/#readme
 SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
 
-Package: com.eolnmsuk.netshield
-Architecture: iphoneos-arm64e
-Version: 3.1.2
-Section: Networking
-Maintainer: EolnMsuk
-Installed-Size: 4036
-Depends: firmware (>= 15.0), firmware (<< 19.0), uikittools
-Conflicts: com.netshield.tweak
-Replaces: com.netshield.tweak
-Filename: ./debians/iphoneos-arm64e/com.eolnmsuk.netshield_3.1.2_iphoneos-arm64e.deb
-Size: 3188064
-MD5sum: 1fe54f1085cfb4739bd10955ad3d9bf2
-SHA1: 6a7119b27646ab1f1493959e11946ef54b89a30d
-SHA256: ffaaaeed7d40033525ad853aeb63ffb5837d4fac9c627ed52f844167b488e203
-SHA512: 86e4a8b57488d81f9209ce364f192e7cc37e9a76d4f40cd7ac36a3a93723108b9834345491a8c487d25757b8a63132dafcc4ea393d698f49f828102a77b2c639
-Homepage: https://github.com/EolnMsuk/NetShield2/
-Description: Control internet access with permission notifications, saved rules and connection monitoring.
-Name: NetShield2
-Author: EolnMsuk
-Icon: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/App/Resources/Icon.png
-Depiction: https://github.com/EolnMsuk/NetShield2/#readme
-SileoDepiction: https://raw.githubusercontent.com/EolnMsuk/NetShield2/HEAD/depiction.json
-
 Package: com.eolnmsuk.quicksettings
 Architecture: iphoneos-arm64e
 Version: 1.0.6
@@ -42295,15 +42226,15 @@ Installed-Size: 2648
 Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.altlist, com.opa334.ccsupport, preferenceloader
 Conflicts: com.sergy.immortalizer, com.sergy.immortalizerjailed, com.sergy.immortalizers, com.dao.immortalizer, com.evgeniy.immortalizerreborn, xyz.cypwn.immortalizer
 Filename: ./debians/iphoneos-arm64e/com.kernelrw.adytum_3.0_iphoneos-arm64e.deb
-Size: 293136
-MD5sum: df672febfe0476456894e1ae2584c42e
-SHA1: 76970f1103055ffb86da6d4ddafe3ff78a4d384d
-SHA256: 7149343422eb266c9859b2603e31cfdb15595d12468f9c044e9d159a4592d9a3
-SHA512: bc7f2444875530b7a0afab65bd9cf523b340475ba7e7022828c6e41c0f2207764fdcb93b045a02b2c8299e59f40c7f2804ca784a509499602cfbc7d980eed893
+Size: 291112
+MD5sum: 281f6f2e6734234e97a05cd29329e2d2
+SHA1: 61ad55adfe28dc0faaf8c8027eaed28274c9caaa
+SHA256: 67c90a9a3e0cf595224fd499f8c126ed53ea2f4d5a8b5801b2e1fef1f0f35eb4
+SHA512: a92ba58a2c8e35ffcaf1e87beb66d25d917f7d2bfcfbe0b580e1443c43bf45be992e439bd3c60c204eb13afe1611c0a79805a371c7bc91cae4769753de7b1f6e
 Description: True application backgrounding management.
 Name: Adytum
 Author: Kernelrw
-Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Adytum.png?raw=true
+Icon: https://img.chariz.cloud/icon/adytum/icon@3x.png
 SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
 
 Package: com.kernelrw.ccautobrightness
