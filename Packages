@@ -13411,6 +13411,29 @@ Description: Run App Store apps that need a newer iOS, up to iOS 18.
 Name: Encore Lite
 Author: px86
 
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm
+Version: 0.6.0
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 47587
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debians/iphoneos-arm/dev.px86.encore-lite_0.6.0_iphoneos-arm.deb
+Size: 7685644
+MD5sum: df8d3fdf95bf28464282edc8c32183cf
+SHA1: b4d1cd8d0a2ce9beac2017ef062939cd223c0303
+SHA256: bb5d52860a1d98f1976b67918f0151cc1a3d212a0c40bc616388fb5fed4595a2
+SHA512: 377a9e7a4081fb2bb741597caa2f996253ad09cffedd9ab34decb041003f10fa8df7a07f1ad21544c83b43e0b70cbaa9374e2fb4068cd258ab6857a2e047eb7d
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
 Package: dev.quiprr.redditna
 Architecture: iphoneos-arm
 Version: 1.0.0
@@ -31901,6 +31924,29 @@ SHA1: a85def60458eef543230605797121c9c7f68f470
 SHA256: 422bfb8185b0d3339b652f025df6f6155dc561c067866b375e38f58186ea290a
 SHA512: e2a57cc0c1db0a2cb2c4cfec71ad4806e57599e5420f7ed6025b933ec5004a4029fc4a3bf0ab64bc36488e0dfc840770d0a5c74455e0b7bb8749f92c728c92fb
 Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.6.0
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 75248
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debians/iphoneos-arm64/dev.px86.encore-lite_0.6.0_iphoneos-arm64.deb
+Size: 9754692
+MD5sum: 36f979b9fa0d059a36a726361f66f012
+SHA1: 31b7183818828ac022ec30ec3722483d91461b01
+SHA256: 4694befb4f6c403fbb07bac4d53d60ffac5b235ef27fd5a734ce642b79c15622
+SHA512: 88f0556d82c09818ba1f1972d5d2469440621f8b1d9de458d8f5e550fc02bd8a30c2aa60020ec85e2ac02e4450f42032bf06c2f1d025a58a47de77c69a4d8d6c
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
@@ -50487,6 +50533,29 @@ SHA1: 78b1d3276230d84f2bac6404e89d345c83274e30
 SHA256: caa31efbfde26841c1701b7c600744af60d6cad93542374a80fc933e499d4816
 SHA512: af34f2c5e9a3c2e69d46134bdd3acc5ce1f4db73890ab4b693c282275d8e32f8355b48064da7c2d95959b003244a9e20898718b41f658b72da6f8f6ea3486adb
 Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.6.0
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 75249
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debians/iphoneos-arm64e/dev.px86.encore-lite_0.6.0_iphoneos-arm64e.deb
+Size: 9750120
+MD5sum: 4a98acf6f9df2b16843f7018ee4febbf
+SHA1: a1d549d230e0424d4e4fad297da3a3379c63369e
+SHA256: 84cb0b3001bac381469efb8beb26bba194799ffaf9bb7b02fc48b70936f8a48b
+SHA512: fa9ef541498f189b2e4090de49471744cdb0a71261e4e025d2023d5f0932aabc0fc2a9bb1a101abe368aba662b9ea943ba799f73060ed72239fbd766db5b8b52
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
