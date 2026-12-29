@@ -7070,6 +7070,26 @@ Author: khanhduytran0
 Depiction: https://khanhduytran0.github.io/repo/depictions/web/?p=com.kdt.trollpad
 SileoDepiction: https://khanhduytran0.github.io/repo/depictions/native/com.kdt.trollpad/depiction.json
 
+Package: com.kernelrw.adytum
+Architecture: iphoneos-arm
+Version: 3.0
+Section: Tweaks
+Maintainer: Kernelrw
+Installed-Size: 2648
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.altlist, com.opa334.ccsupport, preferenceloader
+Conflicts: com.sergy.immortalizer, com.sergy.immortalizerjailed, com.sergy.immortalizers, com.dao.immortalizer, com.evgeniy.immortalizerreborn, xyz.cypwn.immortalizer
+Filename: ./debians/iphoneos-arm/com.kernelrw.adytum_3.0_iphoneos-arm.deb
+Size: 290648
+MD5sum: 4211c772c2e9f97487b12d518dedd872
+SHA1: 6183dec2fe00cd94faa3e23876bc4eb92d4b3467
+SHA256: 738adabd5ac4fca9af0df928188a6f45394e1052f20a98b2e5f103ff9784b949
+SHA512: 83e0d1295a74ee3c033dbcd6c9a9968b83b725313b844d814c204d9895f0863ab2ff4550a06beaf3f9d7d21614c9e4ddf4ba70efdc10142ddd0c30d7a5af0a4b
+Description: True application backgrounding management.
+Name: Adytum
+Author: Kernelrw
+Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Adytum.png?raw=true
+SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
+
 Package: com.kernelrw.cartooncolor
 Architecture: iphoneos-arm
 Version: 1.0
@@ -13362,6 +13382,29 @@ SHA256: 582f66f78d41fdca10f13da0ac62b7aa454aa0d8ee20a19df8916a935dedd4ad
 SHA512: 7e5fe5cfba343a04b822e9e2ddaffa03b81b9628d61a6fa21d1eca0d4fb42ed7ba30fca42d450212db70976c83ac33bcf5ec47f3fb755a7cbb99d615ae06304b
 Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
  Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm
+Version: 0.5.7
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17653
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debians/iphoneos-arm/dev.px86.encore-lite_0.5.7_iphoneos-arm.deb
+Size: 2965632
+MD5sum: 010c147f25f391211072bf0277259907
+SHA1: 92b30ac907051523f98b34da0722b7d5d427a4d5
+SHA256: 41fcd06e868dcbdb32841fbcbdda8e83235d035fa33bcab66df3a46e230d8ee3
+SHA512: 775ba9c70a69dfb41659a0ba3e4b01f8bab039eb95b4cdfaedf3ba0ea6713d38353b9831512bb2b6858fad6c6de544600f52f6ead5d6b92659d0abae9dcc3875
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
@@ -23343,6 +23386,26 @@ Author: khanhduytran0
 Depiction: https://khanhduytran0.github.io/repo/depictions/web/?p=com.kdt.trollpad
 SileoDepiction: https://khanhduytran0.github.io/repo/depictions/native/com.kdt.trollpad/depiction.json
 
+Package: com.kernelrw.adytum
+Architecture: iphoneos-arm64
+Version: 3.0
+Section: Tweaks
+Maintainer: Kernelrw
+Installed-Size: 2648
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.altlist, com.opa334.ccsupport, preferenceloader
+Conflicts: com.sergy.immortalizer, com.sergy.immortalizerjailed, com.sergy.immortalizers, com.dao.immortalizer, com.evgeniy.immortalizerreborn, xyz.cypwn.immortalizer
+Filename: ./debians/iphoneos-arm64/com.kernelrw.adytum_3.0_iphoneos-arm64.deb
+Size: 291408
+MD5sum: 1a0b1299c4a27baaebfab6192dfb76ce
+SHA1: f5cffac20bfddc99b311db7ea2f0a05e5de8e0c8
+SHA256: b62459ffd47313da0e60a687bca549247533bf17e2b8d7cf6a1931b9de48caa5
+SHA512: 14aebdd53f3af63f4e236da798116168359fb9ac4b8e3a240fa17b3abf0502635ea38f63c330bc7e6511508a3780b404366525c582ab61ead13fce9512d96a64
+Description: True application backgrounding management.
+Name: Adytum
+Author: Kernelrw
+Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Adytum.png?raw=true
+SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
+
 Package: com.kernelrw.cocon-next-arabic
 Architecture: iphoneos-arm64
 Version: 1.0
@@ -31816,6 +31879,29 @@ SHA256: 911e336d81b1d26c849751658847f44d1a31740e1f5768d741d5458677b35570
 SHA512: a61484fd65a67e6d17adbb40770d4e4d49772442bba95374e01bf12838eebeac79e5b9a5b0a959f33ce233a2eb9de565c50acb80fe000554df3a4a5806d978eb
 Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
  Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.5.7
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 44034
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debians/iphoneos-arm64/dev.px86.encore-lite_0.5.7_iphoneos-arm64.deb
+Size: 5006980
+MD5sum: d8478a9db824b97863a489fdec49485b
+SHA1: a85def60458eef543230605797121c9c7f68f470
+SHA256: 422bfb8185b0d3339b652f025df6f6155dc561c067866b375e38f58186ea290a
+SHA512: e2a57cc0c1db0a2cb2c4cfec71ad4806e57599e5420f7ed6025b933ec5004a4029fc4a3bf0ab64bc36488e0dfc840770d0a5c74455e0b7bb8749f92c728c92fb
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
@@ -41923,6 +42009,26 @@ Author: khanhduytran0
 Depiction: https://khanhduytran0.github.io/repo/depictions/web/?p=com.kdt.trollpad
 SileoDepiction: https://khanhduytran0.github.io/repo/depictions/native/com.kdt.trollpad/depiction.json
 
+Package: com.kernelrw.adytum
+Architecture: iphoneos-arm64e
+Version: 3.0
+Section: Tweaks
+Maintainer: Kernelrw
+Installed-Size: 2648
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.altlist, com.opa334.ccsupport, preferenceloader
+Conflicts: com.sergy.immortalizer, com.sergy.immortalizerjailed, com.sergy.immortalizers, com.dao.immortalizer, com.evgeniy.immortalizerreborn, xyz.cypwn.immortalizer
+Filename: ./debians/iphoneos-arm64e/com.kernelrw.adytum_3.0_iphoneos-arm64e.deb
+Size: 293136
+MD5sum: df672febfe0476456894e1ae2584c42e
+SHA1: 76970f1103055ffb86da6d4ddafe3ff78a4d384d
+SHA256: 7149343422eb266c9859b2603e31cfdb15595d12468f9c044e9d159a4592d9a3
+SHA512: bc7f2444875530b7a0afab65bd9cf523b340475ba7e7022828c6e41c0f2207764fdcb93b045a02b2c8299e59f40c7f2804ca784a509499602cfbc7d980eed893
+Description: True application backgrounding management.
+Name: Adytum
+Author: Kernelrw
+Icon: https://github.com/Kernelrw/kernelrw.github.io/blob/main/depictions/web/com.kernelrw.sample/screenshots/Adytum.png?raw=true
+SileoDepiction: https://raw.githubusercontent.com/kernelrw/kernelrw.github.io/main/SileoDepiction/Adytum/js.json
+
 Package: com.kernelrw.ccautobrightness
 Architecture: iphoneos-arm64e
 Version: 1.0.0-1
@@ -50359,6 +50465,29 @@ SHA256: 206f6dc9615747570845823fcb18eae6fd589db7840f282195a393b88e4fa8a0
 SHA512: d37396fc3f0ec0370613f7592bde037dc084f6368f5337f87b2a9e9a1b3c5380e4b88eba7e177f782aa0f5cae0a1429d6c7cb129cd633f60b2fb79de13edb487
 Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
  Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.5.7
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 44034
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debians/iphoneos-arm64e/dev.px86.encore-lite_0.5.7_iphoneos-arm64e.deb
+Size: 4995888
+MD5sum: e242c3f76479a86a3cdb7cf003525d85
+SHA1: 78b1d3276230d84f2bac6404e89d345c83274e30
+SHA256: caa31efbfde26841c1701b7c600744af60d6cad93542374a80fc933e499d4816
+SHA512: af34f2c5e9a3c2e69d46134bdd3acc5ce1f4db73890ab4b693c282275d8e32f8355b48064da7c2d95959b003244a9e20898718b41f658b72da6f8f6ea3486adb
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
