@@ -15137,6 +15137,23 @@ Description: Removes the enable button in the TrollOpen app
 Name: TrollOpen
 Author: waruhachi
 
+Package: moe.waru.tsumugi
+Architecture: iphoneos-arm
+Version: 1.0.0
+Section: Tweaks
+Maintainer: waruhachi
+Installed-Size: 464716
+Depends: firmware (>= 14.0), firmware (<< 17.7), mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debians/iphoneos-arm/moe.waru.tsumugi_1.0.0_iphoneos-arm.deb
+Size: 83011038
+MD5sum: cb52def9896ace4bef88f6430c4d7111
+SHA1: 1aa80c221d6287ef99d84f928020e51c441a0911
+SHA256: 0f8befd0cbbcbefe94f9e9e1b91fb5f06d84d075951d129197d8c27fdaba18bd
+SHA512: 5298e8b8ddaf8690c868eeececfde92b47fe0585a0fc920c8f530faa8fd1e949c56072ff30c43e8fb2abf04161e3dfaf59f781b2e17bf03bbd601056b3706acc
+Description: A modern WebKit for older versions of iOS
+Name: Tsumugi
+Author: waruhachi
+
 Package: net.cadoth.fakepass
 Architecture: iphoneos-arm
 Version: 0.1.5
@@ -33612,6 +33629,23 @@ SHA256: 0bc4d82c3f1fa4ac4a6208e24634d4debdef1b52fc4e2f9e4eefefc71749b1d3
 SHA512: 79dd8cd96269502a27af1c41f02129169cad261abc77cb4ca57d5bedd01d8828b30d8ce728ba750e1fcf2be6e85f399df7b72174cc193c0cd2c8a2363de93e7f
 Description: Removes the enable button in the TrollOpen app
 Name: TrollOpen
+Author: waruhachi
+
+Package: moe.waru.tsumugi
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: waruhachi
+Installed-Size: 464716
+Depends: firmware (>= 14.0), firmware (<< 17.7), mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debians/iphoneos-arm64/moe.waru.tsumugi_1.0.0_iphoneos-arm64.deb
+Size: 83013080
+MD5sum: 63dd9d56977c0e6f248865e4b04c5831
+SHA1: 79f41074b15d57f6b2b385e8f9877f19a281d364
+SHA256: f4f41a881f87554f835eeaf62ed3cda2db8984b4f894e604d6de9c940523886e
+SHA512: 0878cb1b188fb0c2cad5f97e4c515f445a19b954e6ac3da53e786b22d2b633571306548a9bd8ff53a2b1aaf8cefb2e646f909cdc7973e3ca4a7987c5e2297e75
+Description: A modern WebKit for older versions of iOS
+Name: Tsumugi
 Author: waruhachi
 
 Package: net.cadoth.fakepass
@@ -52193,6 +52227,23 @@ SHA256: 2c3a49be76325b1f233ed358198f3cd4ed432c4a308607e4af66be877a38463d
 SHA512: fcdc95f17034e6d5ee6a00a2da30f80e6dc8acf48c6d042a020ac536a9cc68c98e99f1e8daddbac1e1369658c157569aac1d7c96d7330c4e79060e365698a36c
 Description: Removes the enable button in the TrollOpen app
 Name: TrollOpen
+Author: waruhachi
+
+Package: moe.waru.tsumugi
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: waruhachi
+Installed-Size: 464696
+Depends: firmware (>= 14.0), firmware (<< 17.7), mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debians/iphoneos-arm64e/moe.waru.tsumugi_1.0.0_iphoneos-arm64e.deb
+Size: 83005258
+MD5sum: 90f35a0c4046069c0dc41afaff2cde71
+SHA1: 502702f7f2103742c8bf56cafb5dbd31e1332914
+SHA256: 0e820a934792f25010b89a3b9c214d03a2e673ccc9968a928248d9999e0a1c73
+SHA512: f2895b141635e9ab9930c1e2bf986cbfd7bc31d84bb7393e05bff6d7f1d2ef737416f1bf450de6c894658c5d537fd878abce656ee15e07276f7be7a8de201f61
+Description: A modern WebKit for older versions of iOS
+Name: Tsumugi
 Author: waruhachi
 
 Package: net.cadoth.fakepass
